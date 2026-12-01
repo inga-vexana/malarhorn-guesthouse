@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Jost } from "next/font/google";
+import localFont from "next/font/local";
 import { headers } from "next/headers";
 import Script from "next/script";
 import { LangProvider } from "./components/LangContext";
@@ -10,17 +10,34 @@ import CookieConsent from "./components/CookieConsent";
 import { getConsentInitScript } from "./lib/consent";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
+// Self-hosted (latin subset, variable weights) instead of next/font/google:
+// Turbopack in Next 16 intermittently fails on Google's extensionless font URLs
+// with "next/font/google queries have exactly one entry".
+const cormorant = localFont({
+  src: [
+    {
+      path: "./fonts/cormorant-garamond-normal.woff2",
+      weight: "300 600",
+      style: "normal",
+    },
+    {
+      path: "./fonts/cormorant-garamond-italic.woff2",
+      weight: "300 600",
+      style: "italic",
+    },
+  ],
   variable: "--font-serif",
   display: "swap",
 });
 
-const jost = Jost({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+const jost = localFont({
+  src: [
+    {
+      path: "./fonts/jost.woff2",
+      weight: "300 600",
+      style: "normal",
+    },
+  ],
   variable: "--font-sans",
   display: "swap",
 });
