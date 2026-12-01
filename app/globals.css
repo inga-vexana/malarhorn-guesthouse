@@ -4171,9 +4171,34 @@ footer {
   text-align: left;
 }
 
-.gp-form-card .cf-success {
-  border: 0;
-  padding: 0;
+.gp-mail-card {
+  text-align: center;
+}
+
+.gp-cta .gp-mail-label {
+  color: var(--tc);
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+}
+
+.gp-mail-link {
+  color: var(--tc);
+  display: inline-block;
+  font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  font-weight: 400;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.gp-cta .gp-mail-note {
+  color: var(--tc);
+  font-size: 1rem;
+  margin: 1.25rem auto 0;
+  max-width: 34rem;
 }
 
 

@@ -1,4 +1,4 @@
-import ContactForm from "../ContactForm";
+import { GROUPS_EMAIL } from "../../lib/contact-config";
 
 export default function GroupsCta() {
   return (
@@ -9,11 +9,15 @@ export default function GroupsCta() {
           Við tökum vel á móti fyrirspurnum frá hópum og aðstoðum ykkur við að kanna hvaða
           möguleikar henta best fyrir ykkar tilefni.
         </p>
-        <p>
-          Segðu okkur aðeins frá hópnum, fyrirhugaðri dagsetningu og því sem þið hafið í huga.
-        </p>
-        <div className="gp-form-card">
-          <ContactForm variant="groups" />
+        <div className="gp-form-card gp-mail-card">
+          <p className="gp-mail-label">Bókanir og fyrirspurnir hópa</p>
+          <a className="gp-mail-link" href={`mailto:${GROUPS_EMAIL}`}>
+            {GROUPS_EMAIL}
+          </a>
+          <p className="gp-mail-note">
+            Sendu okkur tölvupóst og segðu okkur frá hópnum, fjölda gesta, fyrirhuguðum
+            dagsetningum og því sem þið hafið í huga. Við svörum eins fljótt og við getum.
+          </p>
         </div>
       </div>
     </section>
