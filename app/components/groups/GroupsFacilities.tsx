@@ -3,19 +3,19 @@ import Image from "next/image";
 const facilities = [
   {
     title: "Gisting",
-    text: "Þægileg gistiaðstaða þar sem hópurinn getur dvalið saman og notið þess sem Drangsnes og nágrenni hefur upp á að bjóða.",
+    text: "Á Malarhorni bjóðum við upp á notalega gistingu fyrir minni hópa sem vilja koma saman og upplifa Drangsnes og nágrenni.",
   },
   {
     title: "Eldunaraðstaða",
-    text: "Eldunaraðstaða er í boði fyrir hópa sem vilja sjá sjálfir um matseld og njóta sameiginlegra máltíða.",
+    text: "Hópar hafa aðgang að sameiginlegri eldunaraðstöðu þar sem hægt er að elda saman, borða og eiga notalegar stundir.",
   },
   {
     title: "Samkomuhúsið",
-    text: "Möguleiki er á að fá samkomuhúsið til afnota fyrir sérstök tilefni, svo sem minni árshátíðir, samkomur og aðra viðburði.",
+    text: "Möguleiki er á að leigja samkomuhúsið á Drangsnesi fyrir árshátíðir, veislur, fundi, skemmtanir og aðrar samkomur.",
   },
   {
     title: "Sundlaugin á Drangsnesi",
-    text: "Hægt er að kanna möguleika á að leigja sundlaugina utan hefðbundins opnunartíma fyrir hópinn.",
+    text: "Hægt er að óska eftir einkaleigu á sundlauginni utan hefðbundins opnunartíma og njóta þess að hafa aðstöðuna út af fyrir sig.",
   },
 ];
 
