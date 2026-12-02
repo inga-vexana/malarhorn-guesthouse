@@ -18,7 +18,7 @@ export default function GroupsDiscover() {
         </figure>
         <div className="gp-body">
           <h2 id="gp-discover-title" className="st">
-            Meira en bara gisting.
+            Meira en bara gisting
           </h2>
           <p className="gp-lead">
             Drangsnes er lítið sjávarþorp á Ströndum með sinn einstaka sjarma. Hér er stutt í

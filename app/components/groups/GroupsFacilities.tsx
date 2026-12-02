@@ -38,7 +38,7 @@ export default function GroupsFacilities() {
         </div>
         <div className="gp-body">
           <h2 id="gp-facilities-title" className="st">
-            Allt til staðar fyrir góða samveru.
+            Allt til staðar fyrir góða samveru
           </h2>
           <p className="gp-lead">
             Á Malarhorni tökum við vel á móti hópum sem vilja koma saman og eiga skemmtilega dvöl á

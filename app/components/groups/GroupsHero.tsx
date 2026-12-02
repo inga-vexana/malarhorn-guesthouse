@@ -14,7 +14,7 @@ export default function GroupsHero() {
       />
       <div className="ct-hero-shade" aria-hidden="true" />
       <div className="ct-hero-in">
-        <h1>Góðar stundir verða enn betri saman.</h1>
+        <h1>Góðar stundir verða enn betri saman</h1>
         <p className="ct-hero-text">
           Hvort sem tilefnið er árshátíð, starfsmannaferð, vinahelgi eða einfaldlega löngun til að
           koma hópnum saman, þá tökum við vel á móti ykkur á Malarhorni á Drangsnesi.

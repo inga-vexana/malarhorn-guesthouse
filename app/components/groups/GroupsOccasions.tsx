@@ -22,7 +22,7 @@ export default function GroupsOccasions() {
         <div className="gp-split gp-split-reverse">
           <div className="gp-body">
             <h2 id="gp-occasions-title" className="st">
-              Það þarf ekki alltaf stórt tilefni.
+              Það þarf ekki alltaf stórt tilefni
             </h2>
             <p className="gp-lead">
               Helgi á Drangsnesi er tilvalin fyrir hópa sem vilja koma saman, gera sér glaðan dag og
