@@ -7,8 +7,8 @@ export default function GroupsDiscover() {
         <figure className="gp-figure">
           <div className="gp-photo gp-photo-wide">
             <Image
-              src="/IMG_8748-scaled.jpeg"
-              alt="Heitu pottarnir við sjóinn á Drangsnesi í ljósaskiptunum með fjöllin handan fjarðarins"
+              src="/hopar-pottar-solarlag.png"
+              alt="Heitur pottur við sjóinn á Drangsnesi undir bleikum kvöldhimni með fjöllin handan fjarðarins"
               fill
               sizes="(max-width: 900px) 100vw, 620px"
               className="ct-cover"

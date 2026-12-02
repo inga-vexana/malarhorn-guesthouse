@@ -32,8 +32,8 @@ export default function GroupsOccasions() {
           </div>
           <div className="gp-photo gp-photo-wide">
             <Image
-              src="/Malarhorn-Guesthouse-Arjan-Wilmsen-68-scaled.jpg"
-              alt="Tvær vinkonur skála yfir máltíð á veitingastaðnum á Malarhorni"
+              src="/hopar-drangsnes-loftmynd.webp"
+              alt="Loftmynd af þorpinu Drangsnesi við sjóinn í þoku"
               fill
               sizes="(max-width: 900px) 100vw, 560px"
               className="ct-cover"
