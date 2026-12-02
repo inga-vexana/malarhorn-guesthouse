@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 
 export default function GroupsHero() {
   return (
@@ -19,9 +18,6 @@ export default function GroupsHero() {
           Hvort sem tilefnið er árshátíð, starfsmannaferð, vinahelgi eða einfaldlega löngun til að
           koma hópnum saman, þá tökum við vel á móti ykkur á Malarhorni á Drangsnesi.
         </p>
-        <Link href="/hafa-samband" className="ct-hero-cta">
-          Hafðu samband
-        </Link>
       </div>
     </section>
   );
