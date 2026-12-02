@@ -5,8 +5,8 @@ export default function GroupsHero() {
   return (
     <section className="ct-hero gp-hero">
       <Image
-        src="/Untitled-design-12.png"
-        alt="Gistihúsin á Malarhorni við sjóinn á Drangsnesi í kvöldsól"
+        src="/hopar-hero-drangur.webp"
+        alt="Klettadrangur og gamall bátur á grasflöt við langt glerhús Malarhorns við sjóinn á Drangsnesi"
         fill
         priority
         sizes="100vw"
