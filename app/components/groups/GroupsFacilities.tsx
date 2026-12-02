@@ -10,6 +10,10 @@ const facilities = [
     text: "Hópar hafa aðgang að sameiginlegri eldunaraðstöðu þar sem hægt er að elda saman, borða og eiga notalegar stundir.",
   },
   {
+    title: "Matur og veitingar",
+    text: "Fyrir hópa sem vilja njóta góðrar máltíðar án þess að sjá sjálfir um matseld er hægt að skoða möguleikann á að fá mat útbúinn samkvæmt fyrirfram ákveðnum matseðli. Útfærslan fer eftir óskum og stærð hvers hóps.",
+  },
+  {
     title: "Samkomuhúsið",
     text: "Möguleiki er á að leigja samkomuhúsið á Drangsnesi fyrir árshátíðir, veislur, fundi, skemmtanir og aðrar samkomur.",
   },
