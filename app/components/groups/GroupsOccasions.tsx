@@ -3,15 +3,15 @@ import Image from "next/image";
 const occasions = [
   {
     title: "Árshátíðir og starfsmannaferðir",
-    text: "Komið hópnum saman og gerið eitthvað öðruvísi.",
+    text: "Breytið um umhverfi og njótið góðra stunda með samstarfsfólki, hvort sem tilefnið er árshátíð, vinnuferð eða hópefli.",
   },
   {
     title: "Vina- og fjölskylduferðir",
-    text: "Njótið samverunnar, eldið saman og eigið góða helgi.",
+    text: "Komið saman, njótið samverunnar og skapið góðar minningar í fallegu umhverfi á Ströndum.",
   },
   {
-    title: "Hópefli og samverustundir",
-    text: "Breytið um umhverfi og gefið ykkur tíma til að styrkja tengslin.",
+    title: "Félags- og hópferðir",
+    text: "Malarhorn hentar vel fyrir kvenfélög, saumaklúbba, gönguhópa, félagasamtök og aðra minni hópa sem vilja gera sér glaðan dag og njóta samverunnar.",
   },
 ];
 
@@ -25,9 +25,10 @@ export default function GroupsOccasions() {
               Það þarf ekki alltaf stórt tilefni.
             </h2>
             <p className="gp-lead">
-              Stundum er nóg að breyta um umhverfi og gefa sér tíma saman. Helgi á Drangsnesi getur
-              verið tilvalin leið til að hrista hópinn saman, halda upp á áfanga eða einfaldlega
-              njóta góðra stunda í skemmtilegum félagsskap.
+              Helgi á Drangsnesi er tilvalin fyrir hópa sem vilja koma saman, gera sér glaðan dag og
+              upplifa eitthvað nýtt. Hvort sem tilefnið er sérstakur viðburður, árleg hópferð eða
+              einfaldlega löngun til að eyða tíma saman, þá býður Malarhorn upp á notalega umgjörð
+              fyrir góðar stundir í fallegu umhverfi.
             </p>
           </div>
           <div className="gp-photo gp-photo-wide">
