@@ -37,9 +37,10 @@ export default function GroupsFacilities() {
             Allt til staðar fyrir góða samveru.
           </h2>
           <p className="gp-lead">
-            Á Malarhorni er hægt að njóta samverunnar í rólegu umhverfi, fjarri amstri hversdagsins.
-            Hér er gistiaðstaða fyrir hópa og ýmsir möguleikar til að skipuleggja dvölina eftir
-            tilefni og þörfum hvers hóps.
+            Á Malarhorni tökum við vel á móti hópum sem vilja koma saman og eiga skemmtilega dvöl á
+            Ströndum. Við bjóðum upp á notalega gistingu, góða aðstöðu og fjölbreytta möguleika til
+            að útfæra dvölina eftir óskum hvers hóps, hvort sem um er að ræða sérstakt tilefni eða
+            skemmtilega ferð í góðum félagsskap.
           </p>
           <ul className="gp-list">
             {facilities.map((f) => (
