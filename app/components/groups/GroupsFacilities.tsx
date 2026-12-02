@@ -11,7 +11,7 @@ const facilities = [
   },
   {
     title: "Matur og veitingar",
-    text: "Fyrir hópa sem vilja njóta góðrar máltíðar án þess að sjá sjálfir um matseld er hægt að skoða möguleikann á að fá mat útbúinn samkvæmt fyrirfram ákveðnum matseðli. Útfærslan fer eftir óskum og stærð hvers hóps.",
+    text: "Fyrir hópa sem vilja njóta góðrar máltíðar án þess að sjá sjálfir um matseld er hægt að skoða möguleikann á að fá mat útbúinn samkvæmt fyrirfram ákveðnum matseðli. Einnig er möguleiki á að hafa barinn opinn fyrir hópinn. Fyrirkomulagið fer eftir óskum og stærð hvers hóps.",
   },
   {
     title: "Samkomuhúsið",
