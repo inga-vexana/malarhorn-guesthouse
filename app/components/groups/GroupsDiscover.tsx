@@ -21,9 +21,10 @@ export default function GroupsDiscover() {
             Meira en bara gisting.
           </h2>
           <p className="gp-lead">
-            Drangsnes er lítill og notalegur sjávarbær á Ströndum þar sem náttúran og kyrrðin eru
-            aldrei langt undan. Hér er hægt að njóta gönguferða, sjávarútsýnis og þess að vera saman
-            án þess að þurfa að fylla hverja mínútu af dagskrá.
+            Drangsnes er lítið sjávarþorp á Ströndum með sinn einstaka sjarma. Hér er stutt í
+            fallega náttúru, skemmtilegar gönguleiðir og heitu pottana við sjávarsíðuna. Drangsnes
+            er tilvalinn staður til að hægja á sér, njóta samverunnar og upplifa það besta sem
+            Strandir hafa upp á að bjóða.
           </p>
         </div>
       </div>
