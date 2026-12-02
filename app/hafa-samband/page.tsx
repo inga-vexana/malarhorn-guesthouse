@@ -13,7 +13,6 @@ const copy = {
       eyebrow: "Malarhorn · Drangsnes",
       title: "Hafðu samband",
       text: "Hvort sem þú ert að leita að gistingu, skipuleggja hópferð eða langar bara að spyrja okkur að einhverju, þá hlökkum við til að heyra frá þér.",
-      cta: "Senda skilaboð",
     },
     form: {
       title: "Sendu okkur línu",
@@ -44,7 +43,6 @@ const copy = {
       eyebrow: "Malarhorn · Drangsnes",
       title: "Contact Us",
       text: "Whether you are looking for a place to stay, planning a trip with a group, or simply have a question, we would love to hear from you.",
-      cta: "Write to us",
     },
     form: {
       title: "Send us a message",

@@ -4,10 +4,9 @@ type Props = {
   eyebrow: string;
   title: string;
   text: string;
-  cta: string;
 };
 
-export default function ContactHero({ eyebrow, title, text, cta }: Props) {
+export default function ContactHero({ eyebrow, title, text }: Props) {
   return (
     <section className="ct-hero">
       <Image
@@ -23,9 +22,6 @@ export default function ContactHero({ eyebrow, title, text, cta }: Props) {
         <p className="ct-hero-ey">{eyebrow}</p>
         <h1>{title}</h1>
         <p className="ct-hero-text">{text}</p>
-        <a href="#cf-form" className="ct-hero-cta">
-          {cta}
-        </a>
       </div>
     </section>
   );
