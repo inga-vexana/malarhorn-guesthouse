@@ -261,6 +261,15 @@ export default function SailingPage() {
                 ? "Grímsey í Steingrímsfirði er falleg náttúruperla skammt undan Drangsnesi á Ströndum. Þar mætast fjölbreytt fuglalíf, stórbrotið landslag og fallegt útsýni yfir Steingrímsfjörð og fjöllin í kring."
                 : "Grímsey in Steingrímsfjörður is a beautiful natural gem just off Drangsnes in the Westfjords. Diverse birdlife, dramatic landscapes and lovely views over Steingrímsfjörður and the surrounding mountains meet here."}
             </p>
+            <a
+              className="bp"
+              href={is ? "https://okkargrimsey.is" : "https://discovergrimsey.is/en"}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ display: "inline-block", alignSelf: "flex-start", width: "fit-content", marginTop: "1.5rem" }}
+            >
+              {is ? "Heimasíða Grímseyjar" : "Visit the Grímsey website"}
+            </a>
           </div>
         </div>
         <GrimseyBody paragraphs={(is
