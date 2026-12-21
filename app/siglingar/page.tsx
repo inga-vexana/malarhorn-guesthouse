@@ -210,7 +210,13 @@ export default function SailingPage() {
         title={is ? "Siglingar út í Grímsey" : "Sailing to Grímsey"}
         text={
           is
-            ? "Best geymda leyndarmálið á Ströndum, nálgaðu lundana í náttúrulegu umhverfi."
+            ? (
+                <>
+                  Best geymda leyndarmálið á Ströndum,
+                  <br />
+                  nálgaðu lundana í náttúrulegu umhverfi.
+                </>
+              )
             : "A hidden gem in the Strandir region, explore Iceland's largest puffin colony by boat."
         }
       />

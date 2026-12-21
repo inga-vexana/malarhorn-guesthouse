@@ -12,7 +12,7 @@ export function PageHeader({
 }: {
   eyebrow: string;
   title: string;
-  text: string;
+  text: React.ReactNode;
 }) {
   return (
     <section className="ph">
