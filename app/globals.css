@@ -242,18 +242,20 @@ button {
 }
 
 .hero {
-  align-items: stretch;
-  background: var(--l2);
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  min-height: 92vh;
+  align-items: center;
+  background: #1a1a18;
+  display: flex;
+  min-height: 100vh;
+  position: relative;
 }
 
 .ht {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 5rem 4rem 5rem 5rem;
+  padding: 6rem 5rem;
+  position: relative;
+  z-index: 1;
 }
 
 .htag,
@@ -275,12 +277,22 @@ button {
 }
 
 .hero h1 {
-  color: var(--br);
-  font-size: clamp(2.8rem, 4.5vw, 5rem);
-  font-weight: 300;
-  line-height: 1.1;
-  margin-bottom: 1.8rem;
+  color: #fff;
+  font-size: clamp(3.4rem, 7.5vw, 7.5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  margin-bottom: 2rem;
   letter-spacing: -0.01em;
+  text-shadow: 0 2px 24px rgb(0 0 0 / 55%);
+}
+
+.hero .hd {
+  color: #fff;
+  font-size: clamp(1.2rem, 1.8vw, 1.6rem);
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 640px;
+  text-shadow: 0 1px 16px rgb(0 0 0 / 60%);
 }
 
 .hd,
@@ -336,8 +348,16 @@ button {
 
 .him {
   background: #1a1a18;
+  inset: 0;
   overflow: hidden;
-  position: relative;
+  position: absolute;
+}
+
+.him::after {
+  background: linear-gradient(90deg, rgb(10 14 18 / 68%) 0%, rgb(10 14 18 / 35%) 60%, rgb(10 14 18 / 20%) 100%);
+  content: "";
+  inset: 0;
+  position: absolute;
 }
 
 .himg {
@@ -1949,25 +1969,20 @@ footer {
 
   /* Hero */
   .hero {
-    grid-template-columns: 1fr;
-    min-height: auto;
-  }
-
-  .him {
-    display: none;
+    min-height: 88vh;
   }
 
   .ht {
-    padding: 2.5rem 1.2rem 2rem;
+    padding: 3rem 1.2rem;
   }
 
   .hero h1 {
-    font-size: clamp(2.4rem, 10vw, 3.6rem);
+    font-size: clamp(2.8rem, 13vw, 4.2rem);
     margin-bottom: 1.2rem;
   }
 
-  .hd {
-    font-size: 0.98rem;
+  .hero .hd {
+    font-size: 1.15rem;
     margin-bottom: 1.8rem;
     max-width: 100%;
   }

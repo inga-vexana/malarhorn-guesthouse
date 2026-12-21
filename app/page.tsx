@@ -86,6 +86,13 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(lodgingJsonLd).replace(/</g, "\\u003c") }}
       />
       <section className="hero">
+        <div className="him">
+          <div className="himg">
+            <video autoPlay muted loop playsInline>
+              <source src="/hero.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
         <div className="ht">
           <h1>
             {is ? "Velkomin á" : "Welcome to"}
@@ -101,31 +108,6 @@ export default function HomePage() {
           </p>
           <div className="ctas">
             <BookingLink className="bp">{is ? "Bóka herbergi" : "Book room"}</BookingLink>
-          </div>
-          <div className="hst">
-            <div>
-              <div className="sn">5</div>
-              <div className="snl">{is ? "Gistimöguleikar" : "Room types"}</div>
-            </div>
-            <div>
-              <div className="sn">3</div>
-              <div className="snl">{is ? "Heitir pottar skammt frá" : "Hot pots nearby"}</div>
-            </div>
-            <div>
-              <div className="sn">2008</div>
-              <div className="snl">{is ? "Stofnað" : "Est."}</div>
-            </div>
-          </div>
-        </div>
-        <div className="him">
-          <div className="himg">
-            <video autoPlay muted loop playsInline>
-              <source src="/hero.mp4" type="video/mp4" />
-            </video>
-          </div>
-          <div className="hbg">
-            <div className="hbt">{is ? "Strandir · Vestfirðir" : "Drangsnes · Strandir"}</div>
-            <div className="hbs">{is ? "Ísland" : "Westfjords"}</div>
           </div>
         </div>
       </section>
