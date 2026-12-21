@@ -4232,3 +4232,92 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* Heimasíða: kaflinn "Meira en bara gisting" */
+.ab {
+  padding: 6.5rem 2.5rem;
+}
+
+.ab .ai {
+  align-items: stretch;
+  gap: 5rem;
+  grid-template-columns: 1.05fr 0.95fr;
+  max-width: 1240px;
+}
+
+.ab .aw {
+  min-height: 560px;
+}
+
+.ab .aw > * {
+  height: 100%;
+  inset: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.ab .aw .photo {
+  aspect-ratio: auto;
+  border-radius: 2px;
+  height: 100%;
+}
+
+.ab .at {
+  align-self: center;
+}
+
+.ab .at .st {
+  font-size: clamp(2.6rem, 4.2vw, 4rem);
+  margin-bottom: 1.6rem;
+}
+
+.ab .at > p {
+  color: var(--t2);
+  font-size: 1.2rem;
+  line-height: 1.7;
+  max-width: 34ch;
+}
+
+.ab .cl {
+  border-top: 1px solid var(--l3);
+  display: grid;
+  gap: 0 2rem;
+  grid-template-columns: 1fr 1fr;
+  margin: 2.4rem 0 2.6rem;
+}
+
+.ab .cl li {
+  align-items: flex-start;
+  font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1.3;
+  padding: 1.1rem 0;
+}
+
+@media (max-width: 900px) {
+  .ab {
+    padding: 4rem 1.5rem;
+  }
+
+  .ab .ai {
+    gap: 2.5rem;
+    grid-template-columns: 1fr;
+  }
+
+  .ab .aw {
+    min-height: 0;
+  }
+
+  .ab .aw > * {
+    position: relative;
+  }
+
+  .ab .aw .photo {
+    aspect-ratio: 4 / 3;
+  }
+
+  .ab .cl {
+    grid-template-columns: 1fr;
+  }
+}
