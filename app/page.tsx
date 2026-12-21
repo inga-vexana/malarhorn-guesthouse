@@ -109,8 +109,15 @@ export default function HomePage() {
         </div>
         <div className="him">
           <div className="himg">
-            <video autoPlay muted loop playsInline>
-              <source src="/hero.mp4" type="video/mp4" />
+            <video
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              poster="/hero-poster.jpg"
+            >
+              <source src="/hero-web.mp4" type="video/mp4" />
             </video>
           </div>
         </div>
