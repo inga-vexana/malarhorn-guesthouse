@@ -276,17 +276,18 @@ button {
 
 .hero h1 {
   color: var(--br);
-  font-size: clamp(3.2rem, 5.6vw, 6rem);
+  font-size: clamp(3.6rem, 6.8vw, 7.5rem);
   font-weight: 400;
-  line-height: 1.08;
+  line-height: 1.05;
   margin-bottom: 1.8rem;
   letter-spacing: -0.01em;
 }
 
 .hero .hd {
-  font-size: clamp(1.15rem, 1.5vw, 1.4rem);
-  line-height: 1.6;
-  max-width: 560px;
+  font-size: clamp(1.4rem, 2vw, 1.9rem);
+  font-style: italic;
+  line-height: 1.5;
+  max-width: 680px;
 }
 
 .hd,
@@ -1968,14 +1969,14 @@ footer {
   }
 
   .hero h1 {
-    font-size: clamp(2.8rem, 13vw, 4.2rem);
-    margin-bottom: 1.2rem;
+  font-size: clamp(3.2rem, 14vw, 4.8rem);
+  margin-bottom: 1.2rem;
   }
 
   .hero .hd {
-    font-size: 1.15rem;
-    margin-bottom: 1.8rem;
-    max-width: 100%;
+  font-size: 1.3rem;
+  margin-bottom: 1.8rem;
+  max-width: 100%;
   }
 
   .ctas {
