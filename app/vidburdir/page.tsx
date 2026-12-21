@@ -53,7 +53,7 @@ export default function EventsPage() {
                     <p className="evtDate">
                       {formatEventDate(e.startDate, LANG)}
                       {e.endDate && e.endDate !== e.startDate
-                        ? ` – ${formatEventDate(e.endDate, LANG)}`
+                        ? ` ${LANG === "is" ? "til" : "to"} ${formatEventDate(e.endDate, LANG)}`
                         : ""}
                       {e.time ? ` · ${e.time}` : ""}
                     </p>

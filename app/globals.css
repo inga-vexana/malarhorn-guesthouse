@@ -36,6 +36,24 @@ body {
   overflow-x: hidden;
 }
 
+p,
+li,
+dd,
+blockquote,
+figcaption,
+label,
+span,
+a {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+
 button,
 input,
 textarea {
@@ -3535,7 +3553,7 @@ footer {
   align-items: flex-end;
   background: var(--tc);
   display: flex;
-  min-height: clamp(440px, 64vh, 660px);
+  min-height: clamp(240px, 34vh, 340px);
   overflow: hidden;
   position: relative;
 }
@@ -3556,7 +3574,7 @@ footer {
 .ct-hero-in {
   margin: 0 auto;
   max-width: 1180px;
-  padding: 4rem 2.5rem 3.75rem;
+  padding: 2.5rem 2.5rem 2.25rem;
   position: relative;
   width: 100%;
 }
@@ -3574,21 +3592,21 @@ footer {
 .ct-hero h1 {
   color: var(--w);
   font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
-  font-size: clamp(3rem, 6.4vw, 5.2rem);
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
   font-weight: 300;
   letter-spacing: -0.01em;
   line-height: 1.05;
-  margin-bottom: 1.3rem;
+  margin-bottom: 0.8rem;
   text-wrap: balance;
 }
 
 .ct-hero-text {
   color: var(--l);
   font-family: var(--font-sans, Jost, Arial, sans-serif);
-  font-size: 1.15rem;
+  font-size: 1rem;
   font-weight: 300;
-  line-height: 1.7;
-  max-width: 36rem;
+  line-height: 1.6;
+  max-width: 40rem;
   text-wrap: pretty;
 }
 
@@ -4012,7 +4030,7 @@ footer {
   }
 
   .ct-hero-in {
-    padding: 3rem 1.5rem 2.75rem;
+    padding: 2rem 1.5rem 1.75rem;
   }
 }
 

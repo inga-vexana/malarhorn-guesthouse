@@ -43,7 +43,7 @@ const tours = [
       "Small-group experience away from the crowds",
     ],
     infoIs: [
-      ["Tímabil", "Aðeins yfir sumartímann (júní–ágúst)"],
+      ["Tímabil", "Aðeins yfir sumartímann (júní til ágúst)"],
       ["Lengd", "3 klukkustundir"],
       ["Brottför", "09:00"],
       ["Heimkoma", "12:00"],
@@ -53,7 +53,7 @@ const tours = [
       ["Mælt er með að taka með", "Hlý föt, góða gönguskó, myndavél og vatn"],
     ] as [string, string][],
     infoEn: [
-      ["Season", "Summer only (June–August)"],
+      ["Season", "Summer only (June to August)"],
       ["Duration", "3 hours"],
       ["Departure", "09:00"],
       ["Return", "12:00"],
@@ -101,7 +101,7 @@ const tours = [
       "Ideal middle option between the Sea Safari and Puffin Walk",
     ],
     infoIs: [
-      ["Tímabil", "Aðeins yfir sumartímann (júní–ágúst)"],
+      ["Tímabil", "Aðeins yfir sumartímann (júní til ágúst)"],
       ["Lengd", "2 klukkustundir"],
       ["Brottför", "15:30"],
       ["Heimkoma", "17:30"],
@@ -111,7 +111,7 @@ const tours = [
       ["Mælt er með að taka með", "Hlý föt, góða gönguskó, myndavél og vatn"],
     ] as [string, string][],
     infoEn: [
-      ["Season", "Summer only (June–August)"],
+      ["Season", "Summer only (June to August)"],
       ["Duration", "2 hours"],
       ["Departure", "15:30"],
       ["Return", "17:30"],
@@ -159,7 +159,7 @@ const tours = [
       "Possible short sea-angling experience if conditions allow",
     ],
     infoIs: [
-      ["Tímabil", "Aðeins yfir sumartímann (júní–ágúst)"],
+      ["Tímabil", "Aðeins yfir sumartímann (júní til ágúst)"],
       ["Lengd", "1 klukkustund"],
       ["Brottför", "13:30"],
       ["Heimkoma", "14:30"],
@@ -169,7 +169,7 @@ const tours = [
       ["Mælt er með að taka með", "Hlý föt, myndavél og sólgleraugu ef sólríkt"],
     ] as [string, string][],
     infoEn: [
-      ["Season", "Summer only (June–August)"],
+      ["Season", "Summer only (June to August)"],
       ["Duration", "1 hour"],
       ["Departure", "13:30"],
       ["Return", "14:30"],
@@ -227,8 +227,8 @@ export default function SailingPage() {
         </span>
         <p>
           {is
-            ? "Bátsferðirnar út í Grímsey eru aðeins í boði yfir sumartímann (júní–ágúst). Ekki er siglt utan þess tímabils."
-            : "Boat tours to Grímsey are only available during the summer season (June–August). No sailings take place outside this period."}
+            ? "Bátsferðirnar út í Grímsey eru aðeins í boði yfir sumartímann (júní til ágúst). Ekki er siglt utan þess tímabils."
+            : "Boat tours to Grímsey are only available during the summer season (June to August). No sailings take place outside this period."}
         </p>
       </div>
 

@@ -163,7 +163,7 @@ function BookingRoomsStep({
             day: "numeric",
             month: "short",
           })}
-          {" – "}
+          {is ? " til " : " to "}
           {new Date(searchParams.departure).toLocaleDateString(is ? "is-IS" : "en-GB", {
             day: "numeric",
             month: "short",
@@ -301,7 +301,7 @@ function BookingGuestStep({
                 day: "numeric",
                 month: "long",
               })}
-              {" – "}
+              {is ? " til " : " to "}
               {new Date(searchParams.departure).toLocaleDateString(is ? "is-IS" : "en-GB", {
                 day: "numeric",
                 month: "long",
@@ -445,7 +445,7 @@ function BookingConfirmedStep({
                   is ? "is-IS" : "en-GB",
                   { day: "numeric", month: "long", year: "numeric" }
                 )}
-                {" – "}
+                {is ? " til " : " to "}
                 {new Date(searchParams.departure).toLocaleDateString(
                   is ? "is-IS" : "en-GB",
                   { day: "numeric", month: "long", year: "numeric" }
