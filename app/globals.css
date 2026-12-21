@@ -276,7 +276,7 @@ button {
 
 .hero h1 {
   color: var(--br);
-  font-size: clamp(3.6rem, 6.8vw, 7.5rem);
+  font-size: clamp(3.2rem, 5.8vw, 6.4rem);
   font-weight: 400;
   line-height: 1.05;
   margin-bottom: 1.8rem;
@@ -284,7 +284,7 @@ button {
 }
 
 .hero .hd {
-  font-size: clamp(1.4rem, 2vw, 1.9rem);
+  font-size: clamp(1.25rem, 1.7vw, 1.6rem);
   font-style: italic;
   line-height: 1.5;
   max-width: 680px;
