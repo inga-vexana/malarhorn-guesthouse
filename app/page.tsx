@@ -101,13 +101,12 @@ export default function HomePage() {
           </p>
           <div className="ctas">
             <BookingLink className="bp">{is ? "Bóka herbergi" : "Book room"}</BookingLink>
-            <Link href={is ? "/gisting" : "/accommodation"} className="hlink">
+            <Link href={is ? "/gisting" : "/accommodation"} className="bp">
               {is ? "Skoða gistingu" : "See accommodation"}
             </Link>
           </div>
           <div className="hfoot">
-            <span>Grundargata 17, 520 Drangsnes</span>
-            <a href="tel:+3544614345">+354 461 4345</a>
+            <span>Grundargata 17, 520 Drangsnes, Iceland</span>
           </div>
         </div>
         <div className="him">
