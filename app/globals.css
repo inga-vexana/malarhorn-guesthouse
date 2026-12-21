@@ -2408,9 +2408,7 @@ footer {
 }
 
 .seasonBannerIcon {
-  flex-shrink: 0;
-  font-size: 1.1rem;
-  line-height: 1;
+  display: none;
 }
 
 @media (max-width: 640px) {
