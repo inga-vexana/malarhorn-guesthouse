@@ -47,7 +47,7 @@ const BASE_URL = "https://www.malarhorn.is";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Malarhorn Guesthouse — Drangsnes, Westfjords, Iceland",
+    default: "Malarhorn Guesthouse",
     template: "%s | Malarhorn Guesthouse",
   },
   description:
