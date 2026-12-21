@@ -7,7 +7,6 @@ export function Photo({ src, className = "" }: { src: string; className?: string
 }
 
 export function PageHeader({
-  eyebrow,
   title,
   text,
 }: {
@@ -18,7 +17,6 @@ export function PageHeader({
   return (
     <section className="ph">
       <div className="phi">
-        <p className="ey">{eyebrow}</p>
         <h1>{title}</h1>
         <p>{text}</p>
       </div>

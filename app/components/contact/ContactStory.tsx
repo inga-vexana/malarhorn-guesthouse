@@ -7,12 +7,11 @@ type Props = {
   imageAlt: string;
 };
 
-export default function ContactStory({ eyebrow, title, text, imageAlt }: Props) {
+export default function ContactStory({ title, text, imageAlt }: Props) {
   return (
     <section className="ct-story">
       <div className="ct-story-in">
         <div className="ct-story-text">
-          <p className="ey">{eyebrow}</p>
           <h2 className="st">{title}</h2>
           <p>{text}</p>
         </div>

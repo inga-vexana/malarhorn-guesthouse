@@ -87,11 +87,10 @@ export default function HomePage() {
       />
       <section className="hero">
         <div className="ht">
-          <span className="htag">{is ? "Vestfirðir, Ísland" : "Westfjords, Iceland"}</span>
           <h1>
             {is ? "Velkomin á" : "Welcome to"}
             <br />
-            <em>Malarhorn</em>
+            Malarhorn
             <br />
             Guesthouse
           </h1>
@@ -174,8 +173,7 @@ export default function HomePage() {
             <Photo src={images.about} />
           </div>
           <div className="at">
-            <p className="ey">{is ? "Staður fyrir þig" : "A place for you"}</p>
-            <h2 className="st">{is ? "Meira en bara gisting" : "More than a place to stay"}</h2>
+                <h2 className="st">{is ? "Meira en bara gisting" : "More than a place to stay"}</h2>
             <p>
               {is
                 ? "Á Malarhorni færðu rólega dvöl í einstöku umhverfi, persónulega þjónustu og aðgang að náttúrulífi sem fæst varla annars staðar."
@@ -209,8 +207,7 @@ export default function HomePage() {
       <section className="hp">
         <div className="hpi">
           <div className="hpt">
-            <p className="ey">{is ? "Slökun við sjóinn" : "Local attraction"}</p>
-            <h2 className="st">
+                <h2 className="st">
               {is ? "Upplifðu heitu pottana á Drangsnesi" : "Drangsnes hot pots by the ocean"}
             </h2>
             <p>

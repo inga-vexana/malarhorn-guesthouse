@@ -53,7 +53,6 @@ function BookingSearchStep({
   return (
     <section className="bkSection">
       <div className="bkInner">
-        <p className="ey">{is ? "Bóka gistingu" : "Book your stay"}</p>
         <h1 className="st">{is ? "Veldu dagsetningar" : "Choose your dates"}</h1>
         <form
           className="bkSearchForm"
@@ -296,7 +295,6 @@ function BookingGuestStep({
             />
           )}
           <div className="bkSummaryInfo">
-            <p className="ey">{is ? "Valið herbergi" : "Selected room"}</p>
             <h3>{room.name}</h3>
             <p className="bkSummaryDates">
               {new Date(searchParams.arrival).toLocaleDateString(is ? "is-IS" : "en-GB", {
@@ -441,7 +439,6 @@ function BookingConfirmedStep({
               />
             )}
             <div className="bkSummaryInfo">
-              <p className="ey">{is ? "Herbergi" : "Room"}</p>
               <h3>{room.name}</h3>
               <p className="bkSummaryDates">
                 {new Date(searchParams.arrival).toLocaleDateString(

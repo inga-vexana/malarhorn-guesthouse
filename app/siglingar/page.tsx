@@ -249,7 +249,6 @@ export default function SailingPage() {
 
           {/* Text — right on desktop, below on mobile */}
           <div className="grimsey-text">
-            <p className="ey">{is ? "Um Grímsey" : "About Grímsey"}</p>
             <h2 className="st">{is ? "Sannkölluð náttúruperla" : "A true natural gem"}</h2>
             <p className="grimsey-lead">
               {is
