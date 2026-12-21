@@ -86,13 +86,6 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(lodgingJsonLd).replace(/</g, "\\u003c") }}
       />
       <section className="hero">
-        <div className="him">
-          <div className="himg">
-            <video autoPlay muted loop playsInline>
-              <source src="/hero.mp4" type="video/mp4" />
-            </video>
-          </div>
-        </div>
         <div className="ht">
           <h1>
             {is ? "Velkomin á" : "Welcome to"}
@@ -108,6 +101,13 @@ export default function HomePage() {
           </p>
           <div className="ctas">
             <BookingLink className="bp">{is ? "Bóka herbergi" : "Book room"}</BookingLink>
+          </div>
+        </div>
+        <div className="him">
+          <div className="himg">
+            <video autoPlay muted loop playsInline>
+              <source src="/hero.mp4" type="video/mp4" />
+            </video>
           </div>
         </div>
       </section>
