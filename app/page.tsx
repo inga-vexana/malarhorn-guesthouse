@@ -87,11 +87,10 @@ export default function HomePage() {
       />
       <section className="hero">
         <div className="ht">
-          <span className="htag">{is ? "Vestfirðir, Ísland" : "Westfjords, Iceland"}</span>
           <h1>
             {is ? "Velkomin á" : "Welcome to"}
             <br />
-            <em>Malarhorn</em>
+            Malarhorn
             <br />
             Guesthouse
           </h1>
@@ -102,20 +101,10 @@ export default function HomePage() {
           </p>
           <div className="ctas">
             <BookingLink className="bp">{is ? "Bóka herbergi" : "Book room"}</BookingLink>
+
           </div>
-          <div className="hst">
-            <div>
-              <div className="sn">5</div>
-              <div className="snl">{is ? "Gistimöguleikar" : "Room types"}</div>
-            </div>
-            <div>
-              <div className="sn">3</div>
-              <div className="snl">{is ? "Heitir pottar skammt frá" : "Hot pots nearby"}</div>
-            </div>
-            <div>
-              <div className="sn">2008</div>
-              <div className="snl">{is ? "Stofnað" : "Est."}</div>
-            </div>
+          <div className="hfoot">
+            <span>Grundargata 17, 520 Drangsnes, Iceland</span>
           </div>
         </div>
         <div className="him">
@@ -123,10 +112,6 @@ export default function HomePage() {
             <video autoPlay muted loop playsInline>
               <source src="/hero.mp4" type="video/mp4" />
             </video>
-          </div>
-          <div className="hbg">
-            <div className="hbt">{is ? "Strandir · Vestfirðir" : "Drangsnes · Strandir"}</div>
-            <div className="hbs">{is ? "Ísland" : "Westfjords"}</div>
           </div>
         </div>
       </section>
@@ -174,8 +159,7 @@ export default function HomePage() {
             <Photo src={images.about} />
           </div>
           <div className="at">
-            <p className="ey">{is ? "Staður fyrir þig" : "A place for you"}</p>
-            <h2 className="st">{is ? "Meira en bara gisting" : "More than a place to stay"}</h2>
+                <h2 className="st">{is ? "Meira en bara gisting" : "More than a place to stay"}</h2>
             <p>
               {is
                 ? "Á Malarhorni færðu rólega dvöl í einstöku umhverfi, persónulega þjónustu og aðgang að náttúrulífi sem fæst varla annars staðar."
@@ -209,8 +193,7 @@ export default function HomePage() {
       <section className="hp">
         <div className="hpi">
           <div className="hpt">
-            <p className="ey">{is ? "Slökun við sjóinn" : "Local attraction"}</p>
-            <h2 className="st">
+                <h2 className="st">
               {is ? "Upplifðu heitu pottana á Drangsnesi" : "Drangsnes hot pots by the ocean"}
             </h2>
             <p>

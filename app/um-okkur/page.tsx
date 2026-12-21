@@ -15,9 +15,6 @@ export default function AboutPage() {
         <div className="si2">
           <div className="apg">
             <div>
-              <p className="ey">
-                {is ? "Slakaðu á við sjóinn á Ströndum" : "Relax by the sea in the Westfjords"}
-              </p>
               <h2 className="st">{is ? "Malarhorn" : "Our guesthouse"}</h2>
               <p className="bt">
                 {is
@@ -37,7 +34,6 @@ export default function AboutPage() {
       <section className="hp">
         <div className="hpi">
           <div>
-            <p className="ey">{is ? "Gisting og matur" : "Stay & dine"}</p>
             <h2 className="st">{is ? "Gisting & Malarkaffi" : "Accommodation & restaurant"}</h2>
             <p className="bt">
               {is
@@ -52,7 +48,6 @@ export default function AboutPage() {
         <div className="ai">
           <Photo src={images.unwind} />
           <div>
-            <p className="ey">{is ? "Tími til að slaka á" : "Time to unwind"}</p>
             <h2 className="st">{is ? "Staður til að hægja á sér" : "A place to slow down"}</h2>
             <p className="bt">
               {is

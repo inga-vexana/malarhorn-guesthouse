@@ -35,8 +35,8 @@ const giftCards = [
     id: 3,
     url: "https://gjafabref.reserva.is/malarhornguesthouse/1370",
     image: "/images/giftcards/gc3.jpg",
-    name_is: "Einnar nætur gisting á Malarhorni - allt árið",
-    name_en: "One Night Stay at Malarhorn - Year Round",
+    name_is: "Einnar nætur gisting á Malarhorni, allt árið",
+    name_en: "One Night Stay at Malarhorn, Year Round",
     desc_is:
       "Gisting fyrir tvo í eina nótt í standard herbergi á Malarhorni á Drangsnesi, ásamt morgunverði. Allan ársins hring.",
     desc_en:
@@ -48,8 +48,8 @@ const giftCards = [
     id: 4,
     url: "https://gjafabref.reserva.is/malarhornguesthouse/1371",
     image: "/images/giftcards/gc4.jpg",
-    name_is: "Tveggja nátta gisting á Malarhorni - allt árið",
-    name_en: "Two Night Stay at Malarhorn - Year Round",
+    name_is: "Tveggja nátta gisting á Malarhorni, allt árið",
+    name_en: "Two Night Stay at Malarhorn, Year Round",
     desc_is:
       "Gisting fyrir tvo í tvær nætur í standard herbergi á Malarhorni á Drangsnesi, ásamt morgunverði. Allan ársins hring.",
     desc_en:
@@ -122,8 +122,8 @@ export default function GiftCardPage() {
         title={is ? "Gjafabréf" : "Gift Cards"}
         text={
           is
-            ? "Gefðu ástvin þínum upplifun sem varir - dvöl við hafið á Malarhorni."
-            : "Give your loved ones an experience that lasts — a stay by the sea at Malarhorn."
+            ? "Gefðu ástvin þínum upplifun sem varir. Dvöl við hafið á Malarhorni."
+            : "Give your loved ones an experience that lasts. A stay by the sea at Malarhorn."
         }
       />
 

@@ -53,7 +53,6 @@ function BookingSearchStep({
   return (
     <section className="bkSection">
       <div className="bkInner">
-        <p className="ey">{is ? "Bóka gistingu" : "Book your stay"}</p>
         <h1 className="st">{is ? "Veldu dagsetningar" : "Choose your dates"}</h1>
         <form
           className="bkSearchForm"
@@ -164,7 +163,7 @@ function BookingRoomsStep({
             day: "numeric",
             month: "short",
           })}
-          {" – "}
+          {is ? " til " : " to "}
           {new Date(searchParams.departure).toLocaleDateString(is ? "is-IS" : "en-GB", {
             day: "numeric",
             month: "short",
@@ -296,14 +295,13 @@ function BookingGuestStep({
             />
           )}
           <div className="bkSummaryInfo">
-            <p className="ey">{is ? "Valið herbergi" : "Selected room"}</p>
             <h3>{room.name}</h3>
             <p className="bkSummaryDates">
               {new Date(searchParams.arrival).toLocaleDateString(is ? "is-IS" : "en-GB", {
                 day: "numeric",
                 month: "long",
               })}
-              {" – "}
+              {is ? " til " : " to "}
               {new Date(searchParams.departure).toLocaleDateString(is ? "is-IS" : "en-GB", {
                 day: "numeric",
                 month: "long",
@@ -441,14 +439,13 @@ function BookingConfirmedStep({
               />
             )}
             <div className="bkSummaryInfo">
-              <p className="ey">{is ? "Herbergi" : "Room"}</p>
               <h3>{room.name}</h3>
               <p className="bkSummaryDates">
                 {new Date(searchParams.arrival).toLocaleDateString(
                   is ? "is-IS" : "en-GB",
                   { day: "numeric", month: "long", year: "numeric" }
                 )}
-                {" – "}
+                {is ? " til " : " to "}
                 {new Date(searchParams.departure).toLocaleDateString(
                   is ? "is-IS" : "en-GB",
                   { day: "numeric", month: "long", year: "numeric" }

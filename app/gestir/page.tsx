@@ -63,13 +63,13 @@ export default function GuestPage() {
               is ? "Vetraropnun" : "Winter hours",
               is
                 ? "Þriðjudaga, miðvikudaga og föstudaga 15:00 - 18:00"
-                : "Tuesdays, Wednesdays and Fridays 15:00 - 18:00",
+                : "Tuesdays, Wednesdays and Fridays 15:00 to 18:00",
             ],
             [
               is ? "Helgaropnun (vetur)" : "Weekends (winter)",
               is
                 ? "Laugardaga og sunnudaga 13:00 - 17:00"
-                : "Saturdays and Sundays 13:00 - 17:00",
+                : "Saturdays and Sundays 13:00 to 17:00",
             ],
             [
               is ? "Sumartími" : "Summer season",
@@ -79,7 +79,7 @@ export default function GuestPage() {
             ],
             [
               is ? "Sumaropnun" : "Summer hours",
-              is ? "Alla daga 11:00 - 18:00" : "Every day 11:00 - 18:00",
+              is ? "Alla daga 11:00 to 18:00" : "Every day 11:00 to 18:00",
             ],
           ]}
         />
@@ -87,8 +87,8 @@ export default function GuestPage() {
           title={is ? "Siglingar til Grímsey" : "Sailing to Grímsey"}
           note={
             is
-              ? "Bátsferðirnar út í Grímsey eru aðeins í boði yfir sumartímann (júní–ágúst). Ekki er siglt utan þess tímabils."
-              : "Boat trips to Grímsey are only available during the summer season (June–August). There are no sailings outside this period."
+              ? "Bátsferðirnar út í Grímsey eru aðeins í boði yfir sumartímann (júní til ágúst). Ekki er siglt utan þess tímabils."
+              : "Boat trips to Grímsey are only available during the summer season (June to August). There are no sailings outside this period."
           }
           rows={[
             [
@@ -113,7 +113,7 @@ export default function GuestPage() {
               is ? "Vetraropnun" : "Winter hours",
               is
                 ? "Alla virka daga 09:30 - 10:30 og 13:00 - 18:00"
-                : "Weekdays 09:30 - 10:30 and 13:00 - 18:00",
+                : "Weekdays 09:30 to 10:30 and 13:00 to 18:00",
             ],
             [
               is ? "Helgar (vetur)" : "Weekends (winter)",
@@ -122,16 +122,16 @@ export default function GuestPage() {
             [
               is ? "Sumaropnun" : "Summer hours",
               is
-                ? "Mánudaga - fimmtudaga 09:00 - 18:00"
-                : "Monday - Thursday 09:00 - 18:00",
+                ? "Mánudaga til fimmtudaga 09:00 til 18:00"
+                : "Monday to Thursday 09:00 to 18:00",
             ],
             [
               is ? "Föstudagar (sumar)" : "Fridays (summer)",
-              "09:00 - 19:00",
+              "09:00 to 19:00",
             ],
             [
               is ? "Laugardagar (sumar)" : "Saturdays (summer)",
-              "11:00 - 15:00",
+              "11:00 to 15:00",
             ],
             [
               is ? "Sunnudagar (sumar)" : "Sundays (summer)",

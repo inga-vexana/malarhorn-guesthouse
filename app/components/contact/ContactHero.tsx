@@ -6,7 +6,7 @@ type Props = {
   text: string;
 };
 
-export default function ContactHero({ eyebrow, title, text }: Props) {
+export default function ContactHero({ title, text }: Props) {
   return (
     <section className="ct-hero">
       <Image
@@ -19,7 +19,6 @@ export default function ContactHero({ eyebrow, title, text }: Props) {
       />
       <div className="ct-hero-shade" aria-hidden="true" />
       <div className="ct-hero-in">
-        <p className="ct-hero-ey">{eyebrow}</p>
         <h1>{title}</h1>
         <p className="ct-hero-text">{text}</p>
       </div>

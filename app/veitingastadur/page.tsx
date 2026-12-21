@@ -250,7 +250,6 @@ export default function RestaurantPage() {
           <div className="rg2">
             <Photo src={images.restaurant} />
             <div>
-              <p className="ey">Malarkaffi</p>
               <h2 className="st">{is ? "Njóttu góðs matar og drykkja með einstöku útsýni yfir hafið" : "Enjoy lunch, dinner and drinks with beautiful ocean views"}</h2>
               <p className="bt">
                 {is

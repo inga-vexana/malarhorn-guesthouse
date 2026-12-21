@@ -7,18 +7,16 @@ export function Photo({ src, className = "" }: { src: string; className?: string
 }
 
 export function PageHeader({
-  eyebrow,
   title,
   text,
 }: {
   eyebrow: string;
   title: string;
-  text: string;
+  text: React.ReactNode;
 }) {
   return (
     <section className="ph">
       <div className="phi">
-        <p className="ey">{eyebrow}</p>
         <h1>{title}</h1>
         <p>{text}</p>
       </div>
