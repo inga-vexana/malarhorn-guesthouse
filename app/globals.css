@@ -180,7 +180,7 @@ button {
 
 .lgt {
   border: 1.5px solid var(--l3);
-  border-radius: 20px;
+  border-radius: 10px;
   display: flex;
   overflow: hidden;
 }
@@ -600,7 +600,7 @@ button {
 .sct {
   align-items: center;
   border: 1px solid var(--gold);
-  border-radius: 999px;
+  border-radius: 8px;
   color: var(--gold);
   display: flex;
   font-family: var(--font-sans, Jost, Arial, sans-serif);
@@ -2660,7 +2660,7 @@ footer {
 .cc-toggle-track {
   background: var(--l3);
   border: 0;
-  border-radius: 999px;
+  border-radius: 8px;
   cursor: pointer;
   display: inline-flex;
   height: 26px;
@@ -2840,7 +2840,7 @@ footer {
 .veganBadge {
   align-items: center;
   border: 1px solid #5a9a5a;
-  border-radius: 20px;
+  border-radius: 10px;
   color: #4a8a4a;
   display: inline-flex;
   font-family: var(--font-sans, Jost, Arial, sans-serif);
@@ -4671,20 +4671,20 @@ body:has(.introLoader) .navClear .logo {
 .bs,
 .gst-bk,
 .hxBook {
-  border-radius: 999px;
+  border-radius: 8px;
 }
 
 .photo {
-  border-radius: 28px;
+  border-radius: 12px;
 }
 
 .ab .aw .photo {
-  border-radius: 28px;
+  border-radius: 12px;
 }
 
 .hp .photo,
 .hpi .photo {
-  border-radius: 28px;
+  border-radius: 12px;
 }
 
 .sv {
@@ -4702,7 +4702,7 @@ body:has(.introLoader) .navClear .logo {
 .sv .sc {
   background: var(--l2);
   border: 0;
-  border-radius: 28px;
+  border-radius: 12px;
   padding: 2.6rem 2.4rem;
   transition: background 0.25s, transform 0.25s;
 }
@@ -4719,7 +4719,7 @@ body:has(.introLoader) .navClear .logo {
 
 .hp {
   background: var(--l2);
-  border-radius: 36px;
+  border-radius: 16px;
   margin: 2rem 1.5rem 3rem;
 }
 
