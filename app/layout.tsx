@@ -120,7 +120,7 @@ export default async function RootLayout({
   const htmlLang = pathname.startsWith("/en") ? "en" : "is";
 
   return (
-    <html lang={htmlLang} className={`${cormorant.variable} ${jost.variable} bg-[#f4f0e8]`}>
+    <html lang={htmlLang} className={`${cormorant.variable} ${jost.variable} bg-[#f7f7f2]`}>
       <head>
         {/*
           Google Consent Mode v2 (Basic Consent Mode): initializes dataLayer
