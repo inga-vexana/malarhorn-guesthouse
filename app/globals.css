@@ -4781,5 +4781,5 @@ footer .cc-footer-link {
 }
 
 .fc a[href^="mailto:"] {
-  margin-top: 1.4rem;
+  margin-top: 0;
 }
