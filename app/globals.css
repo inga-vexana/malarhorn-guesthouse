@@ -4516,11 +4516,11 @@ body:has(.introLoader) .navClear .logo {
 
 .hx h1 {
   color: #faf7f2;
-  font-family: var(--font-sans, Jost, Arial, sans-serif);
-  font-size: clamp(2.1rem, 4.8vw, 4.6rem);
-  font-weight: 300;
-  letter-spacing: -0.02em;
-  line-height: 1.12;
+  font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
+  font-size: clamp(2.4rem, 5.4vw, 5.2rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
   margin-bottom: 2.6rem;
   text-shadow: 0 2px 24px rgb(26 24 20 / 35%);
 }
