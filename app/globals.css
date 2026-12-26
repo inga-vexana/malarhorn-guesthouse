@@ -1629,7 +1629,7 @@ footer {
 }
 
 .fb p {
-  color: #f1ebe2;
+  color: #d6c6a6;
   font-family: var(--font-sans, Jost, Arial, sans-serif);
   font-size: 0.88rem;
   font-weight: 300;
@@ -1637,7 +1637,7 @@ footer {
 }
 
 .fc h4 {
-  color: #f1ebe2;
+  color: #d6c6a6;
   font-family: var(--font-sans, Jost, Arial, sans-serif);
   font-size: 0.75rem;
   font-weight: 500;
@@ -1652,7 +1652,7 @@ footer {
 
 .fc p,
 .fc a {
-  color: #f1ebe2;
+  color: #d6c6a6;
   display: block;
   font-family: var(--font-sans, Jost, Arial, sans-serif);
   font-size: 0.88rem;
@@ -1672,7 +1672,7 @@ footer {
 
 .fb2 p,
 .fb2 a {
-  color: #f1ebe2;
+  color: #d6c6a6;
   font-family: var(--font-sans, Jost, Arial, sans-serif);
   font-size: 0.72rem;
   font-weight: 300;
@@ -1689,17 +1689,18 @@ footer {
 .fso a {
   border: 1px solid rgb(241 235 226 / 55%);
   border-radius: 8px;
-  color: #f1ebe2;
-  font-size: 0.8rem;
-  font-weight: 400;
-  letter-spacing: 0.1em;
-  padding: 0.55rem 1.1rem;
-  text-transform: uppercase;
+  color: #d6c6a6;
+  align-items: center;
+  display: inline-flex;
+  height: 2.6rem;
+  justify-content: center;
+  padding: 0;
   transition: background 0.2s, color 0.2s;
+  width: 2.6rem;
 }
 
 .fso a:hover {
-  background: #f1ebe2;
+  background: #d6c6a6;
   color: #2a1f17;
   opacity: 1;
 }
@@ -4758,7 +4759,7 @@ footer a,
 footer span,
 footer li,
 footer div {
-  color: #f1ebe2;
+  color: #d6c6a6;
 }
 
 footer a:hover {
@@ -4766,6 +4767,11 @@ footer a:hover {
 }
 
 footer button {
-  color: #f1ebe2;
+  color: #d6c6a6;
+  opacity: 1;
+}
+
+footer .cc-footer-link {
+  color: #d6c6a6;
   opacity: 1;
 }
