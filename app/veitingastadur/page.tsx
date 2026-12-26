@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { useSafeLang } from "../components/LangContext";
-import { PageHeader, Photo } from "../components/shared";
 import { images, MENU } from "../lib/constants";
 
 const BASE_URL = "https://www.malarhorn.is";
@@ -213,10 +212,20 @@ function DrinkItems({ items }: { items: DrinkItem[] }) {
   );
 }
 
+const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Grundargata+17+520+Drangsnes";
+
 export default function RestaurantPage() {
   const { lang } = useSafeLang();
   const is = lang === "is";
   const [menuTab, setMenuTab] = useState<"lunch" | "dinner" | "drinks">("lunch");
+
+  const gallery = [
+    { src: images.stayDine, alt: is ? "Réttir á borðinu í Malarkaffi" : "Dishes on the table at Malarkaffi" },
+    { src: images.restaurant, alt: is ? "Gestir skála í Malarkaffi" : "Guests toasting at Malarkaffi" },
+    { src: images.about, alt: is ? "Malarhorn við sjóinn" : "Malarhorn by the sea" },
+    { src: images.unwind, alt: is ? "Sólarlag við Steingrímsfjörð" : "Sunset over the fjord" },
+    { src: images.hotPots, alt: is ? "Útsýni frá Malarhorni" : "View from Malarhorn" },
+  ];
 
   return (
     <>
@@ -224,79 +233,59 @@ export default function RestaurantPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(restaurantJsonLd).replace(/</g, "\\u003c") }}
       />
-      <PageHeader
-        eyebrow={is ? "Matur og drykkur" : "Food & drink"}
-        title={is ? "Veitingastaður" : "Restaurant"}
-        text={
-          is
-            ? "Ferskt íslenskt hráefni í hlýu andrúmslofti rétt við hafið."
-            : "Fresh Icelandic flavors in a warm, welcoming atmosphere right by the sea."
-        }
-      />
 
-      <div className="seasonBanner">
-        <span className="seasonBannerIcon" aria-hidden="true">
-          ☀
-        </span>
-        <p>
-          {is
-                ? "Malarkaffi er aðeins opið yfir sumartímann. Síðasti opnunardagur er 30. september."
-                : "Malarkaffi is only open during the summer season. The last day open is September 30."}
-        </p>
-      </div>
-
-      <section className="sec">
-        <div className="si2">
-          <div className="rg2">
-            <Photo src={images.restaurant} />
-            <div>
-              <h2 className="st">{is ? "Njóttu góðs matar og drykkja með einstöku útsýni yfir hafið" : "Enjoy lunch, dinner and drinks with beautiful ocean views"}</h2>
-              <p className="bt">
-                {is
-                  ? "Malarkaffi er fjölskyldurekinn veitingastaður með ferskan fisk, íslenskt lambakjöt og heimilislegan mat úr staðbundnu hráefni."
-                  : "Malarkaffi is a family-run restaurant offering fresh Icelandic ingredients, fresh fish, Icelandic lamb, traditional soups, and homemade bread."}
-              </p>
-              <span className="sct" style={{ marginBottom: "1rem" }}>
-                {is ? "Lokað" : "Closed"}
-              </span>
-              <p className="bt">
-                {is ? "Velkomin á Malarkaffi." : "Open daily during summer for breakfast, lunch, and dinner."}
-              </p>
-              <div className="bq">
-                {is
-                  ? "Velkomin á Malarkaffi, þar sem góður matur, hlýleg gestrisni og hafið mætast."
-                  : "Welcome to Malarkaffi, where good food, warm hospitality and the ocean come together."}
-              </div>
-              <p className="bt" style={{ marginTop: "1.25rem" }}>
-                {is
-                  ? "Hádegisverði sumarsins er lokið hjá Malarkaffi. Við þökkum kærlega fyrir frábært sumar."
-                  : "Malarkaffi's summer lunch service has now ended. Thank you so much for a wonderful summer."}
-              </p>
+      <section className="rstHero" style={{ backgroundImage: `url("${images.restaurant}")` }}>
+        <div className="rstHeroInner">
+          <h1 className="rstHeroTitle">
+            {is ? "Matur úr firðinum, eldaður samdægurs" : "Food from the fjord, cooked the same day"}
+          </h1>
+          <div className="rstHeroSide">
+            <p className="rstHeroText">
+              {is
+                ? "Malarkaffi er fjölskyldurekinn veitingastaður með ferskan fisk, íslenskt lambakjöt og heimilislegan mat úr staðbundnu hráefni."
+                : "Malarkaffi is a family-run restaurant serving fresh fish, Icelandic lamb and homely food from local ingredients."}
+            </p>
+            <p className="rstHeroNote">
+              {is
+                ? "Opið yfir sumartímann. Síðasti opnunardagur er 30. september."
+                : "Open during the summer season. The last day open is September 30."}
+            </p>
+            <div className="rstHeroActions">
+              <a className="rstBtn" href="tel:+3544614345">
+                {is ? "Panta borð" : "Reserve a table"}
+              </a>
+              <a className="rstLink" href="#matsedill">
+                {is ? "Sjá matseðil" : "See the menu"}
+              </a>
             </div>
           </div>
         </div>
       </section>
-      <section className="mnuWrap">
-        <div className="mnuInner">
-          <div className="mnuTabs">
-            <button
-              className={`mnuTab${menuTab === "lunch" ? " on" : ""}`}
-              onClick={() => setMenuTab("lunch")}
-            >
-              {is ? "Hádegismatseðill" : "Lunch Menu"}
-            </button>
-            <button
-              className={`mnuTab${menuTab === "dinner" ? " on" : ""}`}
-              onClick={() => setMenuTab("dinner")}
-            >
-              {is ? "Kvöldmatseðill" : "Dinner Menu"}
-            </button>
-            <button
-              className={`mnuTab${menuTab === "drinks" ? " on" : ""}`}
-              onClick={() => setMenuTab("drinks")}
-            >
-              {is ? "Drykkjarlisti" : "Drinks"}
-            </button>
+
+      <section className="mnuWrap rstMenu" id="matsedill">
+        <div className="rstMenuInner">
+          <h2 className="rstMenuTitle">{is ? "Matseðill" : "Menu"}</h2>
+          <p className="rstMenuSub">
+            {is ? "Láttu vita ef þú ert með ofnæmi eða óþol." : "Please let us know if you have any allergies or intolerances."}
+          </p>
+          <div className="mnuTabs" role="tablist">
+            {(
+              [
+                ["lunch", is ? "Hádegismatseðill" : "Lunch Menu"],
+                ["dinner", is ? "Kvöldmatseðill" : "Dinner Menu"],
+                ["drinks", is ? "Drykkjarlisti" : "Drinks"],
+              ] as const
+            ).map(([key, label]) => (
+              <button
+                key={key}
+                role="tab"
+                aria-selected={menuTab === key}
+                className={`mnuTab${menuTab === key ? " on" : ""}`}
+                onClick={() => setMenuTab(key)}
+              >
+                {label}
+              </button>
+            ))}
           </div>
           {menuTab === "lunch" && (
             <>
@@ -342,6 +331,68 @@ export default function RestaurantPage() {
               <DrinkItems items={drinksSoda} />
             </>
           )}
+        </div>
+      </section>
+
+      <section className="rstStory">
+        <div className="rstStoryInner">
+          <div className="rstStoryImg" style={{ backgroundImage: `url("${images.stayDine}")` }} role="img" aria-label={is ? "Heimilismatur í Malarkaffi" : "Homely food at Malarkaffi"} />
+          <div className="rstStoryCard">
+            <h2 className="rstH2">{is ? "Njóttu góðs matar við hafið" : "Good food by the ocean"}</h2>
+            <p className="rstP">
+              {is
+                ? "Velkomin á Malarkaffi, þar sem góður matur, hlýleg gestrisni og hafið mætast. Ferskur fiskur, íslenskt lambakjöt, heimagerðar súpur og nýbakað brauð."
+                : "Welcome to Malarkaffi, where good food, warm hospitality and the ocean come together. Fresh fish, Icelandic lamb, homemade soups and freshly baked bread."}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="rstGallerySec">
+        <div className="rstWrap">
+          <h2 className="rstH2">{is ? "Af borðinu" : "From the table"}</h2>
+          <div className="rstGallery">
+            {gallery.map((g, i) => (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img key={i} src={g.src} alt={g.alt} loading="lazy" className={i === 0 ? "rstGalleryBig" : ""} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="rstOpen">
+        <div className="rstWrap rstOpenGrid">
+          <div>
+            <h2 className="rstH2">{is ? "Opið" : "Opening hours"}</h2>
+            <p className="rstP" style={{ marginBottom: "0.6rem" }}>Grundargata 17, 520 Drangsnes</p>
+            <a className="rstUnderline" href={MAPS_URL} target="_blank" rel="noopener noreferrer">
+              {is ? "Opna í Google Maps" : "Open in Google Maps"}
+            </a>
+            <dl className="rstHours">
+              <div>
+                <dt>{is ? "Sumar" : "Summer"}</dt>
+                <dd>{is ? "Opið daglega" : "Open daily"}</dd>
+              </div>
+              <div>
+                <dt>{is ? "Frá 1. október til næsta sumars" : "From October 1 until next summer"}</dt>
+                <dd>{is ? "Lokað" : "Closed"}</dd>
+              </div>
+            </dl>
+          </div>
+          <div className="rstOpenImg" style={{ backgroundImage: `url("${images.restaurant}")` }} role="img" aria-label={is ? "Gestir í Malarkaffi" : "Guests at Malarkaffi"} />
+        </div>
+      </section>
+
+      <section className="rstCta" style={{ backgroundImage: `url("${images.hotPots}")` }}>
+        <div className="rstCtaInner">
+          <h2 className="rstCtaTitle">{is ? "Eigum við að taka frá borð?" : "Shall we reserve a table?"}</h2>
+          <p className="rstCtaText">
+            {is ? "Segðu okkur hvenær þið komið og hvað þið eruð mörg." : "Tell us when you are coming and how many you are."}
+          </p>
+          <div className="rstHeroActions">
+            <a className="rstBtn" href="tel:+3544614345">+354 461 4345</a>
+            <a className="rstLink" href="mailto:malarhorn@malarhornguesthouse.is">malarhorn@malarhornguesthouse.is</a>
+          </div>
         </div>
       </section>
     </>

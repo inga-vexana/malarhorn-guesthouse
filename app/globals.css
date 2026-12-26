@@ -4925,3 +4925,408 @@ footer .cc-footer-link {
     grid-template-columns: 1fr;
   }
 }
+
+/* ── Restaurant page ── */
+.rstHero {
+  align-items: flex-end;
+  background-color: var(--sg);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  min-height: 88vh;
+  position: relative;
+}
+
+.rstHero::before {
+  background: linear-gradient(to top, rgb(42 31 23 / 92%) 5%, rgb(42 31 23 / 45%) 55%, rgb(42 31 23 / 30%));
+  content: "";
+  inset: 0;
+  position: absolute;
+}
+
+.rstHeroInner {
+  align-items: flex-end;
+  display: grid;
+  gap: 3rem;
+  grid-template-columns: 1.3fr 1fr;
+  margin: 0 auto;
+  max-width: 1280px;
+  padding: 6rem 2.5rem 4rem;
+  position: relative;
+  width: 100%;
+}
+
+.rstHeroTitle {
+  color: var(--w);
+  font-size: clamp(2.8rem, 5.6vw, 5.6rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+
+.rstHeroText,
+.rstHeroNote {
+  color: var(--l);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.rstHeroNote {
+  color: var(--gold-light);
+  font-size: 0.92rem;
+  margin: 0.8rem 0 1.6rem;
+}
+
+.rstHeroActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+}
+
+.rstBtn {
+  border: 1px solid var(--w);
+  color: var(--w);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  padding: 1rem 2.2rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background 0.25s, color 0.25s;
+}
+
+.rstBtn:hover {
+  background: var(--w);
+  color: var(--sg);
+}
+
+.rstLink {
+  border-bottom: 1px solid currentcolor;
+  color: var(--w);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 0.95rem;
+  padding-bottom: 0.15rem;
+  text-decoration: none;
+}
+
+/* Menu (dark) */
+.mnuWrap.rstMenu {
+  background: var(--sg);
+  color: var(--l);
+  padding: 6rem 0 7rem;
+}
+
+.rstMenu .rstMenuInner {
+  margin: 0 auto;
+  max-width: 1100px;
+  padding: 0 2.5rem;
+}
+
+.rstMenuTitle {
+  color: var(--w);
+  font-size: clamp(2.6rem, 4.5vw, 4rem);
+  font-weight: 400;
+  text-align: center;
+}
+
+.rstMenuSub {
+  color: var(--gold-light);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 1rem;
+  margin: 0.8rem 0 2.5rem;
+  text-align: center;
+}
+
+.rstMenu .mnuTabs {
+  border-bottom-color: rgb(255 255 255 / 15%);
+  flex-wrap: wrap;
+}
+
+.rstMenu .mnuTab {
+  color: var(--gold-light);
+}
+
+.rstMenu .mnuTab.on {
+  border-bottom-color: var(--w);
+  color: var(--w);
+}
+
+.rstMenu .mnuCatHd {
+  color: var(--w);
+  font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
+  font-size: 1.9rem;
+  letter-spacing: 0;
+  margin: 3.5rem 0 1.4rem;
+  text-align: left;
+  text-transform: none;
+}
+
+.rstMenu .mnuCatHd::after {
+  display: none;
+}
+
+.rstMenu .mnuItems {
+  border: 0;
+  column-gap: 4rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.rstMenu .mnuItem {
+  border-bottom: 0;
+  padding: 0 0 1.4rem;
+}
+
+.rstMenu .mnuItemRow {
+  border-bottom: 1px dotted rgb(255 255 255 / 35%);
+  padding-bottom: 0.45rem;
+}
+
+.rstMenu .mnuItemName {
+  color: var(--w);
+  font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+
+.rstMenu .mnuItemPrice {
+  color: var(--l);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 0.95rem;
+}
+
+.rstMenu .mnuItemDesc {
+  color: var(--l3);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 0.95rem;
+  font-style: normal;
+  font-weight: 300;
+  margin-top: 0.55rem;
+}
+
+.rstMenu .veganBadge {
+  border-color: var(--gold-light);
+  color: var(--gold-light);
+}
+
+/* Story card */
+.rstStory {
+  background: var(--w);
+  padding: 6rem 2.5rem;
+}
+
+.rstStoryInner {
+  margin: 0 auto;
+  max-width: 1100px;
+  position: relative;
+}
+
+.rstStoryImg {
+  aspect-ratio: 4 / 3;
+  background-position: center;
+  background-size: cover;
+  width: 65%;
+}
+
+.rstStoryCard {
+  background: var(--l2);
+  max-width: 480px;
+  padding: 3rem;
+  position: absolute;
+  right: 0;
+  top: 22%;
+}
+
+.rstH2 {
+  color: var(--br);
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 1.2rem;
+}
+
+.rstP {
+  color: var(--t2);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+/* Gallery */
+.rstWrap {
+  margin: 0 auto;
+  max-width: 1100px;
+}
+
+.rstGallerySec {
+  background: var(--w);
+  padding: 2rem 2.5rem 6rem;
+}
+
+.rstGallery {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 260px 260px;
+}
+
+.rstGallery img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.rstGalleryBig {
+  grid-row: span 2;
+}
+
+/* Opening hours */
+.rstOpen {
+  background: var(--l2);
+  padding: 6rem 2.5rem;
+}
+
+.rstOpenGrid {
+  align-items: center;
+  display: grid;
+  gap: 5rem;
+  grid-template-columns: 1fr 1.1fr;
+}
+
+.rstOpenImg {
+  aspect-ratio: 5 / 4;
+  background-position: center;
+  background-size: cover;
+}
+
+.rstUnderline {
+  border-bottom: 1px solid currentcolor;
+  color: var(--tc);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.rstHours {
+  margin-top: 2rem;
+}
+
+.rstHours > div {
+  border-top: 1px solid var(--l3);
+  display: flex;
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 0.98rem;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 0.9rem 0;
+}
+
+.rstHours > div:last-child {
+  border-bottom: 1px solid var(--l3);
+}
+
+.rstHours dt {
+  font-weight: 500;
+}
+
+/* CTA */
+.rstCta {
+  align-items: flex-end;
+  background-color: var(--sg);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  min-height: 60vh;
+  position: relative;
+}
+
+.rstCta::before {
+  background: linear-gradient(to top, rgb(42 31 23 / 90%), rgb(42 31 23 / 45%));
+  content: "";
+  inset: 0;
+  position: absolute;
+}
+
+.rstCtaInner {
+  margin: 0 auto;
+  max-width: 1280px;
+  padding: 5rem 2.5rem;
+  position: relative;
+  width: 100%;
+}
+
+.rstCtaTitle {
+  color: var(--w);
+  font-size: clamp(2.6rem, 5vw, 5rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.rstCtaText {
+  color: var(--l);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 1.05rem;
+  font-weight: 300;
+  margin: 1rem 0 2rem;
+}
+
+@media (max-width: 900px) {
+  .rstHeroInner,
+  .rstOpenGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .rstHeroInner {
+    padding: 6rem 1.25rem 3rem;
+  }
+
+  .rstMenu .rstMenuInner {
+    padding: 0 1.25rem;
+  }
+
+  .rstMenu .mnuItems {
+    grid-template-columns: 1fr;
+  }
+
+  .rstStory {
+    padding: 3rem 1.25rem;
+  }
+
+  .rstStoryImg {
+    width: 100%;
+  }
+
+  .rstStoryCard {
+    margin: -3rem 1rem 0;
+    max-width: none;
+    padding: 2rem;
+    position: relative;
+    top: 0;
+  }
+
+  .rstGallerySec,
+  .rstOpen {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .rstGallery {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 200px 200px 200px;
+  }
+
+  .rstGalleryBig {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
+  .rstCtaInner {
+    padding: 4rem 1.25rem;
+  }
+}
