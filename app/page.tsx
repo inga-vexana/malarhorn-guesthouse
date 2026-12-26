@@ -105,9 +105,9 @@ export default function HomePage() {
         <div className="hxCopy">
           <h1>
             <span className="sr-only">Malarhorn Guesthouse: </span>
-            {is ? "Kyrrlát gisting við hafið," : "A quiet stay by the sea,"}
-            <br />
-            {is ? "í hjarta Strandanna" : "in the heart of Strandir"}
+            {is
+              ? "Þar sem hafið, fjöllin og náttúran skapa einstaka upplifun."
+              : "Where the ocean, mountains and nature create a truly unique experience."}
           </h1>
           <BookingLink className="hxBook">{is ? "Bóka herbergi" : "Book a room"}</BookingLink>
         </div>

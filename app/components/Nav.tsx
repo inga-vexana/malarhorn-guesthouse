@@ -61,33 +61,34 @@ export default function Nav() {
   return (
     <>
       <nav className={`nav ${isHome ? "navHome" : ""} ${overHero ? "navClear" : ""}`}>
-        {overHero ? (
-          <>
-            <span className="hnLoc">
-              {activeLang === "is" ? "Drangsnes · Vestfirðir" : "Drangsnes · Westfjords"}
-            </span>
-            <Link className="hnMark" href={localize("home")} aria-label="Malarhorn home">
-              Malarhorn
-            </Link>
-            <button
-              className="hnMenu"
-              onClick={() => setMenuOpen((o) => !o)}
-              aria-expanded={menuOpen}
-            >
-              {menuOpen
-                ? activeLang === "is"
-                  ? "Loka"
-                  : "Close"
-                : activeLang === "is"
-                  ? "Valmynd"
-                  : "Menu"}
-            </button>
-          </>
-        ) : (
-          <>
-        <Link className="logo" href={localize("home")} aria-label="Malarhorn home">
+        <Link
+          className={`logo ${overHero ? "logoWhite" : ""}`}
+          href={localize("home")}
+          aria-label="Malarhorn home"
+        >
           <img src={LOGO} alt="Malarhorn" />
         </Link>
+        {overHero ? (
+          <button
+            className="hnBurger"
+            onClick={() => setMenuOpen((o) => !o)}
+            aria-label={
+              menuOpen
+                ? activeLang === "is"
+                  ? "Loka valmynd"
+                  : "Close menu"
+                : activeLang === "is"
+                  ? "Opna valmynd"
+                  : "Open menu"
+            }
+            aria-expanded={menuOpen}
+          >
+            <span className={`hnBar ${menuOpen ? "hnBar1Open" : ""}`} />
+            <span className={`hnBar ${menuOpen ? "hnBar2Open" : ""}`} />
+            <span className={`hnBar ${menuOpen ? "hnBar3Open" : ""}`} />
+          </button>
+        ) : (
+          <>
         <ul className="nl">
           {t.nav.map(([key, label]) => (
             <li key={key}>
