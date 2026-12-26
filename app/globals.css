@@ -9,12 +9,12 @@
   --l: #f7f7f2;
   --l2: #e6e9de;
   --l3: #cfd5c3;
-  --sg: #6a6e46;
-  --sd: #55593a;
+  --sg: #2a1f17;
+  --sd: #3d2e23;
   --sl: #e6e9de;
   --season-banner: #cfd5c3;
-  --tc: #6a6e46;
-  --tl: #a9b08a;
+  --tc: #2a1f17;
+  --tl: #b8a88c;
   --br: #2a1f17;
   --bm: #5a4a3c;
   --bl: #8a7b6c;
@@ -24,8 +24,8 @@
   --tx: #2a1f17;
   --t2: #4d3d30;
   /* Gold accent */
-  --gold: #55593a;
-  --gold-light: #a9b08a;
+  --gold: #3d2e23;
+  --gold-light: #b8a88c;
 }
 
 body {
