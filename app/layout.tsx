@@ -30,6 +30,18 @@ const cormorant = localFont({
   display: "swap",
 });
 
+const garamond = localFont({
+  src: [
+    {
+      path: "./fonts/eb-garamond-400.ttf",
+      weight: "400",
+      style: "normal",
+    },
+  ],
+  variable: "--font-intro",
+  display: "swap",
+});
+
 const jost = localFont({
   src: [
     {
@@ -120,7 +132,7 @@ export default async function RootLayout({
   const htmlLang = pathname.startsWith("/en") ? "en" : "is";
 
   return (
-    <html lang={htmlLang} className={`${cormorant.variable} ${jost.variable} bg-[#f4f0e8]`}>
+    <html lang={htmlLang} className={`${cormorant.variable} ${garamond.variable} ${jost.variable} bg-[#f4f0e8]`}>
       <head>
         {/*
           Google Consent Mode v2 (Basic Consent Mode): initializes dataLayer
