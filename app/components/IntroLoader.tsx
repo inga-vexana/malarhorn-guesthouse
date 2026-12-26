@@ -17,11 +17,9 @@ export default function IntroLoader() {
 
   return (
     <div className="introLoader" aria-hidden="true">
-      <div className="introFly">
-        <div className="introMark">
-          <span className="introName">Malarhorn</span>
-          <span className="introTag">Guesthouse</span>
-        </div>
+      <div className="introMark">
+        <span className="introName">Malarhorn</span>
+        <span className="introTag">Guesthouse</span>
       </div>
     </div>
   );
