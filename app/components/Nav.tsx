@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useSafeLang } from "./LangContext";
@@ -26,9 +26,20 @@ const pageToPath: Record<string, { is: string; en: string }> = {
 export default function Nav() {
   const { lang, setLang, mounted } = useSafeLang();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
   const t = translations[mounted ? lang : "en"];
   const activeLang = mounted ? lang : "en";
+  const isHome = pathname === "/" || pathname === "/en";
+  const overHero = isHome && !scrolled;
+
+  useEffect(() => {
+    if (!isHome) return;
+    const onScroll = () => setScrolled(window.scrollY > window.innerHeight * 0.6);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [isHome]);
 
   const localize = (key: string) => {
     const path = pageToPath[key][activeLang];
@@ -49,7 +60,31 @@ export default function Nav() {
 
   return (
     <>
-      <nav className="nav">
+      <nav className={`nav ${isHome ? "navHome" : ""} ${overHero ? "navClear" : ""}`}>
+        {overHero ? (
+          <>
+            <span className="hnLoc">
+              {activeLang === "is" ? "Drangsnes · Vestfirðir" : "Drangsnes · Westfjords"}
+            </span>
+            <Link className="hnMark" href={localize("home")} aria-label="Malarhorn home">
+              Malarhorn
+            </Link>
+            <button
+              className="hnMenu"
+              onClick={() => setMenuOpen((o) => !o)}
+              aria-expanded={menuOpen}
+            >
+              {menuOpen
+                ? activeLang === "is"
+                  ? "Loka"
+                  : "Close"
+                : activeLang === "is"
+                  ? "Valmynd"
+                  : "Menu"}
+            </button>
+          </>
+        ) : (
+          <>
         <Link className="logo" href={localize("home")} aria-label="Malarhorn home">
           <img src={LOGO} alt="Malarhorn" />
         </Link>
@@ -111,6 +146,8 @@ export default function Nav() {
             <span className={`hbar ${menuOpen ? "hbar3-open" : ""}`} />
           </button>
         </div>
+          </>
+        )}
       </nav>
 
       {/* Mobile drawer */}

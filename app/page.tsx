@@ -7,6 +7,7 @@ import { useSafeLang } from "./components/LangContext";
 import { Photo } from "./components/shared";
 import { images, addDays } from "./lib/constants";
 import { BookingLink } from "./components/BookingLink";
+import IntroLoader from "./components/IntroLoader";
 
 type SearchParams = {
   arrival: string;
@@ -85,42 +86,32 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(lodgingJsonLd).replace(/</g, "\\u003c") }}
       />
-      <section className="hero">
-        <div className="ht">
+      <IntroLoader />
+      <section className="hx">
+        <div className="hxMedia">
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            poster="/hero-poster.jpg"
+            aria-hidden="true"
+          >
+            <source src="/hero-web.mp4" type="video/mp4" />
+          </video>
+          <div className="hxShade" />
+        </div>
+        <div className="hxCopy">
           <h1>
-            {is ? "Velkomin á" : "Welcome to"}
+            <span className="sr-only">Malarhorn Guesthouse: </span>
+            {is ? "Kyrrlát gisting við hafið," : "A quiet stay by the sea,"}
             <br />
-            Malarhorn
-            <br />
-            Guesthouse
+            {is ? "í hjarta Strandanna" : "in the heart of Strandir"}
           </h1>
-          <p className="hd">
-            {is
-              ? "Friðsæll staður þar sem hafið, fjöllin og náttúran skapa einstaka upplifun í hjarta Strandanna."
-              : "A peaceful retreat where the ocean, mountains and nature create a truly unique experience in the Strandir region."}
-          </p>
-          <div className="ctas">
-            <BookingLink className="bp">{is ? "Bóka herbergi" : "Book room"}</BookingLink>
-
-          </div>
-          <div className="hfoot">
-            <span>Grundargata 17, 520 Drangsnes, Iceland</span>
-          </div>
+          <BookingLink className="hxBook">{is ? "Bóka herbergi" : "Book a room"}</BookingLink>
         </div>
-        <div className="him">
-          <div className="himg">
-            <video
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="auto"
-              poster="/hero-poster.jpg"
-            >
-              <source src="/hero-web.mp4" type="video/mp4" />
-            </video>
-          </div>
-        </div>
+        <p className="hxAddr">Grundargata 17, 520 Drangsnes</p>
       </section>
 
       <section className="sv">
