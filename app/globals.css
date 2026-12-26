@@ -15,14 +15,14 @@
   --season-banner: #cfd5c3;
   --tc: #6a6e46;
   --tl: #a9b08a;
-  --br: #2b3022;
-  --bm: #4a5040;
-  --bl: #7c836d;
-  --oc: #2b3022;
+  --br: #2a1f17;
+  --bm: #5a4a3c;
+  --bl: #8a7b6c;
+  --oc: #2a1f17;
   --ob: #eef0e7;
   --w: #fbfbf7;
-  --tx: #2b3022;
-  --t2: #444b38;
+  --tx: #2a1f17;
+  --t2: #4d3d30;
   /* Gold accent */
   --gold: #55593a;
   --gold-light: #a9b08a;
@@ -4729,5 +4729,5 @@ body:has(.introLoader) .navClear .logo {
 }
 
 footer {
-  background: #2b3022;
+  background: #2a1f17;
 }
