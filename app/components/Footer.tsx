@@ -22,6 +22,8 @@ export default function Footer() {
         <div className="fc">
           <p>Grundargata 17</p>
           <p>520 Drangsnes, Iceland</p>
+          <h4 className="fc-sub">Malarkaffi</h4>
+          <p>Closed</p>
         </div>
         <div className="fc">
           <h4>{t.contact}</h4>
