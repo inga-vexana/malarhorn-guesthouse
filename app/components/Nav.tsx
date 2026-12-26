@@ -30,6 +30,7 @@ export default function Nav() {
   const pathname = usePathname();
   const t = translations[mounted ? lang : "en"];
   const activeLang = mounted ? lang : "en";
+  const navItems = t.nav.filter(([key]) => key !== "home" && key !== "contact");
   const isHome = pathname === "/" || pathname === "/en";
   const overHero = isHome && !scrolled;
 
@@ -90,7 +91,7 @@ export default function Nav() {
         ) : (
           <>
         <ul className="nl">
-          {t.nav.map(([key, label]) => (
+          {navItems.map(([key, label]) => (
             <li key={key}>
               {key === "restaurant" ? (
                 <Link
@@ -164,7 +165,7 @@ export default function Nav() {
         aria-hidden={!menuOpen}
       >
         <ul className="mobileMenuList">
-          {t.nav.map(([key, label]) => (
+          {navItems.map(([key, label]) => (
             <li key={key}>
               <Link
                 className={`mobileMenuLink ${isActive(key) ? "on" : ""}`}
