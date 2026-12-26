@@ -1682,7 +1682,26 @@ footer {
 
 .fso {
   display: flex;
-  gap: 1.5rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.fso a {
+  border: 1px solid rgb(241 235 226 / 55%);
+  border-radius: 8px;
+  color: #f1ebe2;
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  padding: 0.55rem 1.1rem;
+  text-transform: uppercase;
+  transition: background 0.2s, color 0.2s;
+}
+
+.fso a:hover {
+  background: #f1ebe2;
+  color: #2a1f17;
+  opacity: 1;
 }
 
 .gst-hero {
@@ -4729,7 +4748,7 @@ body:has(.introLoader) .navClear .logo {
 }
 
 footer {
-  background: #3d2e23;
+  background: #2a1f17;
 }
 
 footer,
@@ -4743,6 +4762,10 @@ footer div {
 }
 
 footer a:hover {
-  color: #f1ebe2;
   opacity: 0.75;
+}
+
+footer button {
+  color: #f1ebe2;
+  opacity: 1;
 }
