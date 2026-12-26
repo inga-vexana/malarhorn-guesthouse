@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useSafeLang } from "./LangContext";
 import { translations } from "../lib/constants";
 import { OPEN_COOKIE_PREFERENCES_EVENT } from "./CookieConsent";
@@ -21,11 +20,8 @@ export default function Footer() {
           <p>{t.footerDescription}</p>
         </div>
         <div className="fc">
-          <h4>{t.find}</h4>
           <p>Grundargata 17</p>
           <p>520 Drangsnes, Iceland</p>
-          <h4 className="fc-sub">Malarkaffi</h4>
-          <p>Closed</p>
         </div>
         <div className="fc">
           <h4>{t.contact}</h4>
@@ -37,9 +33,6 @@ export default function Footer() {
           <a href="mailto:malarhorn@malarhornguesthouse.is">
             malarhorn@malarhornguesthouse.is
           </a>
-          <Link href={lang === "en" ? "/en/contact" : "/hafa-samband"}>
-            {lang === "en" ? "Send an inquiry" : "Senda fyrirspurn"}
-          </Link>
         </div>
       </div>
       <div className="fb2">
