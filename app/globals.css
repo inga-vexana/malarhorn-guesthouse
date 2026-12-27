@@ -31,7 +31,7 @@
 body {
   background: var(--l);
   color: var(--tx);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 24px;
   overflow-x: hidden;
 }
@@ -303,7 +303,7 @@ button {
 
 .hero .hd {
   font-size: clamp(1.25rem, 1.7vw, 1.6rem);
-  font-style: italic;
+  font-style: normal;
   line-height: 1.5;
   max-width: 680px;
 }
@@ -379,7 +379,7 @@ button {
 
 .sn {
   color: var(--tc);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 2.6rem;
   font-weight: 300;
   letter-spacing: -0.02em;
@@ -438,7 +438,7 @@ button {
 
 .hbt {
   color: #faf7f2;
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1rem;
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -562,7 +562,7 @@ button {
 
 .sc h3 {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.6rem;
   font-weight: 400;
   letter-spacing: 0.01em;
@@ -690,7 +690,7 @@ button {
 
 .st {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(2.2rem, 3.5vw, 3.4rem);
   font-weight: 300;
   letter-spacing: -0.01em;
@@ -710,7 +710,7 @@ button {
 
 .ph h1 {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(2.4rem, 4.5vw, 4rem);
   font-weight: 300;
   letter-spacing: -0.01em;
@@ -882,7 +882,7 @@ button {
 
 .rn {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.35rem;
   font-weight: 400;
   letter-spacing: 0.01em;
@@ -930,7 +930,7 @@ button {
   color: #2e2c28;
   display: block;
   font-size: 0.88rem;
-  font-style: italic;
+  font-style: normal;
   line-height: 1.8;
   margin: 1.5rem 0;
   padding: 1rem 1.5rem;
@@ -1722,7 +1722,7 @@ footer {
 }
 
 .gst-hero h1 {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 300;
   letter-spacing: -0.01em;
@@ -2625,7 +2625,7 @@ footer {
 
 .cc-modal-title {
   color: var(--tc);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.5rem;
   font-weight: 500;
 }
@@ -2882,7 +2882,7 @@ footer {
 .mnuItemDesc {
   color: var(--t2);
   font-size: 0.93rem;
-  font-style: italic;
+  font-style: normal;
   line-height: 1.6;
   margin-top: 0.4rem;
 }
@@ -2952,7 +2952,7 @@ footer {
 }
 
 .gcCardName {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.3rem;
   font-weight: 600;
   color: var(--tc);
@@ -2984,7 +2984,7 @@ footer {
 }
 
 .gcPrice {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--tc);
@@ -3074,7 +3074,7 @@ footer {
 
 .grimsey-lead {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(1.15rem, 1.6vw, 1.4rem);
   font-weight: 300;
   line-height: 1.6;
@@ -3175,7 +3175,7 @@ footer {
 }
 
 .evtEmptyTitle {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.6rem;
   font-weight: 600;
   color: var(--tc);
@@ -3256,7 +3256,7 @@ footer {
 }
 
 .evtTitle {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.5rem;
   font-weight: 600;
   color: var(--tc);
@@ -3283,7 +3283,7 @@ footer {
 }
 
 .evtCtaText {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.3rem;
   color: var(--tc);
   margin-bottom: 1.25rem;
@@ -3377,7 +3377,7 @@ footer {
 }
 
 .evtDetailTitle {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 2.4rem;
   font-weight: 600;
   color: var(--tc);
@@ -3386,9 +3386,9 @@ footer {
 }
 
 .evtDetailSubtitle {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.25rem;
-  font-style: italic;
+  font-style: normal;
   color: var(--t2);
   margin-top: 0.5rem;
 }
@@ -3417,7 +3417,7 @@ footer {
 }
 
 .evtDetailBlockTitle {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.5rem;
   font-weight: 600;
   color: var(--tc);
@@ -3473,9 +3473,9 @@ footer {
 }
 
 .evtDetailClosing {
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.2rem;
-  font-style: italic;
+  font-style: normal;
   color: var(--tc);
   line-height: 1.6;
   margin-top: 2.5rem;
@@ -3609,7 +3609,7 @@ footer {
 
 .ct-hero h1 {
   color: var(--w);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(2.2rem, 4.2vw, 3.4rem);
   font-weight: 300;
   letter-spacing: -0.01em;
@@ -3675,7 +3675,7 @@ footer {
 
 .ct-form-title {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(2rem, 3vw, 2.6rem);
   font-weight: 300;
   line-height: 1.15;
@@ -3739,7 +3739,7 @@ footer {
 
 .ct-info-title {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.9rem;
   font-weight: 300;
   line-height: 1.2;
@@ -4017,7 +4017,7 @@ footer {
 
 .cf-success h3 {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 2rem;
   font-weight: 300;
   margin-bottom: 0.8rem;
@@ -4159,7 +4159,7 @@ footer {
 .gp-list h3,
 .gp-occasions h3 {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.7rem;
   font-weight: 400;
   line-height: 1.2;
@@ -4221,7 +4221,7 @@ footer {
 
 .gp-cta h2 {
   color: var(--w);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(2.2rem, 4.4vw, 3.4rem);
   font-weight: 300;
   line-height: 1.12;
@@ -4263,7 +4263,7 @@ footer {
 .gp-mail-link {
   color: var(--tc);
   display: inline-block;
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(1.7rem, 4vw, 2.4rem);
   font-weight: 400;
   overflow-wrap: anywhere;
@@ -4368,7 +4368,7 @@ footer {
 
 .ab .cl li {
   align-items: flex-start;
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.15rem;
   font-weight: 400;
   line-height: 1.3;
@@ -4536,7 +4536,7 @@ body:has(.introLoader) .navClear .logo {
 
 .hx h1 {
   color: #faf7f2;
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(2rem, 4.2vw, 4rem);
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -4599,7 +4599,7 @@ body:has(.introLoader) .navClear .logo {
 
 .introName {
   animation: introUp 0.7s cubic-bezier(0.65, 0, 0.35, 1) 1.2s forwards;
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(3rem, 9vw, 6rem);
   font-weight: 500;
   letter-spacing: 0;
@@ -4609,7 +4609,7 @@ body:has(.introLoader) .navClear .logo {
 .introTag {
   animation: introDown 0.7s cubic-bezier(0.65, 0, 0.35, 1) 1.2s forwards;
   color: rgb(250 247 242 / 85%);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: clamp(1.5rem, 4.2vw, 2.6rem);
   font-weight: 500;
   letter-spacing: 0.02em;
@@ -4819,7 +4819,7 @@ footer .cc-footer-link {
 
 .roomName {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.9rem;
   font-weight: 400;
   line-height: 1.15;
@@ -4903,7 +4903,7 @@ footer .cc-footer-link {
 
 .amenTitle {
   color: var(--br);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 2rem;
   font-weight: 400;
   line-height: 1.15;
@@ -5076,7 +5076,7 @@ footer .cc-footer-link {
 
 .rstMenu .mnuCatHd {
   color: var(--w);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.9rem;
   letter-spacing: 0;
   margin: 3.5rem 0 1.4rem;
@@ -5107,7 +5107,7 @@ footer .cc-footer-link {
 
 .rstMenu .mnuItemName {
   color: var(--w);
-  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-family: var(--font-sans, Jost, sans-serif);
   font-size: 1.45rem;
   font-weight: 500;
 }
