@@ -193,8 +193,8 @@ export default function HomePage() {
           <h2 className="st">{is ? "Þorpið við fjörðinn" : "The village by the fjord"}</h2>
           <p className="vgIntro">
             {is
-              ? "Drangsnes liggur við Steingrímsfjörð með Grímsey í augsýn. Hér mætast haf, fjöll og friðsæl sjávarþorp."
-              : "Drangsnes sits on Steingrímsfjörður with Grímsey island in view, where ocean, mountains and a quiet fishing village meet."}
+  ? "Á Drangsnesi er stutt í náttúruna, sjóinn og kyrrðina. Þorpið stendur við Steingrímsfjörð á Ströndum og á sér langa sögu sem lítið sjávarútvegssamfélag."
+  : "In Drangsnes, nature, the sea and stillness are never far away. The village stands on Steingrímsfjörður in the Westfjords' Strandir region and has a long history as a small fishing community."}
           </p>
           <div className="vgGrid">
             {[
