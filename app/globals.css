@@ -5144,21 +5144,13 @@ footer .cc-footer-link {
   position: relative;
 }
 
-.rstStoryImg {
-  aspect-ratio: 4 / 3;
-  background-position: center;
-  background-size: cover;
-  width: 65%;
-}
-
 .rstStoryCard {
   background: var(--l2);
-  max-width: 480px;
-  padding: 3rem;
-  position: absolute;
-  right: 0;
-  top: 22%;
-}
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 4rem 3.5rem;
+  text-align: center;
+  }
 
 .rstH2 {
   color: var(--br);
@@ -5293,16 +5285,8 @@ footer .cc-footer-link {
     padding: 3rem 1.25rem;
   }
 
-  .rstStoryImg {
-    width: 100%;
-  }
-
-  .rstStoryCard {
-    margin: -3rem 1rem 0;
-    max-width: none;
-    padding: 2rem;
-    position: relative;
-    top: 0;
+.rstStoryCard {
+  padding: 2.5rem 1.5rem;
   }
 
   .rstOpen {
