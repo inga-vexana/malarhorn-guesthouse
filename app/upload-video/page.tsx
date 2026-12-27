@@ -55,7 +55,7 @@ export default function UploadVideoPage() {
       }}>
         <h1 style={{
           color: "#1a1814",
-          fontFamily: "var(--font-serif, Georgia, serif)",
+          fontFamily: "var(--font-sans, Jost, sans-serif)",
           fontSize: "2rem",
           fontWeight: 300,
           marginBottom: "0.5rem",
@@ -64,7 +64,7 @@ export default function UploadVideoPage() {
         </h1>
         <p style={{
           color: "#4a4438",
-          fontFamily: "var(--font-sans, Arial, sans-serif)",
+          fontFamily: "var(--font-sans, Jost, sans-serif)",
           fontSize: "0.9rem",
           fontWeight: 300,
           lineHeight: 1.7,
@@ -75,18 +75,18 @@ export default function UploadVideoPage() {
 
         {status === "done" ? (
           <div>
-            <p style={{ color: "#4a8a4a", fontFamily: "var(--font-sans, Arial, sans-serif)", fontSize: "0.9rem", marginBottom: "1rem" }}>
+            <p style={{ color: "#4a8a4a", fontFamily: "var(--font-sans, Jost, sans-serif)", fontSize: "0.9rem", marginBottom: "1rem" }}>
               Videoið hefur verið hlaðið upp!
             </p>
             <video src={url!} controls style={{ width: "100%", marginBottom: "1.5rem" }} />
-            <p style={{ color: "#4a4438", fontFamily: "var(--font-sans, Arial, sans-serif)", fontSize: "0.8rem" }}>
+            <p style={{ color: "#4a4438", fontFamily: "var(--font-sans, Jost, sans-serif)", fontSize: "0.8rem" }}>
               Farðu á forsíðuna til að sjá videoið í hero-hlutanum.
             </p>
             <a href="/" style={{
               background: "#1a1814",
               color: "#faf7f2",
               display: "inline-block",
-              fontFamily: "var(--font-sans, Arial, sans-serif)",
+              fontFamily: "var(--font-sans, Jost, sans-serif)",
               fontSize: "0.72rem",
               fontWeight: 500,
               letterSpacing: "0.2em",
@@ -108,7 +108,7 @@ export default function UploadVideoPage() {
               style={{
                 border: "1px solid #d6cfc0",
                 display: "block",
-                fontFamily: "var(--font-sans, Arial, sans-serif)",
+                fontFamily: "var(--font-sans, Jost, sans-serif)",
                 fontSize: "0.88rem",
                 marginBottom: "1.5rem",
                 padding: "0.75rem",
@@ -126,14 +126,14 @@ export default function UploadVideoPage() {
                     width: `${progress}%`,
                   }} />
                 </div>
-                <p style={{ color: "#4a4438", fontFamily: "var(--font-sans, Arial, sans-serif)", fontSize: "0.8rem" }}>
+                <p style={{ color: "#4a4438", fontFamily: "var(--font-sans, Jost, sans-serif)", fontSize: "0.8rem" }}>
                   {progress}% hlaðið upp...
                 </p>
               </div>
             )}
 
             {status === "error" && (
-              <p style={{ color: "#c0392b", fontFamily: "var(--font-sans, Arial, sans-serif)", fontSize: "0.85rem", marginBottom: "1rem" }}>
+              <p style={{ color: "#c0392b", fontFamily: "var(--font-sans, Jost, sans-serif)", fontSize: "0.85rem", marginBottom: "1rem" }}>
                 Villa: {errorMsg}
               </p>
             )}
@@ -146,7 +146,7 @@ export default function UploadVideoPage() {
                 border: "none",
                 color: "#faf7f2",
                 cursor: status === "uploading" ? "not-allowed" : "pointer",
-                fontFamily: "var(--font-sans, Arial, sans-serif)",
+                fontFamily: "var(--font-sans, Jost, sans-serif)",
                 fontSize: "0.72rem",
                 fontWeight: 500,
                 letterSpacing: "0.2em",
