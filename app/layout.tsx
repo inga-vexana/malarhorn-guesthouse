@@ -13,6 +13,23 @@ import "./globals.css";
 // Self-hosted (latin subset, variable weights) instead of next/font/google:
 // Turbopack in Next 16 intermittently fails on Google's extensionless font URLs
 // with "next/font/google queries have exactly one entry".
+const cormorant = localFont({
+  src: [
+    {
+      path: "./fonts/cormorant-garamond-normal.woff2",
+      weight: "300 600",
+      style: "normal",
+    },
+    {
+      path: "./fonts/cormorant-garamond-italic.woff2",
+      weight: "300 600",
+      style: "italic",
+    },
+  ],
+  variable: "--font-serif",
+  display: "swap",
+});
+
 const jost = localFont({
   src: [
     {
@@ -103,7 +120,7 @@ export default async function RootLayout({
   const htmlLang = pathname.startsWith("/en") ? "en" : "is";
 
   return (
-    <html lang={htmlLang} className={`${jost.variable} bg-[#f7f7f2]`}>
+    <html lang={htmlLang} className={`${cormorant.variable} ${jost.variable} bg-[#f7f7f2]`}>
       <head>
         {/*
           Google Consent Mode v2 (Basic Consent Mode): initializes dataLayer
