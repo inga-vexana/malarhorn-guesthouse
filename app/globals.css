@@ -4927,56 +4927,86 @@ footer .cc-footer-link {
 }
 
 /* ── Restaurant page ── */
-.rstHero {
-  align-items: flex-end;
-  background-color: var(--sg);
-  background-position: center;
-  background-size: cover;
-  display: flex;
-  min-height: 88vh;
-  position: relative;
+.rstTop {
+  background: var(--l2);
+  border-bottom: 1px solid var(--l3);
+  padding: 4rem 2.5rem;
 }
 
-.rstHero::before {
-  background: linear-gradient(to top, rgb(42 31 23 / 92%) 5%, rgb(42 31 23 / 45%) 55%, rgb(42 31 23 / 30%));
-  content: "";
-  inset: 0;
-  position: absolute;
-}
-
-.rstHeroInner {
-  align-items: flex-end;
+.rstTopInner {
+  align-items: center;
   display: grid;
-  gap: 3rem;
-  grid-template-columns: 1.3fr 1fr;
+  gap: 4rem;
+  grid-template-columns: 1fr 1.15fr;
   margin: 0 auto;
   max-width: 1280px;
-  padding: 6rem 2.5rem 4rem;
-  position: relative;
-  width: 100%;
 }
 
-.rstHeroTitle {
-  color: var(--w);
-  font-size: clamp(2.8rem, 5.6vw, 5.6rem);
-  font-weight: 400;
-  line-height: 1.02;
-  letter-spacing: -0.01em;
-}
-
-.rstHeroText,
-.rstHeroNote {
-  color: var(--l);
+.rstEyebrow {
+  color: var(--tc);
   font-family: var(--font-sans, Jost, Arial, sans-serif);
-  font-size: 1.05rem;
-  font-weight: 300;
-  line-height: 1.7;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  margin-bottom: 1.2rem;
+  text-transform: uppercase;
 }
 
-.rstHeroNote {
-  color: var(--gold-light);
+.rstTopTitle {
+  color: var(--br);
+  font-size: clamp(2.4rem, 4.2vw, 4rem);
+  font-weight: 300;
+  letter-spacing: -0.01em;
+  line-height: 1.08;
+  margin-bottom: 1.4rem;
+}
+
+.rstTopLead {
+  color: var(--t2);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 1.1rem;
+  font-weight: 300;
+  line-height: 1.8;
+  max-width: 520px;
+}
+
+.rstTopNote {
+  color: var(--tc);
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
   font-size: 0.92rem;
-  margin: 0.8rem 0 1.6rem;
+  margin: 0.9rem 0 1.8rem;
+}
+
+.rstTop .rstBtn {
+  border-color: var(--br);
+  color: var(--br);
+}
+
+.rstTop .rstBtn:hover {
+  background: var(--br);
+  color: var(--w);
+}
+
+.rstTop .rstLink {
+  color: var(--br);
+}
+
+.rstTopGallery {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1.15fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  height: clamp(380px, 38vw, 560px);
+}
+
+.rstTile {
+  background-position: center;
+  background-size: cover;
+  border-radius: 10px;
+}
+
+.rstTileSoup {
+  grid-row: 1 / span 2;
 }
 
 .rstHeroActions {
@@ -5248,14 +5278,18 @@ footer .cc-footer-link {
 }
 
 @media (max-width: 900px) {
-  .rstHeroInner,
+  .rstTopInner,
   .rstOpenGrid {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
 
-  .rstHeroInner {
-    padding: 6rem 1.25rem 3rem;
+  .rstTop {
+    padding: 3rem 1.25rem;
+  }
+
+  .rstTopGallery {
+    height: 340px;
   }
 
   .rstMenu .rstMenuInner {

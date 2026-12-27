@@ -226,18 +226,19 @@ export default function RestaurantPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(restaurantJsonLd).replace(/</g, "\\u003c") }}
       />
 
-      <section className="rstHero" style={{ backgroundImage: `url("${images.restaurant}")` }}>
-        <div className="rstHeroInner">
-          <h1 className="rstHeroTitle">
-            {is ? "Matur úr firðinum, eldaður samdægurs" : "Food from the fjord, cooked the same day"}
-          </h1>
-          <div className="rstHeroSide">
-            <p className="rstHeroText">
+      <section className="rstTop">
+        <div className="rstTopInner">
+          <div className="rstTopText">
+            <p className="rstEyebrow">Malarkaffi</p>
+            <h1 className="rstTopTitle">
+              {is ? "Matur úr firðinum, eldaður samdægurs" : "Food from the fjord, cooked the same day"}
+            </h1>
+            <p className="rstTopLead">
               {is
                 ? "Malarkaffi er fjölskyldurekinn veitingastaður með ferskan fisk, íslenskt lambakjöt og heimilislegan mat úr staðbundnu hráefni."
                 : "Malarkaffi is a family-run restaurant serving fresh fish, Icelandic lamb and homely food from local ingredients."}
             </p>
-            <p className="rstHeroNote">
+            <p className="rstTopNote">
               {is
                 ? "Opið yfir sumartímann. Síðasti opnunardagur er 30. september."
                 : "Open during the summer season. The last day open is September 30."}
@@ -250,6 +251,26 @@ export default function RestaurantPage() {
                 {is ? "Sjá matseðil" : "See the menu"}
               </a>
             </div>
+          </div>
+          <div className="rstTopGallery">
+            <div
+              className="rstTile rstTileSoup"
+              style={{ backgroundImage: 'url("/images/restaurant/soup.jpg")' }}
+              role="img"
+              aria-label={is ? "Heimagerð súpa með nýbökuðu brauði" : "Homemade soup with freshly baked bread"}
+            />
+            <div
+              className="rstTile rstTileLamb"
+              style={{ backgroundImage: 'url("/images/restaurant/lamb.jpg")' }}
+              role="img"
+              aria-label={is ? "Lambakjöt með bakaðri kartöflu og grænmeti" : "Lamb with baked potato and vegetables"}
+            />
+            <div
+              className="rstTile rstTileBread"
+              style={{ backgroundImage: 'url("/images/restaurant/bread.jpg")' }}
+              role="img"
+              aria-label={is ? "Nýbakað hvítlauksbrauð í körfu" : "Freshly baked garlic bread in a basket"}
+            />
           </div>
         </div>
       </section>
@@ -328,7 +349,7 @@ export default function RestaurantPage() {
 
       <section className="rstStory">
         <div className="rstStoryInner">
-          <div className="rstStoryImg" style={{ backgroundImage: `url("${images.stayDine}")` }} role="img" aria-label={is ? "Heimilismatur í Malarkaffi" : "Homely food at Malarkaffi"} />
+          <div className="rstStoryImg" style={{ backgroundImage: `url("${images.restaurant}")` }} role="img" aria-label={is ? "Gestir skála í Malarkaffi" : "Guests toasting at Malarkaffi"} />
           <div className="rstStoryCard">
             <h2 className="rstH2">{is ? "Njóttu góðs matar við hafið" : "Good food by the ocean"}</h2>
             <p className="rstP">
