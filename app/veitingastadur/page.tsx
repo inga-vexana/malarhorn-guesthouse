@@ -219,14 +219,6 @@ export default function RestaurantPage() {
   const is = lang === "is";
   const [menuTab, setMenuTab] = useState<"lunch" | "dinner" | "drinks">("lunch");
 
-  const gallery = [
-    { src: images.stayDine, alt: is ? "Réttir á borðinu í Malarkaffi" : "Dishes on the table at Malarkaffi" },
-    { src: images.restaurant, alt: is ? "Gestir skála í Malarkaffi" : "Guests toasting at Malarkaffi" },
-    { src: images.about, alt: is ? "Malarhorn við sjóinn" : "Malarhorn by the sea" },
-    { src: images.unwind, alt: is ? "Sólarlag við Steingrímsfjörð" : "Sunset over the fjord" },
-    { src: images.hotPots, alt: is ? "Útsýni frá Malarhorni" : "View from Malarhorn" },
-  ];
-
   return (
     <>
       <script
@@ -348,18 +340,6 @@ export default function RestaurantPage() {
         </div>
       </section>
 
-      <section className="rstGallerySec">
-        <div className="rstWrap">
-          <h2 className="rstH2">{is ? "Af borðinu" : "From the table"}</h2>
-          <div className="rstGallery">
-            {gallery.map((g, i) => (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img key={i} src={g.src} alt={g.alt} loading="lazy" className={i === 0 ? "rstGalleryBig" : ""} />
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="rstOpen">
         <div className="rstWrap rstOpenGrid">
           <div>
@@ -379,11 +359,11 @@ export default function RestaurantPage() {
               </div>
             </dl>
           </div>
-          <div className="rstOpenImg" style={{ backgroundImage: `url("${images.restaurant}")` }} role="img" aria-label={is ? "Gestir í Malarkaffi" : "Guests at Malarkaffi"} />
+          <div className="rstOpenImg" style={{ backgroundImage: 'url("/images/home/malarhorn-aerial.jpg")' }} role="img" aria-label={is ? "Malarkaffi og Malarhorn við sjóinn á Drangsnesi, séð úr lofti" : "Malarkaffi and Malarhorn by the sea in Drangsnes, seen from above"} />
         </div>
       </section>
 
-      <section className="rstCta" style={{ backgroundImage: `url("${images.hotPots}")` }}>
+      <section className="rstCta">
         <div className="rstCtaInner">
           <h2 className="rstCtaTitle">{is ? "Eigum við að taka frá borð?" : "Shall we reserve a table?"}</h2>
           <p className="rstCtaText">

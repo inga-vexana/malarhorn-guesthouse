@@ -5163,28 +5163,6 @@ footer .cc-footer-link {
   max-width: 1100px;
 }
 
-.rstGallerySec {
-  background: var(--w);
-  padding: 2rem 2.5rem 6rem;
-}
-
-.rstGallery {
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: 2fr 1fr 1fr;
-  grid-template-rows: 260px 260px;
-}
-
-.rstGallery img {
-  height: 100%;
-  object-fit: cover;
-  width: 100%;
-}
-
-.rstGalleryBig {
-  grid-row: span 2;
-}
-
 /* Opening hours */
 .rstOpen {
   background: var(--l2);
@@ -5240,16 +5218,10 @@ footer .cc-footer-link {
   background-color: var(--sg);
   background-position: center;
   background-size: cover;
+  background-color: var(--br);
   display: flex;
-  min-height: 60vh;
+  min-height: 40vh;
   position: relative;
-}
-
-.rstCta::before {
-  background: linear-gradient(to top, rgb(42 31 23 / 90%), rgb(42 31 23 / 45%));
-  content: "";
-  inset: 0;
-  position: absolute;
 }
 
 .rstCtaInner {
@@ -5310,20 +5282,9 @@ footer .cc-footer-link {
     top: 0;
   }
 
-  .rstGallerySec,
   .rstOpen {
     padding-left: 1.25rem;
     padding-right: 1.25rem;
-  }
-
-  .rstGallery {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 200px 200px 200px;
-  }
-
-  .rstGalleryBig {
-    grid-column: span 2;
-    grid-row: span 1;
   }
 
   .rstCtaInner {
