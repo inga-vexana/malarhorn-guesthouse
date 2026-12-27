@@ -5334,7 +5334,7 @@ footer .cc-footer-link {
 /* Homepage village gallery */
 .vg {
   background: var(--l);
-  padding: 5rem 2.5rem;
+  padding: 0 2.5rem 4.5rem;
 }
 
 .vgi {
@@ -5342,11 +5342,20 @@ footer .cc-footer-link {
   max-width: 1100px;
 }
 
+.vg .st {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  margin-bottom: 1.2rem;
+}
+
 .vgIntro {
   color: var(--t2);
-  line-height: 1.6;
-  margin: 0.75rem 0 2rem;
-  max-width: 620px;
+  font-family: var(--font-sans, Jost, Arial, sans-serif);
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.65;
+  margin: 0 0 2.2rem;
+  max-width: 640px;
+  text-wrap: balance;
 }
 
 .vgGrid {
@@ -5370,7 +5379,7 @@ footer .cc-footer-link {
 
 @media (max-width: 720px) {
   .vg {
-    padding: 3.5rem 1.25rem;
+    padding: 0 1.5rem 4rem;
   }
 
   .vgGrid {
