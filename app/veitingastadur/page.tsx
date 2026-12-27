@@ -255,21 +255,21 @@ export default function RestaurantPage() {
           <div className="rstTopGallery">
             <div
               className="rstTile rstTileSoup"
-              style={{ backgroundImage: 'url("/images/restaurant/soup.jpg")' }}
+              style={{ backgroundImage: 'url("/images/restaurant/toast.jpg")' }}
               role="img"
-              aria-label={is ? "Heimagerð súpa með nýbökuðu brauði" : "Homemade soup with freshly baked bread"}
+              aria-label={is ? "Skálað með rauðvíni og hvítvíni yfir máltíð" : "A toast with red and white wine over a meal"}
             />
             <div
               className="rstTile rstTileLamb"
-              style={{ backgroundImage: 'url("/images/restaurant/lamb.jpg")' }}
+              style={{ backgroundImage: 'url("/images/restaurant/dining-room.jpg")' }}
               role="img"
-              aria-label={is ? "Lambakjöt með bakaðri kartöflu og grænmeti" : "Lamb with baked potato and vegetables"}
+              aria-label={is ? "Borðsalur Malarkaffi með rauðum stólum" : "The Malarkaffi dining room with red chairs"}
             />
             <div
               className="rstTile rstTileBread"
-              style={{ backgroundImage: 'url("/images/restaurant/bread.jpg")' }}
+              style={{ backgroundImage: 'url("/images/restaurant/terrace.jpg")' }}
               role="img"
-              aria-label={is ? "Nýbakað hvítlauksbrauð í körfu" : "Freshly baked garlic bread in a basket"}
+              aria-label={is ? "Gluggi með útsýni yfir pallinn við Malarkaffi" : "Window overlooking the Malarkaffi terrace"}
             />
           </div>
         </div>
@@ -349,7 +349,7 @@ export default function RestaurantPage() {
 
       <section className="rstStory">
         <div className="rstStoryInner">
-          <div className="rstStoryImg" style={{ backgroundImage: `url("${images.restaurant}")` }} role="img" aria-label={is ? "Gestir skála í Malarkaffi" : "Guests toasting at Malarkaffi"} />
+          <div className="rstStoryImg" style={{ backgroundImage: 'url("/Malarhorn-Guesthouse-Arjan-Wilmsen-72-scaled.jpg")' }} role="img" aria-label={is ? "Súpa, aðalréttur og nýbakað brauð á borði í Malarkaffi" : "Soup, a main course and freshly baked bread on a table at Malarkaffi"} />
           <div className="rstStoryCard">
             <h2 className="rstH2">{is ? "Njóttu góðs matar við hafið" : "Good food by the ocean"}</h2>
             <p className="rstP">
