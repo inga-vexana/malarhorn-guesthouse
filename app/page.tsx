@@ -154,7 +154,7 @@ export default function HomePage() {
       <section className="ab">
         <div className="ai">
           <div className="aw">
-            <Photo src={images.about} />
+            <Photo src="/images/home/guesthouse-rock.jpg" />
           </div>
           <div className="at">
                 <h2 className="st">{is ? "Meira en bara gisting" : "More than a place to stay"}</h2>
@@ -188,6 +188,49 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="vg">
+        <div className="vgi">
+          <h2 className="st">{is ? "Þorpið við fjörðinn" : "The village by the fjord"}</h2>
+          <p className="vgIntro">
+            {is
+              ? "Drangsnes liggur við Steingrímsfjörð með Grímsey í augsýn. Hér mætast haf, fjöll og friðsæl sjávarþorp."
+              : "Drangsnes sits on Steingrímsfjörður with Grímsey island in view, where ocean, mountains and a quiet fishing village meet."}
+          </p>
+          <div className="vgGrid">
+            {[
+              {
+                src: "/images/home/village-grimsey.jpg",
+                cls: "vgA",
+                alt: is ? "Drangsnes og Grímsey séð úr lofti" : "Aerial view of Drangsnes with Grímsey island beyond",
+              },
+              {
+                src: "/images/home/grimsey.jpg",
+                cls: "vgB",
+                alt: is ? "Grímsey með appelsínugulum vitanum" : "Grímsey island with its orange lighthouse",
+              },
+              {
+                src: "/images/home/malarhorn-aerial.jpg",
+                cls: "vgC",
+                alt: is ? "Malarhorn og nágrenni séð úr lofti" : "Aerial view of Malarhorn Guesthouse and its surroundings",
+              },
+              {
+                src: "/images/home/village-fog.jpg",
+                cls: "vgD",
+                alt: is ? "Drangsnes í þoku við sjóinn" : "Drangsnes in the mist beside the sea",
+              },
+            ].map((p) => (
+              <div
+                key={p.src}
+                className={`vgPhoto ${p.cls}`}
+                role="img"
+                aria-label={p.alt}
+                style={{ backgroundImage: `url("${p.src}")` }}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="hp">
         <div className="hpi">
           <div className="hpt">
@@ -201,7 +244,7 @@ export default function HomePage() {
             </p>
             <BookingLink className="bp">{is ? "Bóka gistingu" : "Book your stay"}</BookingLink>
           </div>
-          <Photo src={images.hotPots} />
+          <Photo src="/images/home/hot-tub-sunset.jpg" />
         </div>
       </section>
     </>
