@@ -4991,22 +4991,11 @@ footer .cc-footer-link {
   color: var(--br);
 }
 
-.rstTopGallery {
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: 1.15fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  height: clamp(380px, 38vw, 560px);
-}
-
-.rstTile {
-  background-position: center;
+.rstTopImage {
+  background-position: center 40%;
   background-size: cover;
   border-radius: 10px;
-}
-
-.rstTileSoup {
-  grid-row: 1 / span 2;
+  height: clamp(380px, 38vw, 560px);
 }
 
 .rstHeroActions {
@@ -5288,7 +5277,7 @@ footer .cc-footer-link {
     padding: 3rem 1.25rem;
   }
 
-  .rstTopGallery {
+  .rstTopImage {
     height: 340px;
   }
 

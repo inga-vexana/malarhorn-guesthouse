@@ -252,26 +252,12 @@ export default function RestaurantPage() {
               </a>
             </div>
           </div>
-          <div className="rstTopGallery">
-            <div
-              className="rstTile rstTileSoup"
-              style={{ backgroundImage: 'url("/images/restaurant/toast.jpg")' }}
-              role="img"
-              aria-label={is ? "Skálað með rauðvíni og hvítvíni yfir máltíð" : "A toast with red and white wine over a meal"}
-            />
-            <div
-              className="rstTile rstTileLamb"
-              style={{ backgroundImage: 'url("/images/restaurant/dining-room.jpg")' }}
-              role="img"
-              aria-label={is ? "Borðsalur Malarkaffi með rauðum stólum" : "The Malarkaffi dining room with red chairs"}
-            />
-            <div
-              className="rstTile rstTileBread"
-              style={{ backgroundImage: 'url("/images/restaurant/terrace.jpg")' }}
-              role="img"
-              aria-label={is ? "Gluggi með útsýni yfir pallinn við Malarkaffi" : "Window overlooking the Malarkaffi terrace"}
-            />
-          </div>
+          <div
+            className="rstTopImage"
+            style={{ backgroundImage: 'url("/Malarhorn-Guesthouse-Arjan-Wilmsen-68-scaled.jpg")' }}
+            role="img"
+            aria-label={is ? "Tveir gestir skála með víni yfir máltíð í Malarkaffi" : "Two guests toasting with wine over a meal at Malarkaffi"}
+          />
         </div>
       </section>
 
