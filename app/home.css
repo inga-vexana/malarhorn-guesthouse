@@ -138,25 +138,11 @@
   justify-content: center;
 }
 
-.hmActions .hmBtn,
 .hmActions .hmLink {
   font-size: 1.2rem;
 }
 
-.hmActions .hmBtn {
-  background: var(--book);
-  box-shadow: 0 6px 24px rgb(0 0 0 / 30%);
-  color: var(--tx);
-  font-size: 1.2rem;
-  font-weight: 500;
-  padding: 1rem 2.4rem;
-}
-
-.hmActions .hmBtn:hover {
-  background: var(--book-dark);
-}
-
-/* Booking search. The code link hangs 26px below Bookvisit's row. */
+/* Booking search. The row is centred; the code link hangs 31px below it. */
 .hmSearch {
   --bv-widgetButtonBackgroundColor: 221, 231, 140;
   --bv-widgetButtonBorderColor: 221, 231, 140;
@@ -168,13 +154,13 @@
   color: var(--tx);
   margin: 0 1.5rem calc(16px + 1.5rem);
   max-width: 1180px;
-  padding: 1.6rem 1.5rem 1.5rem;
+  padding: 2.8rem 1.5rem calc(2.8rem - 31px);
   text-align: left;
   width: calc(100% - 3rem);
 }
 
 .hmSearch > div {
-  min-height: 50px;
+  min-height: 45px;
 }
 
 /* Centred text */
@@ -385,14 +371,8 @@
     min-height: max(560px, calc(100svh - 64px + 16px));
   }
 
-  .hmActions .hmBtn,
   .hmActions .hmLink {
     font-size: 1.1rem;
-  }
-
-  .hmActions .hmBtn {
-    font-size: 1.1rem;
-    padding: 0.9rem 1.8rem;
   }
 
   .hmIntro p,
@@ -409,7 +389,6 @@
 
   .hmSearch {
     margin: 0 0.75rem calc(16px + 0.75rem);
-    padding: 1rem 1rem 1.1rem;
     width: calc(100% - 1.5rem);
   }
 
@@ -456,6 +435,13 @@
 
   .hmGiftCopy {
     padding: 2.5rem 1.5rem;
+  }
+}
+
+/* Below this width Bookvisit stacks the fields */
+@media (max-width: 767px) {
+  .hmSearch {
+    padding: 1rem 1rem 1.1rem;
   }
 }
 

@@ -134,7 +134,6 @@ export default function HomePage() {
             </span>
           </h1>
           <div className="hmActions">
-            <BookingLink className="hmBtn">{is ? "Bóka herbergi" : "Book a room"}</BookingLink>
             <Link className="hmLink" href={is ? "/gisting" : "/en/accommodation"}>
               {is ? "Skoða gistingu" : "View rooms"}
             </Link>

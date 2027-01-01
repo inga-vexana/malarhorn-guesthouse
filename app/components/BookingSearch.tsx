@@ -18,6 +18,9 @@ const WIDGET_CSS = `
     --bv-buttonRoundedCorners: 999px !important;
     --bv-buttonTextTransform: none !important;
   }
+  [data-testid="search-button"] {
+    min-height: 45px;
+  }
 `;
 
 type BookvisitWindow = Window & {
