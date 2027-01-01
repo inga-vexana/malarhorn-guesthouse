@@ -2,9 +2,9 @@
 :root {
   --olive: #5f6a40;
   --olive-dark: #4d5733;
-  --sage: #dbe1cc;
+  --sage: #e7ebdc;
   --l2: var(--sage);
-  --l3: #c3cbae;
+  --l3: #d0d7be;
   --sl: var(--sage);
   --season-banner: var(--sage);
 }
