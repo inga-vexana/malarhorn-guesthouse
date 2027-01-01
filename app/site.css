@@ -314,7 +314,7 @@
 }
 
 .mnuWrap.rstMenu {
-  background: var(--sage);
+  background: var(--l);
   border-radius: 16px;
   color: var(--tx);
   margin: 0 1rem;
