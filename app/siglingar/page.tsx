@@ -237,18 +237,12 @@ export default function SailingPage() {
           {/* Image — left on desktop, top on mobile */}
           <div className="grimsey-img-wrap">
             <Image
-              src="/grimsey-aerial.png"
+              src="/Untitled-design-14.png"
               alt="Aerial view of Grímsey island on Steingrímsfjörður, Westfjords Iceland"
-              width={1200}
-              height={800}
-              style={{
-                width: "130%",
-                height: "130%",
-                marginLeft: "-15%",
-                marginTop: "-7%",
-                objectFit: "cover",
-                display: "block",
-              }}
+              width={2000}
+              height={1200}
+              sizes="(max-width: 860px) 100vw, 50vw"
+              style={{ width: "100%", height: "100%", objectFit: "cover" }}
               priority
             />
           </div>

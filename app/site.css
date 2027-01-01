@@ -6,7 +6,7 @@
   --l2: var(--sage);
   --l3: #d0d7be;
   --sl: var(--sage);
-  --season-banner: var(--sage);
+  --season-banner: var(--olive);
 }
 
 /* Width: fill the screen with a small gap on each side */
@@ -305,6 +305,12 @@
     gap: 1.25rem;
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+/* Sailing season notice */
+.seasonBanner p,
+.seasonBanner .seasonBannerIcon {
+  color: #fbfbf7;
 }
 
 /* Restaurant */
