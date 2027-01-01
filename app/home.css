@@ -90,8 +90,8 @@
   flex-direction: column;
   isolation: isolate;
   margin: 0 1rem;
-  /* 16px past the fold, so the video covers the bottom edge of the screen */
-  min-height: max(560px, calc(100svh - 76px + 16px));
+  /* Leaves room for the booking card on the first screen */
+  min-height: max(480px, calc(100svh - 285px));
   overflow: hidden;
   position: relative;
   text-align: center;
@@ -116,7 +116,7 @@
 
 .hmHeroCopy {
   margin: auto 0;
-  padding: 2rem 0.5rem;
+  padding: 2rem 0.5rem 8.5rem;
 }
 
 .hmHero h1 {
@@ -142,25 +142,411 @@
   font-size: 1.2rem;
 }
 
-/* Booking search */
-.hmSearch {
-  --bv-widgetButtonBackgroundColor: 221, 231, 140;
-  --bv-widgetButtonBorderColor: 221, 231, 140;
-  --bv-widgetButtonColor: 42, 32, 26;
-  --bv-widgetInputBackgroundColor: 255, 255, 255;
-  --bv-widgetInputBorderRadius: 10px;
-  background: #fbfbf7;
-  border-radius: 16px;
-  color: var(--tx);
-  margin: 0 1.5rem calc(16px + 1.5rem);
-  max-width: 1000px;
-  padding: 1.5rem;
-  text-align: left;
-  width: calc(100% - 3rem);
+/* Booking card, hanging over the lower edge of the video */
+.hmDock {
+  font-family: var(--font-sans, Jost, sans-serif);
+  margin: -56px auto 0;
+  max-width: 940px;
+  position: relative;
+  width: calc(100% - 5rem);
+  z-index: 1;
 }
 
-.hmSearch > div {
-  min-height: 58px;
+/* Lets the open panel cover the sections below */
+.hmDock:has(.hmPanel) {
+  z-index: 400;
+}
+
+.hmAurora {
+  background: rgb(38 46 38 / 82%);
+  border-radius: 10px;
+  bottom: calc(100% + 0.75rem);
+  color: #fbfbf7;
+  left: 0;
+  padding: 0.7rem 1rem 0.8rem;
+  position: absolute;
+  text-decoration: none;
+}
+
+.hmAuroraLabel {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.hmAuroraText {
+  display: flex;
+  font-size: 1rem;
+  gap: 0.6rem;
+  line-height: 1.4;
+  margin-top: 0.15rem;
+}
+
+.hmAuroraText span:first-child {
+  border-bottom: 1px solid currentcolor;
+}
+
+.hmAuroraText span:last-child {
+  transition: transform 0.2s;
+}
+
+.hmAurora:hover .hmAuroraText span:last-child {
+  transform: translateX(4px);
+}
+
+.hmSearch {
+  background: #fbfbf7;
+  border-radius: 16px;
+  box-shadow: 0 18px 48px rgb(26 24 20 / 16%);
+  color: var(--tx);
+  padding: 1.5rem 1.75rem 1.25rem;
+}
+
+.hmSearch button,
+.hmSearch input,
+.hmSearch select {
+  color: inherit;
+  font-family: inherit;
+}
+
+.hmSearch button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.hmSearch button:disabled {
+  cursor: default;
+  opacity: 0.35;
+}
+
+.hmAurora:focus-visible,
+.hmSearch button:focus-visible,
+.hmSearch input:focus-visible,
+.hmSearch select:focus-visible {
+  outline: 2px solid var(--olive);
+  outline-offset: 2px;
+}
+
+.hmSearchHead {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.hmSearchIcon {
+  align-items: center;
+  background: var(--sage);
+  border-radius: 50%;
+  display: flex;
+  flex: none;
+  height: 46px;
+  justify-content: center;
+  width: 46px;
+}
+
+.hmSearchHead h2 {
+  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.hmSearchHead p {
+  color: var(--t2);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.hmFields {
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: 1fr 1fr 190px;
+  position: relative;
+}
+
+.hmSearch .hmField {
+  align-items: center;
+  background: #fff;
+  border: 1px solid var(--l3);
+  border-radius: 10px;
+  display: flex;
+  gap: 0.7rem;
+  height: 52px;
+  min-width: 0;
+  padding: 0 0.9rem;
+  text-align: left;
+}
+
+.hmField svg {
+  flex: none;
+}
+
+.hmFieldValue {
+  flex: 1;
+  font-size: 1.0625rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hmSearch .hmSearchBtn {
+  background: var(--book);
+  border-radius: 999px;
+  font-size: 1.125rem;
+  font-weight: 500;
+  height: 52px;
+  transition: background 0.2s;
+}
+
+.hmSearch .hmSearchBtn:hover {
+  background: var(--book-dark);
+}
+
+.hmCode {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+  min-height: 38px;
+}
+
+.hmCode label {
+  align-items: center;
+  display: flex;
+  font-size: 1rem;
+  gap: 0.6rem;
+}
+
+.hmCode input {
+  background: #fff;
+  border: 1px solid var(--l3);
+  border-radius: 8px;
+  font-size: 1rem;
+  height: 38px;
+  padding: 0 0.7rem;
+  width: 190px;
+}
+
+.hmPerks {
+  border-top: 1px solid var(--l3);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 1rem;
+  gap: 0.3rem 1.75rem;
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 1rem 0 0;
+}
+
+.hmPerks li {
+  align-items: center;
+  display: flex;
+  gap: 0.45rem;
+}
+
+.hmPerks svg {
+  color: var(--olive);
+}
+
+/* Calendar and guest panel, opening upwards from the fields */
+.hmPanel {
+  background: #fbfbf7;
+  border-radius: 14px;
+  bottom: calc(100% + 0.5rem);
+  box-shadow: 0 8px 32px rgb(26 24 20 / 25%);
+  left: 0;
+  max-height: min(420px, calc(100svh - 230px));
+  outline: 0;
+  overflow-y: auto;
+  padding: 1rem 1.25rem 1.25rem;
+  position: absolute;
+  width: min(680px, 100%);
+  z-index: 2;
+}
+
+.hmPanelGuests {
+  left: auto;
+  right: 0;
+  width: 360px;
+}
+
+.hmPanelHead,
+.hmPanelFoot,
+.hmStepper,
+.hmAge {
+  align-items: center;
+  display: flex;
+}
+
+.hmPanelHead {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.hmPanelHead strong {
+  font-size: 1.0625rem;
+  font-weight: 500;
+}
+
+.hmPanelHead button {
+  font-size: 1.6rem;
+  height: 36px;
+  line-height: 1;
+  width: 36px;
+}
+
+.hmMonths {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+}
+
+.hmMonth p {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 36px;
+  text-align: center;
+}
+
+.hmSearch .hmMonthNav {
+  font-size: 1.6rem;
+  height: 36px;
+  line-height: 1;
+  position: absolute;
+  top: 0;
+  width: 36px;
+}
+
+.hmMonthPrev {
+  left: 0;
+}
+
+.hmMonthNext {
+  right: 0;
+}
+
+.hmDays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  row-gap: 2px;
+}
+
+.hmWeekday {
+  color: var(--bm);
+  font-size: 0.8125rem;
+  line-height: 28px;
+  text-align: center;
+}
+
+.hmDays button {
+  border-radius: 8px;
+  font-size: 1rem;
+  height: 38px;
+}
+
+.hmDays button:hover:not(:disabled) {
+  background: var(--sage);
+}
+
+.hmSearch .hmDays .hmDayBetween {
+  background: var(--sage);
+  border-radius: 0;
+}
+
+.hmSearch .hmDays .hmDayEdge {
+  background: var(--olive);
+  color: #fbfbf7;
+}
+
+.hmRoom {
+  border: 0;
+  border-bottom: 1px solid var(--l3);
+  margin: 0 0 0.75rem;
+  padding: 0 0 0.75rem;
+  position: relative;
+}
+
+.hmRoom legend {
+  float: left;
+  width: 100%;
+  color: var(--bm);
+  font-size: 0.9375rem;
+  padding: 0;
+}
+
+.hmSearch .hmRoomRemove {
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 1;
+}
+
+.hmSearch .hmTextBtn {
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.hmStepper,
+.hmAge {
+  font-size: 1.0625rem;
+  gap: 0.25rem;
+  clear: both;
+  min-height: 48px;
+}
+
+.hmStepper span,
+.hmAge span {
+  flex: 1;
+}
+
+.hmSearch .hmStepper button {
+  border: 1px solid var(--l3);
+  border-radius: 50%;
+  font-size: 1.25rem;
+  height: 38px;
+  line-height: 1;
+  width: 38px;
+}
+
+.hmStepper output {
+  text-align: center;
+  width: 2rem;
+}
+
+.hmAge select {
+  background: #fff;
+  border: 1px solid var(--l3);
+  border-radius: 8px;
+  font-size: 1rem;
+  height: 38px;
+  padding: 0 0.5rem;
+}
+
+.hmAge select[aria-invalid="true"] {
+  border-color: #a33a2a;
+}
+
+.hmPanelError {
+  color: #a33a2a;
+  font-size: 0.9375rem;
+  margin-bottom: 0.75rem;
+}
+
+.hmPanelFoot {
+  justify-content: space-between;
+}
+
+.hmSearch .hmDone {
+  background: var(--book);
+  border-radius: 9px;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.6rem 1.4rem;
 }
 
 /* Centred text */
@@ -368,7 +754,7 @@
 @media (max-width: 860px) {
   .hmHero {
     margin: 0 0.75rem;
-    min-height: max(560px, calc(100svh - 64px + 16px));
+    min-height: max(420px, 62svh);
   }
 
   .hmActions .hmLink {
@@ -387,9 +773,8 @@
     width: calc(100% - 2rem);
   }
 
-  .hmSearch {
-    margin: 0 0.75rem calc(16px + 0.75rem);
-    width: calc(100% - 1.5rem);
+  .hmDock {
+    width: calc(100% - 3rem);
   }
 
   .hmIntro {
@@ -438,10 +823,39 @@
   }
 }
 
-/* Below this width Bookvisit stacks the fields */
+/* Booking card: fields under each other, and the panel as a sheet at the foot of the screen */
 @media (max-width: 767px) {
   .hmSearch {
-    padding: 1rem;
+    padding: 1.25rem 1.1rem 1.1rem;
+  }
+
+  .hmFields {
+    grid-template-columns: 1fr;
+  }
+
+  .hmPanel {
+    border-radius: 16px 16px 0 0;
+    bottom: 0;
+    box-shadow: 0 0 0 100vmax rgb(26 24 20 / 45%);
+    left: 0;
+    max-height: 85svh;
+    position: fixed;
+    right: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .hmMonths {
+    grid-template-columns: 1fr;
+  }
+
+  .hmMonth ~ .hmMonth {
+    display: none;
+  }
+
+  .hmDays button {
+    height: 42px;
   }
 }
 
