@@ -386,6 +386,22 @@
   margin: 6rem 1rem;
 }
 
+.rstCta {
+  background: #262521;
+  min-height: 32rem;
+  overflow: hidden;
+}
+
+.rstCta::before {
+  background: url("/images/home/malarkaffi-matsedill.jpg") center / cover no-repeat;
+  content: "";
+  inset: 0 0 0 auto;
+  -webkit-mask-image: linear-gradient(90deg, transparent 2%, rgb(0 0 0 / 45%) 28%, #000 55%);
+  mask-image: linear-gradient(90deg, transparent 2%, rgb(0 0 0 / 45%) 28%, #000 55%);
+  position: absolute;
+  width: 66%;
+}
+
 .rstCta .rstBtn {
   background: #fbfbf7;
   border-color: #fbfbf7;
@@ -526,6 +542,18 @@
   .rstCta,
   .gp-cta {
     margin: 4rem 0.75rem;
+  }
+
+  .rstCta::before {
+    inset: 0 0 auto;
+    -webkit-mask-image: linear-gradient(0deg, transparent 2%, #000 45%);
+    mask-image: linear-gradient(0deg, transparent 2%, #000 45%);
+    height: 17rem;
+    width: 100%;
+  }
+
+  .rstCta .rstCtaInner {
+    padding-top: 17.5rem;
   }
 
   .gcSection,
