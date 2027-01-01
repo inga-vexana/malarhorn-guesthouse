@@ -16,7 +16,7 @@ type BookingLinkProps = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href" | "
  * from getBookingUrl(), which depends on sessionStorage/window.location and
  * can only be computed on the client.
  */
-export function BookingLink({ children, ...props }: BookingLinkProps) {
+export function BookingLink({ children, className, ...props }: BookingLinkProps) {
   const [href, setHref] = useState<string>(BOOKING_BASE_URL);
 
   useEffect(() => {
@@ -24,7 +24,7 @@ export function BookingLink({ children, ...props }: BookingLinkProps) {
   }, []);
 
   return (
-    <a href={href} target="_blank" rel="noopener" {...props}>
+    <a href={href} target="_blank" rel="noopener" {...props} className={className ? `${className} bookBtn` : "bookBtn"}>
       {children}
     </a>
   );

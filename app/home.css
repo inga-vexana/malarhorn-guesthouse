@@ -144,9 +144,9 @@
   background: var(--book);
   box-shadow: 0 6px 24px rgb(0 0 0 / 30%);
   color: var(--tx);
-  font-size: 1.35rem;
+  font-size: 1.2rem;
   font-weight: 500;
-  padding: 1.2rem 2.9rem;
+  padding: 1rem 2.4rem;
 }
 
 .hmActions .hmBtn:hover {
@@ -310,8 +310,8 @@
   }
 
   .hmActions .hmBtn {
-    font-size: 1.2rem;
-    padding: 1.05rem 2.1rem;
+    font-size: 1.1rem;
+    padding: 0.9rem 1.8rem;
   }
 
   .hmIntro p,

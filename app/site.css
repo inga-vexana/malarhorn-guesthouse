@@ -215,6 +215,27 @@
   color: #fbfbf7;
 }
 
+/* Booking buttons: one colour everywhere */
+a.bookBtn,
+button.bkSubmit,
+button.bpsm,
+.rstTop a.rstBtn,
+.rstCta a.rstBtn {
+  background: var(--book);
+  border-color: var(--book);
+  color: var(--tx);
+}
+
+a.bookBtn:hover,
+button.bkSubmit:hover,
+button.bpsm:hover,
+.rstTop a.rstBtn:hover,
+.rstCta a.rstBtn:hover {
+  background: var(--book-dark);
+  border-color: var(--book-dark);
+  color: var(--tx);
+}
+
 /* Corners */
 .photo,
 .founders-photo,
