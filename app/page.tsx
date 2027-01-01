@@ -6,7 +6,6 @@ import { useSafeLang } from "./components/LangContext";
 import { images } from "./lib/constants";
 import { BookingLink } from "./components/BookingLink";
 import IntroLoader from "./components/IntroLoader";
-import AuroraForecast from "./components/AuroraForecast";
 import BookingSearch from "./components/BookingSearch";
 import IcelandMap from "./components/IcelandMap";
 import "./home.css";
@@ -152,8 +151,6 @@ export default function HomePage() {
           {is ? "Meira um okkur" : "More about us"}
         </Link>
       </section>
-
-      <AuroraForecast is={is} />
 
       <section className="hmBand">
         <div className="hmWrap">
