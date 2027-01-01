@@ -115,7 +115,7 @@ function BookingSearchStep({
               placeholder={is ? "Valfrjálst" : "Optional"}
             />
           </div>
-          <button className="bp bkSubmit bookBtn" type="submit" disabled={status === "loading"}>
+          <button className="bp bkSubmit" type="submit" disabled={status === "loading"}>
             {status === "loading"
               ? is
                 ? "Leitar..."
@@ -238,7 +238,7 @@ function BookingRoomsStep({
                           </span>
                         )}
                       </div>
-                      <button className="bp bpsm bookBtn" onClick={() => onSelect(room)}>
+                      <button className="bp bpsm" onClick={() => onSelect(room)}>
                         {is ? "Velja herbergi" : "Select room"}
                       </button>
                     </div>
@@ -386,7 +386,7 @@ function BookingGuestStep({
 
           {error && <p className="bkError">{error}</p>}
 
-          <button className="bp bkSubmit bookBtn" type="submit" disabled={status === "loading"}>
+          <button className="bp bkSubmit" type="submit" disabled={status === "loading"}>
             {status === "loading"
               ? is
                 ? "Tengist greiðslukerfi..."
