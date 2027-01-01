@@ -365,7 +365,7 @@ export default function RestaurantPage() {
               </div>
             </dl>
           </div>
-          <div className="rstOpenImg" style={{ backgroundImage: 'url("/images/home/malarhorn-aerial.jpg")' }} role="img" aria-label={is ? "Malarkaffi og Malarhorn við sjóinn á Drangsnesi, séð úr lofti" : "Malarkaffi and Malarhorn by the sea in Drangsnes, seen from above"} />
+          <div className="rstOpenImg" style={{ backgroundImage: 'url("/images/home/malarkaffi-salur.jpg")' }} role="img" aria-label={is ? "Salurinn á Malarkaffi með útsýni út á sjó" : "The dining room at Malarkaffi with a view of the sea"} />
         </div>
       </section>
 

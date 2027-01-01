@@ -313,7 +313,52 @@
   border: 0;
 }
 
-.mnuWrap.rstMenu,
+.mnuWrap.rstMenu {
+  background: var(--sage);
+  border-radius: 16px;
+  color: var(--tx);
+  margin: 0 1rem;
+}
+
+.rstMenu .rstMenuTitle,
+.rstMenu .mnuTab.on,
+.rstMenu .mnuCatHd,
+.rstMenu .mnuItemName,
+.rstMenu .mnuItemPrice {
+  color: var(--tx);
+}
+
+.rstMenu .rstMenuSub,
+.rstMenu .mnuTab,
+.rstMenu .mnuItemDesc {
+  color: var(--t2);
+}
+
+.rstMenu .mnuItemDesc {
+  font-weight: 400;
+}
+
+.rstMenu .mnuTabs {
+  border-bottom-color: rgb(42 31 23 / 18%);
+}
+
+.rstMenu .mnuTab.on {
+  border-bottom-color: var(--olive);
+}
+
+.rstMenu .veganBadge {
+  border-color: var(--olive);
+  color: var(--olive);
+}
+
+.rstMenu .mnuItemRow {
+  border-bottom-color: rgb(42 31 23 / 35%);
+}
+
+.rstOpenImg {
+  background-position: center 42%;
+}
+
 .rstCta,
 .gp-cta {
   --gold-light: #e9eee4;
