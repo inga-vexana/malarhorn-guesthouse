@@ -70,10 +70,16 @@ declare global {
   }
 }
 
-function pushToDataLayer(...args: unknown[]): void {
+/**
+ * Google's tags only recognise consent commands pushed as an `arguments`
+ * object. A plain array is silently ignored, which left consent at "denied"
+ * until the next full page load.
+ */
+function gtag(..._args: unknown[]): void {
   if (typeof window === "undefined") return;
   window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push(args);
+  // eslint-disable-next-line prefer-rest-params
+  window.dataLayer.push(arguments);
 }
 
 /** Dynamically injects the GTM container script. Safe to call multiple times — it only loads once. */
@@ -122,7 +128,7 @@ function deleteCookiesByPrefix(prefixes: string[]): void {
  * granted, and cleans up tracking cookies for any category that was denied.
  */
 export function applyConsent(analytics: boolean, marketing: boolean): void {
-  pushToDataLayer("consent", "update", {
+  gtag("consent", "update", {
     analytics_storage: analytics ? "granted" : "denied",
     ad_storage: marketing ? "granted" : "denied",
     ad_user_data: marketing ? "granted" : "denied",
