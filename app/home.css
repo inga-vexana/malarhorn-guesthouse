@@ -1,0 +1,344 @@
+/* Homepage */
+.hmHero,
+.hmIntro,
+.hmBand,
+.hmVillage,
+.hmPots,
+.hmGift {
+  --olive: #5f6a40;
+  --sage: #e1e8db;
+}
+
+.hmWrap {
+  margin: 0 auto;
+  max-width: 1760px;
+  width: calc(100% - 4rem);
+}
+
+.hmHero h1,
+.hmIntro h2,
+.hmBand h2,
+.hmBand h3,
+.hmPots h2,
+.hmGift h2 {
+  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.hmIntro h2,
+.hmBand h2,
+.hmPots h2,
+.hmGift h2 {
+  font-size: clamp(2.1rem, 3.4vw, 3.1rem);
+}
+
+.hmHero p,
+.hmIntro p,
+.hmBand p,
+.hmPots p,
+.hmGift p {
+  font-family: var(--font-sans, Jost, sans-serif);
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.hmBtn {
+  background: var(--olive);
+  border-radius: 999px;
+  color: #fbfbf7;
+  display: inline-block;
+  font-family: var(--font-sans, Jost, sans-serif);
+  font-size: 1rem;
+  padding: 0.8rem 1.7rem;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.hmBtn:hover {
+  background: #4d5733;
+}
+
+.hmBtnLight {
+  background: #fbfbf7;
+  color: var(--tx);
+}
+
+.hmBtnLight:hover {
+  background: var(--sage);
+}
+
+.hmLink {
+  color: inherit;
+  display: inline-block;
+  font-family: var(--font-sans, Jost, sans-serif);
+  font-size: 1rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
+.hmBtn:focus-visible,
+.hmLink:focus-visible,
+.hmCard:focus-visible {
+  outline: 2px solid currentcolor;
+  outline-offset: 3px;
+}
+
+/* Hero */
+.hmHero {
+  align-items: center;
+  background: var(--tc);
+  border-radius: 16px;
+  color: #fbfbf7;
+  display: flex;
+  height: calc(100svh - 76px - 1rem);
+  isolation: isolate;
+  justify-content: center;
+  margin: 0 1rem;
+  max-height: 900px;
+  min-height: 480px;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+}
+
+.hmHero video {
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  position: absolute;
+  width: 100%;
+  z-index: -2;
+}
+
+.hmHero::after {
+  background: rgb(26 24 20 / 45%);
+  content: "";
+  inset: 0;
+  position: absolute;
+  z-index: -1;
+}
+
+.hmHeroCopy {
+  max-width: 54rem;
+  padding: 2rem 1.5rem;
+}
+
+.hmHero h1 {
+  color: inherit;
+  font-size: clamp(2.3rem, 4.6vw, 4.3rem);
+}
+
+.hmHero p {
+  color: inherit;
+  margin: 1.2rem 0 1.8rem;
+}
+
+.hmActions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.6rem;
+  justify-content: center;
+}
+
+/* Centred text */
+.hmIntro {
+  margin: 0 auto;
+  max-width: 46rem;
+  padding: 7rem 1.5rem;
+  text-align: center;
+}
+
+.hmIntro p {
+  color: var(--t2);
+  margin: 1.1rem 0 1.5rem;
+}
+
+/* Service cards */
+.hmBand {
+  background: var(--sage);
+  padding: 6rem 0;
+}
+
+.hmBandHead {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 2rem;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.hmCards {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.hmCard {
+  background: var(--l);
+  border-radius: 12px;
+  color: var(--tx);
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.hmCardImg {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  position: relative;
+}
+
+.hmCard img,
+.hmPhoto img,
+.hmGift img {
+  object-fit: cover;
+}
+
+.hmCard img {
+  transition: transform 0.6s ease;
+}
+
+.hmCard:hover img {
+  transform: scale(1.03);
+}
+
+.hmCardBody {
+  padding: 1.5rem 1.6rem 1.7rem;
+}
+
+.hmCard h3 {
+  font-size: 1.7rem;
+}
+
+.hmCard p {
+  color: var(--t2);
+  margin: 0.5rem 0 0.9rem;
+}
+
+/* Photos */
+.hmPhoto {
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.hmVillage .hmIntro {
+  padding-bottom: 2.5rem;
+}
+
+.hmPair {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1.7fr 1fr;
+}
+
+.hmPair .hmPhoto {
+  height: clamp(320px, 42vw, 620px);
+}
+
+.hmPots {
+  align-items: center;
+  display: grid;
+  gap: 5rem;
+  grid-template-columns: 1fr 1fr;
+  padding: 7rem 0;
+}
+
+.hmPots .hmPhoto {
+  aspect-ratio: 4 / 3;
+}
+
+.hmPots p {
+  color: var(--t2);
+  margin: 1.1rem 0 1.8rem;
+  max-width: 32rem;
+}
+
+/* Gift cards */
+.hmGift {
+  background: var(--olive);
+  border-radius: 16px;
+  color: #fbfbf7;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 6rem;
+  min-height: 420px;
+  overflow: hidden;
+}
+
+.hmGiftCopy {
+  align-self: center;
+  padding: 3.5rem;
+}
+
+.hmGift h2,
+.hmGift p {
+  color: inherit;
+}
+
+.hmGift p {
+  margin: 1rem 0 1.8rem;
+}
+
+.hmGiftImg {
+  min-height: 260px;
+  position: relative;
+}
+
+@media (max-width: 860px) {
+  .hmHero {
+    height: calc(100svh - 64px - 0.75rem);
+    margin: 0 0.75rem;
+  }
+
+  .hmWrap {
+    width: calc(100% - 2rem);
+  }
+
+  .hmIntro {
+    padding: 4.5rem 1.25rem;
+  }
+
+  .hmBand {
+    padding: 4rem 0;
+  }
+
+  .hmCards,
+  .hmPots,
+  .hmGift {
+    grid-template-columns: 1fr;
+  }
+
+  .hmPair {
+    gap: 0.75rem;
+  }
+
+  .hmPair .hmPhoto {
+    height: 260px;
+  }
+
+  .hmPots {
+    gap: 2rem;
+    padding: 4.5rem 0;
+  }
+
+  .hmGift {
+    margin-bottom: 4rem;
+  }
+
+  .hmGiftCopy {
+    padding: 2.5rem 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hmCard img {
+    transition: none;
+  }
+}

@@ -1,0 +1,77 @@
+/* Light top bar: links left, logo centred, language and booking right */
+nav.nav {
+  background: var(--l);
+  border-bottom: 0;
+  box-shadow: none;
+}
+
+nav.nav .navLinkButton,
+nav.nav .drop a {
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+nav.nav .navLinkButton {
+  color: var(--tx);
+  padding: 0.5rem 0.8rem;
+}
+
+nav.nav .navLinkButton:hover {
+  color: var(--bl);
+}
+
+nav.nav .navLinkButton.on {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+nav.nav .lgt {
+  border: 0;
+}
+
+nav.nav .lb {
+  color: var(--bm);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  padding: 0.4rem;
+}
+
+nav.nav .lb.on {
+  background: transparent;
+  color: var(--tx);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+nav.nav .bkbtn {
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  padding: 0.6rem 1.4rem;
+  text-transform: none;
+}
+
+@media (min-width: 1121px) {
+  nav.nav {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    padding: 0 1.5rem;
+  }
+
+  nav.nav .nl {
+    margin-left: -0.8rem;
+    order: 1;
+  }
+
+  nav.nav .logo {
+    order: 2;
+  }
+
+  nav.nav .nr {
+    justify-self: end;
+    order: 3;
+  }
+}

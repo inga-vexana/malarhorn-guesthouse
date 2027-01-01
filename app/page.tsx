@@ -1,21 +1,12 @@
 "use client";
 
-import { useState } from "react";
-import Script from "next/script";
+import Image from "next/image";
 import Link from "next/link";
 import { useSafeLang } from "./components/LangContext";
-import { Photo } from "./components/shared";
-import { images, addDays } from "./lib/constants";
+import { images } from "./lib/constants";
 import { BookingLink } from "./components/BookingLink";
 import IntroLoader from "./components/IntroLoader";
-
-type SearchParams = {
-  arrival: string;
-  departure: string;
-  adults: number;
-  children: number;
-  promoCode: string;
-};
+import "./home.css";
 
 const BASE_URL = "https://www.malarhorn.is";
 
@@ -80,6 +71,36 @@ export default function HomePage() {
   const { lang } = useSafeLang();
   const is = lang === "is";
 
+  const services = [
+    {
+      href: is ? "/gisting" : "/en/accommodation",
+      src: "/IMG_0529-1-scaled.jpg",
+      alt: is ? "Verönd við herbergin með útsýni yfir hafið" : "Terrace outside the rooms with an ocean view",
+      title: is ? "Gisting" : "Accommodation",
+      text: is
+        ? "Þægileg herbergi og íbúðir með útsýni yfir hafið."
+        : "Comfortable rooms and apartments with ocean views.",
+    },
+    {
+      href: is ? "/veitingastadur" : "/en/restaurant",
+      src: "/Malarhorn-Guesthouse-Arjan-Wilmsen-68-scaled.jpg",
+      alt: is ? "Gestir skála á veitingastaðnum" : "Guests raising a glass at the restaurant",
+      title: is ? "Veitingastaður" : "Restaurant",
+      text: is
+        ? "Ferskt íslenskt hráefni í hlýu andrúmslofti."
+        : "Fresh local cuisine in a warm atmosphere.",
+    },
+    {
+      href: is ? "/siglingar" : "/en/sailing",
+      src: "/images/home/grimsey.jpg",
+      alt: is ? "Grímsey á Steingrímsfirði" : "Grímsey island in Steingrímsfjörður",
+      title: is ? "Siglingar" : "Sailing",
+      text: is
+        ? "Ævintýrasigling út í Grímsey."
+        : "Explore the Westfjords on an unforgettable adventure.",
+    },
+  ];
+
   return (
     <>
       <script
@@ -87,164 +108,143 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(lodgingJsonLd).replace(/</g, "\\u003c") }}
       />
       <IntroLoader />
-      <section className="hx">
-        <div className="hxMedia">
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            poster="/hero-poster.jpg"
-            aria-hidden="true"
-          >
-            <source src="/hero-web.mp4" type="video/mp4" />
-          </video>
-          <div className="hxShade" />
-        </div>
-        <div className="hxCopy">
+
+      <section className="hmHero">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          poster="/hero-poster.jpg"
+          aria-hidden="true"
+        >
+          <source src="/hero-web.mp4" type="video/mp4" />
+        </video>
+        <div className="hmHeroCopy">
           <h1>
             <span className="sr-only">Malarhorn Guesthouse: </span>
             {is
               ? "Þar sem hafið, fjöllin og náttúran skapa einstaka upplifun"
               : "Where the ocean, mountains and nature create a truly unique experience"}
           </h1>
-          <BookingLink className="hxBook">{is ? "Bóka herbergi" : "Book a room"}</BookingLink>
-        </div>
-        <p className="hxAddr">Grundargata 17, 520 Drangsnes</p>
-      </section>
-
-      <section className="sv">
-        <div className="sg">
-          {[
-            [
-              is ? "/gisting" : "/accommodation",
-              is ? "Gisting" : "Accommodation",
-              is
-                ? "Þægileg herbergi og íbúðir með útsýni yfir hafið."
-                : "Comfortable rooms and apartments with ocean views.",
-            ],
-            [
-              is ? "/veitingastadur" : "/restaurant",
-              is ? "Veitingastaður" : "Restaurant",
-              is
-                ? "Ferskt íslenskt hráefni í hlýu andrúmslofti."
-                : "Fresh local cuisine in a warm atmosphere.",
-              is ? "Aðeins á sumrin" : "Summer only",
-            ],
-            [
-              is ? "/siglingar" : "/sailing",
-              is ? "Siglingar" : "Sailing",
-              is
-                ? "Ævintýrasigling út í Grímsey."
-                : "Explore the Westfjords on an unforgettable adventure.",
-              is ? "Aðeins á sumrin" : "Summer season only",
-            ],
-          ].map(([href, title, text, seasonTag]) => (
-            <Link className="sc" key={href} href={href}>
-              <h3>{title}</h3>
-              <p>{text}</p>
-              {seasonTag && <span className="sct">{seasonTag}</span>}
-              <span className="scl">{is ? "Frekari upplýsingar →" : "Learn more →"}</span>
+          <p>Grundargata 17, 520 Drangsnes</p>
+          <div className="hmActions">
+            <BookingLink className="hmBtn">{is ? "Bóka herbergi" : "Book a room"}</BookingLink>
+            <Link className="hmLink" href={is ? "/gisting" : "/en/accommodation"}>
+              {is ? "Skoða gistingu" : "View rooms"}
             </Link>
-          ))}
+          </div>
         </div>
       </section>
 
-      <section className="ab">
-        <div className="ai">
-          <div className="aw">
-            <Photo src="/images/home/guesthouse-rock.jpg" />
-          </div>
-          <div className="at">
-                <h2 className="st">{is ? "Meira en bara gisting" : "More than a place to stay"}</h2>
+      <section className="hmIntro">
+        <h2>{is ? "Meira en bara gisting" : "More than a place to stay"}</h2>
+        <p>
+          {is
+            ? "Á Malarhorni færðu rólega dvöl í einstöku umhverfi, persónulega þjónustu og aðgang að náttúrulífi sem fæst varla annars staðar."
+            : "At Malarhorn, you get more than a place to stay: a peaceful retreat, personal service, and access to nature you will hardly find anywhere else."}
+        </p>
+        <Link className="hmLink" href={is ? "/um-okkur" : "/en/about"}>
+          {is ? "Meira um okkur" : "More about us"}
+        </Link>
+      </section>
+
+      <section className="hmBand">
+        <div className="hmWrap">
+          <div className="hmBandHead">
+            <h2>{is ? "Njóttu dvalarinnar" : "Enjoy your stay"}</h2>
             <p>
               {is
-                ? "Á Malarhorni færðu rólega dvöl í einstöku umhverfi, persónulega þjónustu og aðgang að náttúrulífi sem fæst varla annars staðar."
-                : "At Malarhorn, you get more than a place to stay: a peaceful retreat, personal service, and access to nature you will hardly find anywhere else."}
+                ? "Veitingastaðurinn og siglingarnar eru aðeins á sumrin."
+                : "The restaurant and sailing trips are summer only."}
             </p>
-            <ul className="cl">
-              {(is
-                ? [
-                    "Stórkostlegt útsýni yfir haf og fjöll",
-                    "Stutt ganga að heitu pottunum",
-                    "Siglingar til Grímsey",
-                    "Ferskur matur úr íslenskum hráefnum",
-                    "Persónuleg þjónusta í sjávarþorpi",
-                  ]
-                : [
-                    "Stunning ocean and mountain views",
-                    "Short walk to the Drangsnes hot pots",
-                    "Sailing trips to Grímsey island",
-                    "Fresh, locally inspired restaurant",
-                    "Personal service in a seaside village",
-                  ]
-              ).map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-            <BookingLink className="bp">{is ? "Bóka gistingu" : "Book your stay"}</BookingLink>
           </div>
-        </div>
-      </section>
-
-      <section className="vg">
-        <div className="vgi">
-          <h2 className="st">{is ? "Þorpið við fjörðinn" : "The village by the fjord"}</h2>
-          <p className="vgIntro">
-            {is
-  ? "Á Drangsnesi er stutt í náttúruna, sjóinn og kyrrðina. Þorpið stendur við Steingrímsfjörð á Ströndum og á sér langa sögu sem lítið sjávarútvegssamfélag."
-  : "In Drangsnes, nature, the sea and stillness are never far away. The village stands on Steingrímsfjörður in the Westfjords' Strandir region and has a long history as a small fishing community."}
-          </p>
-          <div className="vgGrid">
-            {[
-              {
-                src: "/images/home/village-grimsey.jpg",
-                cls: "vgA",
-                alt: is ? "Drangsnes og Grímsey séð úr lofti" : "Aerial view of Drangsnes with Grímsey island beyond",
-              },
-              {
-                src: "/images/home/grimsey.jpg",
-                cls: "vgB",
-                alt: is ? "Grímsey með appelsínugulum vitanum" : "Grímsey island with its orange lighthouse",
-              },
-              {
-                src: "/images/home/malarhorn-aerial.jpg",
-                cls: "vgC",
-                alt: is ? "Malarhorn og nágrenni séð úr lofti" : "Aerial view of Malarhorn Guesthouse and its surroundings",
-              },
-              {
-                src: "/images/home/village-fog.jpg",
-                cls: "vgD",
-                alt: is ? "Drangsnes í þoku við sjóinn" : "Drangsnes in the mist beside the sea",
-              },
-            ].map((p) => (
-              <div
-                key={p.src}
-                className={`vgPhoto ${p.cls}`}
-                role="img"
-                aria-label={p.alt}
-                style={{ backgroundImage: `url("${p.src}")` }}
-              />
+          <div className="hmCards">
+            {services.map((s) => (
+              <Link className="hmCard" key={s.href} href={s.href}>
+                <div className="hmCardImg">
+                  <Image src={s.src} alt={s.alt} fill sizes="(max-width: 800px) 100vw, 33vw" />
+                </div>
+                <div className="hmCardBody">
+                  <h3>{s.title}</h3>
+                  <p>{s.text}</p>
+                  <span className="hmLink">{is ? "Skoða" : "View"}</span>
+                </div>
+              </Link>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="hp">
-        <div className="hpi">
-          <div className="hpt">
-                <h2 className="st">
-              {is ? "Upplifðu heitu pottana á Drangsnesi" : "Drangsnes hot pots by the ocean"}
-            </h2>
-            <p>
-              {is
-                ? "Heitu pottarnir á Drangsnesi bjóða upp á einstaka slökun við sjávarsíðuna með útsýni yfir hafið og Grímsey."
-                : "The hot pots in Drangsnes are set right on the shoreline with uninterrupted views of the ocean and Grímsey island."}
-            </p>
-            <BookingLink className="bp">{is ? "Bóka gistingu" : "Book your stay"}</BookingLink>
+      <section className="hmVillage">
+        <div className="hmIntro">
+          <h2>{is ? "Þorpið við fjörðinn" : "The village by the fjord"}</h2>
+          <p>
+            {is
+              ? "Á Drangsnesi er stutt í náttúruna, sjóinn og kyrrðina. Þorpið stendur við Steingrímsfjörð á Ströndum og á sér langa sögu sem lítið sjávarútvegssamfélag."
+              : "In Drangsnes, nature, the sea and stillness are never far away. The village stands on Steingrímsfjörður in the Westfjords' Strandir region and has a long history as a small fishing community."}
+          </p>
+        </div>
+        <div className="hmWrap hmPair">
+          <div className="hmPhoto">
+            <Image
+              src="/images/home/village-grimsey.jpg"
+              alt={is ? "Drangsnes og Grímsey séð úr lofti" : "Aerial view of Drangsnes with Grímsey island beyond"}
+              fill
+              sizes="(max-width: 800px) 100vw, 62vw"
+            />
           </div>
-          <Photo src="/images/home/hot-tub-sunset.jpg" />
+          <div className="hmPhoto">
+            <Image
+              src="/images/home/village-fog.jpg"
+              alt={is ? "Drangsnes í þoku við sjóinn" : "Drangsnes in the mist beside the sea"}
+              fill
+              sizes="(max-width: 800px) 100vw, 38vw"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="hmWrap hmPots">
+        <div className="hmPhoto">
+          <Image
+            src="/images/home/hot-tub-sunset.jpg"
+            alt={is ? "Heitur pottur við sjóinn í sólarlagi" : "Seaside hot pot at sunset"}
+            fill
+            sizes="(max-width: 800px) 100vw, 50vw"
+          />
+        </div>
+        <div>
+          <h2>{is ? "Upplifðu heitu pottana á Drangsnesi" : "Drangsnes hot pots by the ocean"}</h2>
+          <p>
+            {is
+              ? "Heitu pottarnir á Drangsnesi bjóða upp á einstaka slökun við sjávarsíðuna með útsýni yfir hafið og Grímsey."
+              : "The hot pots in Drangsnes are set right on the shoreline with uninterrupted views of the ocean and Grímsey island."}
+          </p>
+          <BookingLink className="hmBtn">{is ? "Bóka gistingu" : "Book your stay"}</BookingLink>
+        </div>
+      </section>
+
+      <section className="hmWrap hmGift">
+        <div className="hmGiftCopy">
+          <h2>{is ? "Gefðu dvöl á Malarhorni" : "Give a stay at Malarhorn"}</h2>
+          <p>
+            {is
+              ? "Gjafabréf í gistingu fyrir tvo, í eina eða tvær nætur."
+              : "Gift cards for two, for a one or two night stay."}
+          </p>
+          <Link className="hmBtn hmBtnLight" href={is ? "/gjafakort" : "/en/giftcard"}>
+            {is ? "Skoða gjafabréf" : "View gift cards"}
+          </Link>
+        </div>
+        <div className="hmGiftImg">
+          <Image
+            src="/images/home/malarhorn-aerial.jpg"
+            alt={is ? "Malarhorn og nágrenni séð úr lofti" : "Aerial view of Malarhorn Guesthouse and its surroundings"}
+            fill
+            sizes="(max-width: 800px) 100vw, 50vw"
+          />
         </div>
       </section>
     </>

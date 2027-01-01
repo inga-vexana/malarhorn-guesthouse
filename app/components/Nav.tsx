@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useSafeLang } from "./LangContext";
 import { translations } from "../lib/constants";
 import { BookingLink } from "./BookingLink";
+import "./nav.css";
 
 const LOGO = "/Untitled-200-x-200-px.png";
 
@@ -26,21 +27,10 @@ const pageToPath: Record<string, { is: string; en: string }> = {
 export default function Nav() {
   const { lang, setLang, mounted } = useSafeLang();
   const [menuOpen, setMenuOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
   const t = translations[mounted ? lang : "en"];
   const activeLang = mounted ? lang : "en";
   const navItems = t.nav.filter(([key]) => key !== "home" && key !== "contact");
-  const isHome = pathname === "/" || pathname === "/en";
-  const overHero = isHome && !scrolled;
-
-  useEffect(() => {
-    if (!isHome) return;
-    const onScroll = () => setScrolled(window.scrollY > window.innerHeight * 0.6);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, [isHome]);
 
   const localize = (key: string) => {
     const path = pageToPath[key][activeLang];
@@ -61,9 +51,9 @@ export default function Nav() {
 
   return (
     <>
-      <nav className={`nav ${isHome ? "navHome" : ""} ${overHero ? "navClear" : ""}`}>
+      <nav className="nav">
         <Link
-          className={`logo ${overHero ? "logoWhite" : ""}`}
+          className="logo"
           href={localize("home")}
           aria-label="Malarhorn home"
         >

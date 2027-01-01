@@ -4416,62 +4416,8 @@ footer {
   width: 1px;
 }
 
-.navHome {
-  left: 0;
-  position: fixed;
-  right: 0;
-  transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
-}
-
-.navClear {
-  background: transparent;
-  border-bottom-color: transparent;
-  box-shadow: none;
-  display: flex;
-  justify-content: space-between;
-}
-
-.logoWhite img {
-  filter: brightness(0) invert(1);
-  }
-
 .logo img {
   transition: filter 0.4s ease;
-}
-
-body:has(.introLoader) .navClear .logo {
-  animation: logoIn 0.8s ease 1.6s both;
-}
-
-.navClear .nl > li > .navLinkButton,
-.navClear .nl > li > .navLinkButton.on {
-  color: #faf7f2;
-}
-
-.navClear .nl > li > .navLinkButton:hover {
-  color: rgb(250 247 242 / 75%);
-}
-
-.navClear .lgt {
-  border-color: rgb(250 247 242 / 45%);
-}
-
-.navClear .lb {
-  color: #faf7f2;
-}
-
-.navClear .lb.on {
-  background: #faf7f2;
-  color: var(--tc);
-}
-
-.navClear .bkbtn {
-  background: #faf7f2;
-  color: var(--tc);
-}
-
-.navClear .hbar {
-  background: #faf7f2;
 }
 
 .hx {
@@ -4665,10 +4611,6 @@ body:has(.introLoader) .navClear .logo {
 
   .introLoader ~ .hx .hxCopy {
     animation-delay: 0.2s;
-  }
-
-  body:has(.introLoader) .navClear .logo {
-    animation: none;
   }
 
   .hxCopy {
