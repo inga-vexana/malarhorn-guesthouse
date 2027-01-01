@@ -4435,10 +4435,6 @@ footer {
   filter: brightness(0) invert(1);
   }
 
-.navClear .logo {
-  margin-top: 2.4rem;
-}
-
 .logo img {
   transition: filter 0.4s ease;
 }
@@ -4447,39 +4443,35 @@ body:has(.introLoader) .navClear .logo {
   animation: logoIn 0.8s ease 1.6s both;
 }
 
-.hnBurger {
-  align-items: flex-end;
-  background: transparent;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  justify-content: center;
-  padding: 0.7rem 0 0.7rem 0.7rem;
+.navClear .nl > li > .navLinkButton,
+.navClear .nl > li > .navLinkButton.on {
+  color: #faf7f2;
 }
 
-.hnBar {
+.navClear .nl > li > .navLinkButton:hover {
+  color: rgb(250 247 242 / 75%);
+}
+
+.navClear .lgt {
+  border-color: rgb(250 247 242 / 45%);
+}
+
+.navClear .lb {
+  color: #faf7f2;
+}
+
+.navClear .lb.on {
   background: #faf7f2;
-  display: block;
-  height: 1.5px;
-  transition: transform 0.3s ease, opacity 0.3s ease, width 0.3s ease;
-  width: 28px;
+  color: var(--tc);
 }
 
-.hnBurger:hover .hnBar:nth-child(2) {
-  width: 20px;
+.navClear .bkbtn {
+  background: #faf7f2;
+  color: var(--tc);
 }
 
-.hnBar1Open {
-  transform: translateY(7.5px) rotate(45deg);
-}
-
-.hnBar2Open {
-  opacity: 0;
-}
-
-.hnBar3Open {
-  transform: translateY(-7.5px) rotate(-45deg);
+.navClear .hbar {
+  background: #faf7f2;
 }
 
 .hx {

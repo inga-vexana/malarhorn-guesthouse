@@ -69,27 +69,6 @@ export default function Nav() {
         >
           <img src={LOGO} alt="Malarhorn" />
         </Link>
-        {overHero ? (
-          <button
-            className="hnBurger"
-            onClick={() => setMenuOpen((o) => !o)}
-            aria-label={
-              menuOpen
-                ? activeLang === "is"
-                  ? "Loka valmynd"
-                  : "Close menu"
-                : activeLang === "is"
-                  ? "Opna valmynd"
-                  : "Open menu"
-            }
-            aria-expanded={menuOpen}
-          >
-            <span className={`hnBar ${menuOpen ? "hnBar1Open" : ""}`} />
-            <span className={`hnBar ${menuOpen ? "hnBar2Open" : ""}`} />
-            <span className={`hnBar ${menuOpen ? "hnBar3Open" : ""}`} />
-          </button>
-        ) : (
-          <>
         <ul className="nl">
           {navItems.map(([key, label]) => (
             <li key={key}>
@@ -148,8 +127,6 @@ export default function Nav() {
             <span className={`hbar ${menuOpen ? "hbar3-open" : ""}`} />
           </button>
         </div>
-          </>
-        )}
       </nav>
 
       {/* Mobile drawer */}
