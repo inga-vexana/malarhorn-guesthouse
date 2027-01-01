@@ -236,10 +236,7 @@ export default function RestaurantPage() {
                 : "Malarkaffi is a family-run restaurant serving fresh fish, Icelandic lamb and homely food from local ingredients."}
             </p>
             <div className="rstHeroActions">
-              <a className="rstBtn" href="tel:+3544614345">
-                {is ? "Panta borð" : "Reserve a table"}
-              </a>
-              <a className="rstLink" href="#matsedill">
+              <a className="rstBtn" href="#matsedill">
                 {is ? "Sjá matseðil" : "See the menu"}
               </a>
             </div>
@@ -366,19 +363,6 @@ export default function RestaurantPage() {
             </dl>
           </div>
           <div className="rstOpenImg" style={{ backgroundImage: 'url("/Malarhorn-Guesthouse-Arjan-Wilmsen-72-scaled.jpg")' }} role="img" aria-label={is ? "Súpa, aðalréttur og nýbakað brauð á borði í Malarkaffi" : "Soup, a main course and freshly baked bread on a table at Malarkaffi"} />
-        </div>
-      </section>
-
-      <section className="rstCta">
-        <div className="rstCtaInner">
-          <h2 className="rstCtaTitle">{is ? "Eigum við að taka frá borð?" : "Shall we reserve a table?"}</h2>
-          <p className="rstCtaText">
-            {is ? "Segðu okkur hvenær þið komið og hvað þið eruð mörg." : "Tell us when you are coming and how many you are."}
-          </p>
-          <div className="rstHeroActions">
-            <a className="rstBtn" href="tel:+3544614345">+354 461 4345</a>
-            <a className="rstLink" href="mailto:malarhorn@malarhornguesthouse.is">malarhorn@malarhornguesthouse.is</a>
-          </div>
         </div>
       </section>
     </>
