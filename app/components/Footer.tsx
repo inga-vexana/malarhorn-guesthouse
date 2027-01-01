@@ -22,6 +22,7 @@ export default function Footer() {
         <div className="fc">
           <p>Grundargata 17</p>
           <p>520 Drangsnes, Iceland</p>
+          <p>{lang === "en" ? "Reg. no." : "Kt."} 410705-0520</p>
           <h4 className="fc-sub">Malarkaffi</h4>
           <p>Closed</p>
         </div>
