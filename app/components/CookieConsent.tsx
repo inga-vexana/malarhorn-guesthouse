@@ -98,31 +98,27 @@ export default function CookieConsent() {
     <>
       {bannerVisible && !preferencesOpen && (
         <div className="cc-banner" role="dialog" aria-modal="false" aria-label={t.title}>
-          <div className="cc-banner-inner">
-            <div className="cc-banner-copy">
-              <p className="cc-title">{t.title}</p>
-              <p className="cc-text">
-                {t.text}{" "}
-                <a href={policyHref} className="cc-link">
-                  {t.readMore}
-                </a>
-              </p>
-            </div>
-            <div className="cc-banner-actions">
-              <button type="button" className="cc-btn cc-btn-outline" onClick={rejectOptional}>
-                {t.rejectAll}
-              </button>
-              <button
-                type="button"
-                className="cc-btn cc-btn-ghost"
-                onClick={() => setPreferencesOpen(true)}
-              >
-                {t.manage}
-              </button>
-              <button type="button" className="cc-btn cc-btn-primary" onClick={acceptAll}>
-                {t.acceptAll}
-              </button>
-            </div>
+          <p className="cc-title">{t.title}</p>
+          <p className="cc-text">
+            {t.text}{" "}
+            <a href={policyHref} className="cc-link">
+              {t.readMore}
+            </a>
+          </p>
+          <div className="cc-banner-actions">
+            <button type="button" className="cc-btn cc-btn-outline" onClick={rejectOptional}>
+              {t.rejectAll}
+            </button>
+            <button type="button" className="cc-btn cc-btn-primary" onClick={acceptAll}>
+              {t.acceptAll}
+            </button>
+            <button
+              type="button"
+              className="cc-btn cc-btn-ghost"
+              onClick={() => setPreferencesOpen(true)}
+            >
+              {t.manage}
+            </button>
           </div>
         </div>
       )}

@@ -2479,28 +2479,22 @@ footer {
 /* Cookie consent banner */
 .cc-banner {
   background: var(--w);
-  border-top: 1px solid var(--l3);
-  bottom: 0;
-  box-shadow: 0 -4px 24px rgb(26 24 20 / 12%);
-  left: 0;
-  padding: 1.5rem;
+  border: 1px solid var(--l3);
+  border-radius: 16px;
+  bottom: 1.5rem;
+  box-shadow: 0 8px 32px rgb(26 24 20 / 18%);
+  max-width: calc(100vw - 1.5rem);
+  padding: 1.25rem;
   position: fixed;
-  right: 0;
+  right: 1.5rem;
+  width: 380px;
   z-index: 500;
 }
 
-.cc-banner-inner {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.25rem;
-  justify-content: space-between;
-  margin: 0 auto;
-  max-width: 1200px;
-}
-
-.cc-banner-copy {
-  flex: 1 1 320px;
+.cc-banner .cc-text {
+  font-family: var(--font-sans, Jost, sans-serif);
+  font-size: 0.875rem;
+  line-height: 1.5;
 }
 
 .cc-title {
@@ -2531,11 +2525,21 @@ footer {
 }
 
 .cc-banner-actions {
-  align-items: center;
   display: flex;
-  flex: 0 0 auto;
   flex-wrap: wrap;
-  gap: 0.6rem;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.cc-banner-actions .cc-btn {
+  flex: 1 1 auto;
+  font-size: 0.875rem;
+  padding: 0.6rem 0.9rem;
+}
+
+.cc-banner-actions .cc-btn-ghost {
+  flex-basis: 100%;
+  padding: 0.25rem;
 }
 
 .cc-btn {
@@ -2736,17 +2740,10 @@ footer {
 }
 
 @media (max-width: 640px) {
-  .cc-banner-inner {
-    flex-direction: column;
-  }
-
-  .cc-banner-actions {
-    width: 100%;
-  }
-
-  .cc-banner-actions .cc-btn {
-    flex: 1 1 auto;
-    text-align: center;
+  .cc-banner {
+    bottom: 0.75rem;
+    padding: 1rem;
+    right: 0.75rem;
   }
 }
 
