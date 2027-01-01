@@ -319,6 +319,10 @@
   border: 0;
 }
 
+.rstTop .rstHeroActions {
+  margin-top: 1.8rem;
+}
+
 .mnuWrap.rstMenu {
   background: var(--l);
   border-radius: 16px;

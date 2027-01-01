@@ -229,19 +229,11 @@ export default function RestaurantPage() {
       <section className="rstTop">
         <div className="rstTopInner">
           <div className="rstTopText">
-            <p className="rstEyebrow">Malarkaffi</p>
-            <h1 className="rstTopTitle">
-              {is ? "Matur úr firðinum, eldaður samdægurs" : "Food from the fjord, cooked the same day"}
-            </h1>
+            <h1 className="rstTopTitle">Malarkaffi</h1>
             <p className="rstTopLead">
               {is
                 ? "Malarkaffi er fjölskyldurekinn veitingastaður með ferskan fisk, íslenskt lambakjöt og heimilislegan mat úr staðbundnu hráefni."
                 : "Malarkaffi is a family-run restaurant serving fresh fish, Icelandic lamb and homely food from local ingredients."}
-            </p>
-            <p className="rstTopNote">
-              {is
-                ? "Opið yfir sumartímann. Síðasti opnunardagur er 30. september."
-                : "Open during the summer season. The last day open is September 30."}
             </p>
             <div className="rstHeroActions">
               <a className="rstBtn" href="tel:+3544614345">
@@ -260,6 +252,14 @@ export default function RestaurantPage() {
           />
         </div>
       </section>
+
+      <div className="seasonBanner">
+        <p>
+          {is
+            ? "Opið yfir sumartímann. Síðasti opnunardagur er 30. september."
+            : "Open during the summer season. The last day open is September 30."}
+        </p>
+      </div>
 
       <section className="mnuWrap rstMenu" id="matsedill">
         <div className="rstMenuInner">
