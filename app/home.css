@@ -1,14 +1,4 @@
 /* Homepage */
-.hmHero,
-.hmIntro,
-.hmBand,
-.hmVillage,
-.hmPots,
-.hmGift {
-  --olive: #5f6a40;
-  --sage: #e1e8db;
-}
-
 .hmWrap {
   margin: 0 auto;
   max-width: 1760px;
@@ -58,7 +48,7 @@
 }
 
 .hmBtn:hover {
-  background: #4d5733;
+  background: var(--olive-dark);
 }
 
 .hmBtnLight {

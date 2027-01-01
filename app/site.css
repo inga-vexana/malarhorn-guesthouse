@@ -1,0 +1,499 @@
+/* Site-wide look, matching the homepage. Loaded after globals.css. */
+:root {
+  --olive: #5f6a40;
+  --olive-dark: #4d5733;
+  --sage: #cedac5;
+  --l2: var(--sage);
+  --l3: #b7c5ac;
+  --sl: var(--sage);
+  --season-banner: var(--sage);
+}
+
+/* Width: fill the screen with a small gap on each side */
+.ai,
+.ab .ai,
+.hpi,
+.si2,
+.rdetInner,
+.roomsGrid,
+.amenGrid,
+.rstTopInner,
+.rstWrap,
+.rstCtaInner,
+.ct-main-in,
+.ct-story-in,
+.gp-in,
+.fgd,
+.fb2,
+.grimsey-split,
+.grimsey-body {
+  max-width: 1760px;
+}
+
+.si2:has(> .ib) {
+  max-width: 60rem;
+}
+
+@media (min-width: 861px) {
+  .ab,
+  .hp,
+  .sec,
+  .roomsSec,
+  .amenSec,
+  .rstTop,
+  .rstOpen,
+  .ct-main,
+  .ct-story,
+  .gp-sec {
+    padding: 6rem 2rem;
+  }
+}
+
+/* Headings */
+.st,
+.ab .at .st,
+.ph h1,
+.roomName,
+.amenTitle,
+.rstTopTitle,
+.rstMenuTitle,
+.rstH2,
+.rstCtaTitle,
+.ct-hero h1,
+.ct-form-title,
+.ct-info-title,
+.gp-cta h2,
+.gp-list h3,
+.gp-occasions h3,
+.gst-hero h1,
+.gst-section h2,
+.evtDetailTitle {
+  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.st,
+.ab .at .st,
+.rstMenuTitle,
+.rstH2,
+.rstCtaTitle,
+.ct-form-title,
+.gp-cta h2 {
+  font-size: clamp(2.1rem, 3.4vw, 3.1rem);
+}
+
+.ph h1,
+.rstTopTitle,
+.ct-hero h1,
+.gst-hero h1,
+.evtDetailTitle {
+  font-size: clamp(2.3rem, 4.6vw, 4.3rem);
+}
+
+/* Body text */
+.bt,
+.hpt p,
+.ab .at > p,
+.ph p,
+.roomText,
+.roomFeatures,
+.amenBlock .rd,
+.rstTopLead,
+.rstP,
+.rstCtaText,
+.ct-hero-text,
+.ct-form-text,
+.ct-mail-text,
+.ct-info-list dd,
+.ct-story-text p:not(.ey),
+.gp-lead,
+.gp-list p,
+.gp-occasions p,
+.gp-cta p,
+.grimsey-lead,
+.gcCardDesc,
+.evtDesc,
+.evtEmptyText,
+.evtDetailProse p,
+.evtDetailBlockIntro,
+.evtDetailBlockOutro,
+.evtDetailList li,
+.evtDetailPriceList li,
+.gst-note,
+.gst-lbl,
+.gst-val {
+  font-family: var(--font-sans, Jost, sans-serif);
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+@media (min-width: 861px) {
+  .bt,
+  .hpt p,
+  .ab .at > p,
+  .ph p,
+  .rstTopLead,
+  .rstP,
+  .ct-hero-text,
+  .ct-mail-text,
+  .ct-story-text p:not(.ey),
+  .gp-lead,
+  .grimsey-lead {
+    font-size: 1.2rem;
+  }
+}
+
+/* Small labels: sentence case instead of spaced capitals */
+.ey,
+.rty,
+.rstEyebrow,
+.ct-info-list dt,
+.cf-field label,
+.cf-field legend,
+.gst-hero p,
+.bkField label,
+.mnuTab,
+.gp-cta .gp-mail-label {
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+.bkField label,
+.bkField input,
+.bkProgressStep {
+  font-family: var(--font-sans, Jost, sans-serif);
+}
+
+/* Buttons */
+.bp,
+.bpsm,
+.bs,
+.gst-bk,
+.bkSubmit,
+.cf-submit,
+.gcBtn,
+.gcAllBtn,
+.rstBtn,
+.ct-hero-cta,
+.cc-btn {
+  border-radius: 999px;
+  font-family: var(--font-sans, Jost, sans-serif);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  padding: 0.8rem 1.7rem;
+  text-transform: none;
+}
+
+.bp,
+.gst-bk,
+.bkSubmit,
+.cf-submit,
+.gcBtn,
+.rstTop .rstBtn {
+  background: var(--olive);
+  border-color: var(--olive);
+  color: #fbfbf7;
+}
+
+.bp:hover,
+.gst-bk:hover,
+.bkSubmit:hover,
+.cf-submit:hover:not(:disabled),
+.gcBtn:hover,
+.rstTop .rstBtn:hover {
+  background: var(--olive-dark);
+  border-color: var(--olive-dark);
+  color: #fbfbf7;
+}
+
+/* Corners */
+.photo,
+.founders-photo,
+.rdetImg,
+.rstTopImage,
+.rstOpenImg,
+.grimsey-img-wrap,
+.ct-form-panel,
+.ct-info-photo,
+.ct-story-photo,
+.gp-photo,
+.gp-form-card,
+.gst-section,
+.bkRoom,
+.ib,
+.evtEmpty,
+.evtCard,
+.roomCard {
+  border-radius: 12px;
+}
+
+/* Page heading, like the centred text on the homepage */
+.ph {
+  background: var(--l);
+  border: 0;
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+}
+
+.phi {
+  max-width: 46rem;
+}
+
+.ph p {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 40rem;
+}
+
+/* Photo headers, like the homepage video */
+.ct-hero,
+.gst-hero {
+  align-items: center;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  margin: 0 1rem;
+  min-height: clamp(360px, 62vh, 640px);
+  overflow: hidden;
+  text-align: center;
+}
+
+.gst-hero {
+  background: linear-gradient(rgb(26 24 20 / 45%), rgb(26 24 20 / 45%)),
+    url("/guesthouse-exterior.jpg") center 60% / cover no-repeat;
+  flex-direction: column;
+}
+
+.gst-hero img {
+  margin: 0 0 1.5rem;
+}
+
+.gst-hero p {
+  color: #fbfbf7;
+}
+
+.ct-hero-shade {
+  background: rgb(26 24 20 / 45%);
+}
+
+.ct-hero-in {
+  max-width: 60rem;
+  text-align: center;
+}
+
+.ct-hero-text {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Rounded panel */
+.hp {
+  border-radius: 16px;
+  margin: 0 1rem;
+}
+
+/* Accommodation */
+@media (min-width: 1200px) {
+  .roomsGrid {
+    gap: 1.25rem;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Restaurant */
+.rstTop {
+  background: var(--l);
+  border: 0;
+}
+
+.mnuWrap.rstMenu,
+.rstCta,
+.gp-cta {
+  --gold-light: #e9eee4;
+  --l3: #e9eee4;
+  background: var(--olive);
+  border-radius: 16px;
+  margin: 0 1rem;
+}
+
+.rstMenu .rstMenuInner {
+  max-width: 1300px;
+}
+
+.rstStory {
+  background: var(--l);
+}
+
+.rstStoryCard {
+  background: transparent;
+  padding: 1rem 0;
+}
+
+.rstCta,
+.gp-cta {
+  margin: 6rem 1rem;
+}
+
+.rstCta .rstBtn {
+  background: #fbfbf7;
+  border-color: #fbfbf7;
+  color: var(--tx);
+}
+
+.rstCta .rstBtn:hover {
+  background: var(--sage);
+  border-color: var(--sage);
+}
+
+/* Gift cards */
+.gcSection,
+.evtSection {
+  max-width: 1760px;
+  padding: 0 2rem 6rem;
+}
+
+.gcGrid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.gcCard {
+  border: 0;
+  border-radius: 12px;
+  flex-direction: column;
+  grid-column: span 2;
+  overflow: hidden;
+}
+
+.gcCard:nth-child(-n + 2) {
+  grid-column: span 3;
+}
+
+.gcCard .gcImageLink {
+  aspect-ratio: 16 / 10;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+}
+
+.gcCard .gcImage {
+  border-radius: 0;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  width: 100%;
+}
+
+.gcCardName,
+.evtTitle {
+  font-size: 1.7rem;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.gcNote,
+.evtEmpty {
+  border: 0;
+  border-radius: 12px;
+}
+
+.gcNote {
+  font-size: 1rem;
+}
+
+.evtEmpty {
+  margin: 0 auto;
+  max-width: 60rem;
+}
+
+/* Guest info */
+.gst-body {
+  max-width: 760px;
+}
+
+.gst-section h2 {
+  color: var(--tx);
+  font-size: 1.7rem;
+  text-transform: none;
+}
+
+.gst-bk {
+  align-self: center;
+  padding: 0.9rem 2rem;
+}
+
+@media (min-width: 861px) {
+  .gst-lbl {
+    flex: 0 0 13rem;
+  }
+
+  /* The wrapper sets its padding inline */
+  div:has(> .grimsey-split) {
+    padding: 4rem 2rem !important;
+  }
+}
+
+.ph + .sec:has(.ib) {
+  padding-top: 0;
+}
+
+.ab .bt + .bp {
+  margin-top: 1rem;
+}
+
+@media (max-width: 860px) {
+  .ph {
+    padding: 3rem 1.25rem 2.5rem;
+  }
+
+  .ab,
+  .sec,
+  .hp,
+  .roomsSec,
+  .amenSec,
+  .rstTop,
+  .rstOpen,
+  .ct-main,
+  .ct-story,
+  .gp-sec {
+    padding: 3.5rem 1rem;
+  }
+
+  .hp,
+  .ct-hero,
+  .gst-hero,
+  .mnuWrap.rstMenu {
+    margin: 0 0.75rem;
+  }
+
+  .mnuWrap.rstMenu {
+    padding: 3.5rem 0 4rem;
+  }
+
+  .rstCta,
+  .gp-cta {
+    margin: 4rem 0.75rem;
+  }
+
+  .gcSection,
+  .evtSection {
+    padding: 0 1rem 4rem;
+  }
+
+  .gcGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .gcCard,
+  .gcCard:nth-child(-n + 2) {
+    grid-column: auto;
+  }
+}

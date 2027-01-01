@@ -9,6 +9,7 @@ import TrackingCapture from "./components/TrackingCapture";
 import CookieConsent from "./components/CookieConsent";
 import { getConsentInitScript } from "./lib/consent";
 import "./globals.css";
+import "./site.css";
 
 // Self-hosted (latin subset, variable weights) instead of next/font/google:
 // Turbopack in Next 16 intermittently fails on Google's extensionless font URLs
