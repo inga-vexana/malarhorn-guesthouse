@@ -17,7 +17,6 @@ const TEXT = {
     region: "Leita að lausum herbergjum",
     title: "Bókaðu beint hjá okkur",
     intro: "Sjáðu laus herbergi og bókaðu á öruggri bókunarsíðu.",
-    perks: ["Frítt þráðlaust net", "Heitir pottar í göngufæri", "Morgunverður á sumrin"],
     dates: "Dagsetningar",
     guests: "Gestir",
     code: "Kóði",
@@ -50,7 +49,6 @@ const TEXT = {
     region: "Search for available rooms",
     title: "Book direct with us",
     intro: "See available rooms and book on our secure booking page.",
-    perks: ["Free Wi-Fi", "Hot tubs within walking distance", "Breakfast in summer"],
     dates: "Dates",
     guests: "Guests",
     code: "Promo code",
@@ -462,17 +460,6 @@ export default function BookingSearch({ is }: { is: boolean }) {
           </button>
         )}
       </div>
-
-      <ul className="hmPerks">
-        {t.perks.map((perk) => (
-          <li key={perk}>
-            <Icon>
-              <path d="m5 12.5 4.5 4.5L19 7.5" />
-            </Icon>
-            {perk}
-          </li>
-        ))}
-      </ul>
     </form>
   );
 }

@@ -330,27 +330,6 @@
   width: 190px;
 }
 
-.hmPerks {
-  border-top: 1px solid var(--l3);
-  display: flex;
-  flex-wrap: wrap;
-  font-size: 1rem;
-  gap: 0.3rem 1.75rem;
-  list-style: none;
-  margin: 0.5rem 0 0;
-  padding: 1rem 0 0;
-}
-
-.hmPerks li {
-  align-items: center;
-  display: flex;
-  gap: 0.45rem;
-}
-
-.hmPerks svg {
-  color: var(--olive);
-}
-
 /* Calendar and guest panel, opening upwards from the fields */
 .hmPanel {
   background: #fbfbf7;
