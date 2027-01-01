@@ -153,8 +153,8 @@
   border-radius: 16px;
   color: var(--tx);
   margin: 0 1.5rem calc(16px + 1.5rem);
-  max-width: 1180px;
-  padding: 2rem 1.5rem;
+  max-width: 1000px;
+  padding: 1.5rem;
   text-align: left;
   width: calc(100% - 3rem);
 }

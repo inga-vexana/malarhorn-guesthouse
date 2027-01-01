@@ -14,7 +14,7 @@ const WIDGET_CSS = `
   [style*="--bv-"] {
     --bv-bodyFontFamily: var(--font-sans) !important;
     --bv-buttonFontFamily: var(--font-sans) !important;
-    --bv-buttonFontSize: 20px !important;
+    --bv-buttonFontSize: 18px !important;
     --bv-buttonRoundedCorners: 999px !important;
     --bv-buttonTextTransform: none !important;
   }
@@ -22,11 +22,11 @@ const WIDGET_CSS = `
     min-height: 58px;
   }
   button[class*="min-h-"] p {
-    font-size: 19px;
+    font-size: 17px;
   }
   button[class*="min-h-"] svg {
-    height: 21px;
-    width: 21px;
+    height: 19px;
+    width: 19px;
   }
 `;
 
