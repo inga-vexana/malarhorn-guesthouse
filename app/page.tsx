@@ -124,11 +124,13 @@ export default function HomePage() {
         <div className="hmHeroCopy">
           <h1>
             <span className="sr-only">Malarhorn Guesthouse: </span>
-            {is
-              ? "Þar sem hafið, fjöllin og náttúran skapa einstaka upplifun"
-              : "Where the ocean, mountains and nature create a truly unique experience"}
+            <span className="hmLine">
+              {is ? "Þar sem hafið, fjöllin og náttúran" : "Where the ocean, mountains and nature"}
+            </span>{" "}
+            <span className="hmLine">
+              {is ? "skapa einstaka upplifun" : "create a truly unique experience"}
+            </span>
           </h1>
-          <p>Grundargata 17, 520 Drangsnes</p>
           <div className="hmActions">
             <BookingLink className="hmBtn">{is ? "Bóka herbergi" : "Book a room"}</BookingLink>
             <Link className="hmLink" href={is ? "/gisting" : "/en/accommodation"}>

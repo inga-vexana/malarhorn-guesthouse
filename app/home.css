@@ -35,7 +35,6 @@
   font-size: clamp(2.1rem, 3.4vw, 3.1rem);
 }
 
-.hmHero p,
 .hmIntro p,
 .hmBand p,
 .hmPots p,
@@ -95,11 +94,11 @@
   border-radius: 16px;
   color: #fbfbf7;
   display: flex;
-  height: calc(100svh - 76px - 1rem);
+  /* 16px past the fold, so the video covers the bottom edge of the screen */
+  height: calc(100svh - 76px + 16px);
   isolation: isolate;
   justify-content: center;
   margin: 0 1rem;
-  max-height: 900px;
   min-height: 480px;
   overflow: hidden;
   position: relative;
@@ -124,18 +123,18 @@
 }
 
 .hmHeroCopy {
-  max-width: 54rem;
-  padding: 2rem 1.5rem;
+  padding: 2rem 0.5rem;
 }
 
 .hmHero h1 {
   color: inherit;
-  font-size: clamp(2.3rem, 4.6vw, 4.3rem);
+  font-size: clamp(1.1rem, 5.6vw, 4.3rem);
+  margin-bottom: 2rem;
 }
 
-.hmHero p {
-  color: inherit;
-  margin: 1.2rem 0 1.8rem;
+.hmLine {
+  display: block;
+  white-space: nowrap;
 }
 
 .hmActions {
@@ -293,7 +292,7 @@
 
 @media (max-width: 860px) {
   .hmHero {
-    height: calc(100svh - 64px - 0.75rem);
+    height: calc(100svh - 64px + 16px);
     margin: 0 0.75rem;
   }
 
