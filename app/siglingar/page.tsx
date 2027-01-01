@@ -209,15 +209,13 @@ export default function SailingPage() {
         eyebrow={is ? "Ævintýri" : "Adventure"}
         title={is ? "Siglingar út í Grímsey" : "Sailing to Grímsey"}
         text={
-          is
-            ? (
-                <>
-                  Best geymda leyndarmálið á Ströndum,
-                  <br />
-                  nálgaðu lundana í náttúrulegu umhverfi.
-                </>
-              )
-            : "A hidden gem in the Strandir region, explore Iceland's largest puffin colony by boat."
+          <>
+            {is ? "Best geymda leyndarmál Strandanna." : "The best-kept secret of the Strandir region."}
+            <br />
+            {is
+              ? "Komdu í návígi við lundana í sínu náttúrulega umhverfi."
+              : "Get up close to puffins in their natural habitat."}
+          </>
         }
       />
 
