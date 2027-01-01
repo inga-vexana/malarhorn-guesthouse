@@ -6,6 +6,8 @@ import { useSafeLang } from "./components/LangContext";
 import { images } from "./lib/constants";
 import { BookingLink } from "./components/BookingLink";
 import IntroLoader from "./components/IntroLoader";
+import BookingSearch from "./components/BookingSearch";
+import IcelandMap from "./components/IcelandMap";
 import "./home.css";
 
 const BASE_URL = "https://www.malarhorn.is";
@@ -138,6 +140,7 @@ export default function HomePage() {
             </Link>
           </div>
         </div>
+        <BookingSearch is={is} />
       </section>
 
       <section className="hmIntro">
@@ -180,13 +183,16 @@ export default function HomePage() {
       </section>
 
       <section className="hmVillage">
-        <div className="hmIntro">
-          <h2>{is ? "Þorpið við fjörðinn" : "The Village by the Fjord"}</h2>
-          <p>
-            {is
-              ? "Drangsnes er lítið sjávarþorp við Steingrímsfjörð á Ströndum, þar sem náttúran, hafið og kyrrðin eru hluti af daglegu lífi. Þorpið á sér langa sögu og sterkar rætur í sjávarútvegi."
-              : "Drangsnes is a small fishing village on the shores of Steingrímsfjörður in the Strandir region, where nature, the ocean and tranquillity are part of everyday life. The village has a rich history and deep roots in Iceland’s fishing traditions."}
-          </p>
+        <div className="hmWrap hmPlace">
+          <div>
+            <h2>{is ? "Þorpið við fjörðinn" : "The Village by the Fjord"}</h2>
+            <p>
+              {is
+                ? "Drangsnes er lítið sjávarþorp við Steingrímsfjörð á Ströndum, þar sem náttúran, hafið og kyrrðin eru hluti af daglegu lífi. Þorpið á sér langa sögu og sterkar rætur í sjávarútvegi."
+                : "Drangsnes is a small fishing village on the shores of Steingrímsfjörður in the Strandir region, where nature, the ocean and tranquillity are part of everyday life. The village has a rich history and deep roots in Iceland’s fishing traditions."}
+            </p>
+          </div>
+          <IcelandMap is={is} />
         </div>
         <div className="hmWrap hmPair">
           <div className="hmPhoto">

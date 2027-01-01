@@ -7,6 +7,7 @@
 
 .hmHero h1,
 .hmIntro h2,
+.hmPlace h2,
 .hmBand h2,
 .hmBand h3,
 .hmPots h2,
@@ -19,6 +20,7 @@
 }
 
 .hmIntro h2,
+.hmPlace h2,
 .hmBand h2,
 .hmPots h2,
 .hmGift h2 {
@@ -26,6 +28,7 @@
 }
 
 .hmIntro p,
+.hmPlace p,
 .hmBand p,
 .hmPots p,
 .hmGift p {
@@ -84,12 +87,11 @@
   border-radius: 16px;
   color: #fbfbf7;
   display: flex;
-  /* 16px past the fold, so the video covers the bottom edge of the screen */
-  height: calc(100svh - 76px + 16px);
+  flex-direction: column;
   isolation: isolate;
-  justify-content: center;
   margin: 0 1rem;
-  min-height: 480px;
+  /* 16px past the fold, so the video covers the bottom edge of the screen */
+  min-height: max(560px, calc(100svh - 76px + 16px));
   overflow: hidden;
   position: relative;
   text-align: center;
@@ -113,6 +115,7 @@
 }
 
 .hmHeroCopy {
+  margin: auto 0;
   padding: 2rem 0.5rem;
 }
 
@@ -151,6 +154,27 @@
 
 .hmActions .hmBtn:hover {
   background: var(--book-dark);
+}
+
+/* Booking search. The code link hangs 26px below Bookvisit's row. */
+.hmSearch {
+  --bv-widgetButtonBackgroundColor: 221, 231, 140;
+  --bv-widgetButtonBorderColor: 221, 231, 140;
+  --bv-widgetButtonColor: 42, 32, 26;
+  --bv-widgetInputBackgroundColor: 255, 255, 255;
+  --bv-widgetInputBorderRadius: 10px;
+  background: #fbfbf7;
+  border-radius: 16px;
+  color: var(--tx);
+  margin: 0 1.5rem calc(16px + 1.5rem);
+  max-width: 1180px;
+  padding: 1.6rem 1.5rem 1.5rem;
+  text-align: left;
+  width: calc(100% - 3rem);
+}
+
+.hmSearch > div {
+  min-height: 50px;
 }
 
 /* Centred text */
@@ -235,8 +259,65 @@
   position: relative;
 }
 
-.hmVillage .hmIntro {
-  padding-bottom: 2.5rem;
+/* Village text and map */
+.hmPlace {
+  align-items: center;
+  display: grid;
+  gap: 5rem;
+  grid-template-columns: 1fr 1.15fr;
+  padding: 7rem 0 5rem;
+}
+
+.hmPlace p {
+  color: var(--t2);
+  margin-top: 1.1rem;
+  max-width: 36rem;
+}
+
+.hmMap {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.hmMap path {
+  fill: var(--book);
+  stroke: var(--tx);
+  stroke-width: 1.8;
+}
+
+.hmMap circle {
+  fill: var(--tx);
+}
+
+.hmDistances {
+  display: grid;
+  gap: 1.5rem 1.25rem;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 2rem;
+}
+
+.hmDistances div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+
+.hmDistances dt {
+  border-top: 1px solid var(--l3);
+  color: var(--t2);
+  font-family: var(--font-sans, Jost, sans-serif);
+  font-size: 1rem;
+  padding-top: 0.5rem;
+}
+
+.hmDistances dd {
+  color: var(--olive);
+  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-size: clamp(1.7rem, 2.3vw, 2.2rem);
+  font-weight: 500;
+  margin: 0;
+  padding-bottom: 0.4rem;
 }
 
 .hmPair {
@@ -300,8 +381,8 @@
 
 @media (max-width: 860px) {
   .hmHero {
-    height: calc(100svh - 64px + 16px);
     margin: 0 0.75rem;
+    min-height: max(560px, calc(100svh - 64px + 16px));
   }
 
   .hmActions .hmBtn,
@@ -315,6 +396,7 @@
   }
 
   .hmIntro p,
+  .hmPlace p,
   .hmBand p,
   .hmPots p,
   .hmGift p {
@@ -323,6 +405,12 @@
 
   .hmWrap {
     width: calc(100% - 2rem);
+  }
+
+  .hmSearch {
+    margin: 0 0.75rem calc(16px + 0.75rem);
+    padding: 1rem 1rem 1.1rem;
+    width: calc(100% - 1.5rem);
   }
 
   .hmIntro {
@@ -334,6 +422,7 @@
   }
 
   .hmCards,
+  .hmPlace,
   .hmPots,
   .hmGift {
     grid-template-columns: 1fr;
@@ -350,6 +439,15 @@
   .hmPots {
     gap: 2rem;
     padding: 4.5rem 0;
+  }
+
+  .hmPlace {
+    gap: 2.5rem;
+    padding: 4.5rem 0 3rem;
+  }
+
+  .hmDistances {
+    grid-template-columns: 1fr 1fr;
   }
 
   .hmGift {
