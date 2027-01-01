@@ -1,0 +1,137 @@
+/* Opening: the name on a dark screen, which then parts over the video */
+.introLoader {
+  align-items: center;
+  animation: introDone 0s linear 3.6s forwards;
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;
+  position: fixed;
+  z-index: 1000;
+}
+
+.introLoader::before,
+.introLoader::after {
+  animation: introPartUp 1.4s cubic-bezier(0.76, 0, 0.24, 1) 2.2s forwards;
+  background: var(--tc);
+  content: "";
+  height: 50.5%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.introLoader::after {
+  animation-name: introPartDown;
+  bottom: 0;
+  top: auto;
+}
+
+.introMark {
+  animation: introFade 0.6s ease 1.9s forwards;
+  color: #faf7f2;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-serif, "Cormorant Garamond", serif);
+  font-weight: 500;
+  gap: 0.6rem;
+  line-height: 1;
+  position: relative;
+  text-align: center;
+  z-index: 1;
+}
+
+.introName {
+  animation: introName 1.7s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+  font-family: inherit;
+  font-size: clamp(3.6rem, 13vw, 11rem);
+}
+
+.introTag {
+  animation: introTag 1s ease 0.9s both;
+  font-family: inherit;
+  font-size: clamp(1.4rem, 3.4vw, 2.6rem);
+}
+
+/* Hero follows the opening */
+.introLoader ~ .hmHero video {
+  animation: introZoom 3.2s cubic-bezier(0.16, 1, 0.3, 1) 2.2s both;
+}
+
+.introLoader ~ .hmHero .hmLine,
+.introLoader ~ .hmHero .hmActions {
+  animation: introRise 1.1s cubic-bezier(0.16, 1, 0.3, 1) 2.9s both;
+}
+
+.introLoader ~ .hmHero .hmLine ~ .hmLine {
+  animation-delay: 3.1s;
+}
+
+.introLoader ~ .hmHero .hmActions {
+  animation-delay: 3.4s;
+}
+
+@keyframes introName {
+  from {
+    filter: blur(10px);
+    opacity: 0;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes introTag {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes introFade {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes introPartUp {
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes introPartDown {
+  to {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes introZoom {
+  from {
+    transform: scale(1.3);
+  }
+}
+
+@keyframes introRise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+
+@keyframes introDone {
+  to {
+    visibility: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .introLoader {
+    display: none;
+  }
+
+  .introLoader ~ .hmHero video,
+  .introLoader ~ .hmHero .hmLine,
+  .introLoader ~ .hmHero .hmActions {
+    animation: none;
+  }
+}
