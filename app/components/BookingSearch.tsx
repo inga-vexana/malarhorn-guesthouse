@@ -14,12 +14,19 @@ const WIDGET_CSS = `
   [style*="--bv-"] {
     --bv-bodyFontFamily: var(--font-sans) !important;
     --bv-buttonFontFamily: var(--font-sans) !important;
-    --bv-buttonFontSize: 17px !important;
+    --bv-buttonFontSize: 20px !important;
     --bv-buttonRoundedCorners: 999px !important;
     --bv-buttonTextTransform: none !important;
   }
-  [data-testid="search-button"] {
-    min-height: 45px;
+  button[class*="min-h-"] {
+    min-height: 58px;
+  }
+  button[class*="min-h-"] p {
+    font-size: 19px;
+  }
+  button[class*="min-h-"] svg {
+    height: 21px;
+    width: 21px;
   }
 `;
 
@@ -49,8 +56,6 @@ function trackedSearchUrl(action: string, culture: string) {
     url.searchParams.set("roomConfig", rooms);
     url.searchParams.set("culture", culture);
     url.searchParams.set("currency", "ISK");
-    const code = search.get("PromoCode");
-    if (code) url.searchParams.set("promoCode", code);
     return url.toString();
   } catch {
     return null;
@@ -92,7 +97,7 @@ export default function BookingSearch({ is }: { is: boolean }) {
         channelId: CHANNEL_ID,
         widgetLayout: "StandardWideCompact",
         WidgetContainerId: CONTAINER_ID,
-        promoCode: "true",
+        promoCode: "false",
         corpCode: "false",
         agentCode: "false",
         openOption: "redirect",

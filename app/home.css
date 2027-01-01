@@ -142,7 +142,7 @@
   font-size: 1.2rem;
 }
 
-/* Booking search. The row is centred; the code link hangs 31px below it. */
+/* Booking search */
 .hmSearch {
   --bv-widgetButtonBackgroundColor: 221, 231, 140;
   --bv-widgetButtonBorderColor: 221, 231, 140;
@@ -154,13 +154,13 @@
   color: var(--tx);
   margin: 0 1.5rem calc(16px + 1.5rem);
   max-width: 1180px;
-  padding: 2.8rem 1.5rem calc(2.8rem - 31px);
+  padding: 2rem 1.5rem;
   text-align: left;
   width: calc(100% - 3rem);
 }
 
 .hmSearch > div {
-  min-height: 45px;
+  min-height: 58px;
 }
 
 /* Centred text */
@@ -441,7 +441,7 @@
 /* Below this width Bookvisit stacks the fields */
 @media (max-width: 767px) {
   .hmSearch {
-    padding: 1rem 1rem 1.1rem;
+    padding: 1rem;
   }
 }
 
