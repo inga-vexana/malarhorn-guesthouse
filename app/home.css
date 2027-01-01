@@ -141,7 +141,7 @@
 }
 
 .hmActions .hmBtn {
-  background: #fbfbf7;
+  background: var(--book);
   box-shadow: 0 6px 24px rgb(0 0 0 / 30%);
   color: var(--tx);
   font-size: 1.35rem;
@@ -150,7 +150,7 @@
 }
 
 .hmActions .hmBtn:hover {
-  background: var(--sage);
+  background: var(--book-dark);
 }
 
 /* Centred text */

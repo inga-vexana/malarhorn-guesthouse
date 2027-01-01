@@ -7,6 +7,8 @@
   --l3: #d0d7be;
   --sl: var(--sage);
   --season-banner: var(--olive);
+  --book: #dde78c;
+  --book-dark: #cfdb73;
 }
 
 /* Width: fill the screen with a small gap on each side */

@@ -46,9 +46,9 @@ nav.nav .lb.on {
 }
 
 nav.nav .bkbtn {
-  background: var(--olive);
+  background: var(--book);
   border-radius: 999px;
-  color: #fbfbf7;
+  color: var(--tx);
   display: inline-block;
   font-size: 1.1rem;
   font-weight: 500;
@@ -58,7 +58,7 @@ nav.nav .bkbtn {
 }
 
 nav.nav .bkbtn:hover {
-  background: var(--olive-dark);
+  background: var(--book-dark);
 }
 
 @media (max-width: 860px) {
