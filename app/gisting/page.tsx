@@ -29,7 +29,6 @@ export default function AccommodationPage() {
               <article className="roomCard" key={room.name}>
                 <RoomCarousel imgs={room.imgs} />
                 <div className="roomBody">
-                  <div className="rty">{room.type}</div>
                   <h2 className="roomName">{room.name}</h2>
                   <p className="roomText">{room.text}</p>
                   <ul className="roomFeatures">

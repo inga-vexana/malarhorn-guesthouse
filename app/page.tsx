@@ -78,8 +78,8 @@ export default function HomePage() {
       alt: is ? "Verönd við herbergin með útsýni yfir hafið" : "Terrace outside the rooms with an ocean view",
       title: is ? "Gisting" : "Accommodation",
       text: is
-        ? "Þægileg herbergi og íbúðir með útsýni yfir hafið."
-        : "Comfortable rooms and apartments with ocean views.",
+        ? "Notaleg herbergi með fallegu útsýni yfir hafið."
+        : "Comfortable rooms and apartments with beautiful ocean views.",
     },
     {
       href: is ? "/veitingastadur" : "/en/restaurant",
@@ -87,17 +87,17 @@ export default function HomePage() {
       alt: is ? "Gestir skála á veitingastaðnum" : "Guests raising a glass at the restaurant",
       title: is ? "Veitingastaður" : "Restaurant",
       text: is
-        ? "Ferskt íslenskt hráefni í hlýu andrúmslofti."
-        : "Fresh local cuisine in a warm atmosphere.",
+        ? "Ferskt íslenskt hráefni í hlýlegu andrúmslofti."
+        : "Fresh Icelandic ingredients in a warm and welcoming atmosphere.",
     },
     {
       href: is ? "/siglingar" : "/en/sailing",
       src: "/images/home/grimsey.jpg",
       alt: is ? "Grímsey á Steingrímsfirði" : "Grímsey island in Steingrímsfjörður",
-      title: is ? "Siglingar" : "Sailing",
+      title: is ? "Siglingar" : "Boat Tours",
       text: is
-        ? "Ævintýrasigling út í Grímsey."
-        : "Explore the Westfjords on an unforgettable adventure.",
+        ? "Upplifðu Grímsey og lundana í sínu náttúrulega umhverfi."
+        : "Discover Grímsey and observe puffins in their natural habitat.",
     },
   ];
 
@@ -158,7 +158,7 @@ export default function HomePage() {
             <h2>{is ? "Njóttu dvalarinnar" : "Enjoy your stay"}</h2>
             <p>
               {is
-                ? "Veitingastaðurinn og siglingarnar eru aðeins á sumrin."
+                ? "Veitingastaðurinn og siglingarnar eru aðeins opin á sumrin."
                 : "The restaurant and sailing trips are summer only."}
             </p>
           </div>
@@ -181,11 +181,11 @@ export default function HomePage() {
 
       <section className="hmVillage">
         <div className="hmIntro">
-          <h2>{is ? "Þorpið við fjörðinn" : "The village by the fjord"}</h2>
+          <h2>{is ? "Þorpið við fjörðinn" : "The Village by the Fjord"}</h2>
           <p>
             {is
-              ? "Á Drangsnesi er stutt í náttúruna, sjóinn og kyrrðina. Þorpið stendur við Steingrímsfjörð á Ströndum og á sér langa sögu sem lítið sjávarútvegssamfélag."
-              : "In Drangsnes, nature, the sea and stillness are never far away. The village stands on Steingrímsfjörður in the Westfjords' Strandir region and has a long history as a small fishing community."}
+              ? "Drangsnes er lítið sjávarþorp við Steingrímsfjörð á Ströndum, þar sem náttúran, hafið og kyrrðin eru hluti af daglegu lífi. Þorpið á sér langa sögu og sterkar rætur í sjávarútvegi."
+              : "Drangsnes is a small fishing village on the shores of Steingrímsfjörður in the Strandir region, where nature, the ocean and tranquillity are part of everyday life. The village has a rich history and deep roots in Iceland’s fishing traditions."}
           </p>
         </div>
         <div className="hmWrap hmPair">
@@ -218,11 +218,11 @@ export default function HomePage() {
           />
         </div>
         <div>
-          <h2>{is ? "Upplifðu heitu pottana á Drangsnesi" : "Drangsnes hot pots by the ocean"}</h2>
+          <h2>{is ? "Upplifðu heitu pottana á Drangsnesi" : "Experience the Drangsnes Hot Tubs"}</h2>
           <p>
             {is
-              ? "Heitu pottarnir á Drangsnesi bjóða upp á einstaka slökun við sjávarsíðuna með útsýni yfir hafið og Grímsey."
-              : "The hot pots in Drangsnes are set right on the shoreline with uninterrupted views of the ocean and Grímsey island."}
+              ? "Njóttu slökunar í heitu pottunum við sjávarsíðuna á Drangsnesi með fallegu útsýni yfir hafið og Grímsey."
+              : "Relax in the geothermal hot tubs by the sea in Drangsnes, with beautiful views of the ocean and Grímsey island."}
           </p>
           <BookingLink className="hmBtn">{is ? "Bóka gistingu" : "Book your stay"}</BookingLink>
         </div>
@@ -230,11 +230,11 @@ export default function HomePage() {
 
       <section className="hmWrap hmGift">
         <div className="hmGiftCopy">
-          <h2>{is ? "Gefðu dvöl á Malarhorni" : "Give a stay at Malarhorn"}</h2>
+          <h2>{is ? "Gefðu dvöl á Malarhorni" : "Give the Gift of a Stay at Malarhorn"}</h2>
           <p>
             {is
-              ? "Gjafabréf í gistingu fyrir tvo, í eina eða tvær nætur."
-              : "Gift cards for two, for a one or two night stay."}
+              ? "Gjafabréf fyrir tvo í notalega gistingu á Malarhorni, í eina eða tvær nætur."
+              : "Treat someone to a relaxing getaway with a gift voucher for a one- or two-night stay for two at Malarhorn."}
           </p>
           <Link className="hmBtn hmBtnLight" href={is ? "/gjafakort" : "/en/giftcard"}>
             {is ? "Skoða gjafabréf" : "View gift cards"}
