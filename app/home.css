@@ -141,7 +141,16 @@
 }
 
 .hmActions .hmBtn {
-  padding: 1.05rem 2.3rem;
+  background: #fbfbf7;
+  box-shadow: 0 6px 24px rgb(0 0 0 / 30%);
+  color: var(--tx);
+  font-size: 1.35rem;
+  font-weight: 500;
+  padding: 1.2rem 2.9rem;
+}
+
+.hmActions .hmBtn:hover {
+  background: var(--sage);
 }
 
 /* Centred text */
@@ -301,7 +310,8 @@
   }
 
   .hmActions .hmBtn {
-    padding: 0.95rem 1.8rem;
+    font-size: 1.2rem;
+    padding: 1.05rem 2.1rem;
   }
 
   .hmIntro p,
