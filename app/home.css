@@ -145,6 +145,15 @@
   justify-content: center;
 }
 
+.hmActions .hmBtn,
+.hmActions .hmLink {
+  font-size: 1.2rem;
+}
+
+.hmActions .hmBtn {
+  padding: 1.05rem 2.3rem;
+}
+
 /* Centred text */
 .hmIntro {
   margin: 0 auto;
@@ -294,6 +303,15 @@
   .hmHero {
     height: calc(100svh - 64px + 16px);
     margin: 0 0.75rem;
+  }
+
+  .hmActions .hmBtn,
+  .hmActions .hmLink {
+    font-size: 1.1rem;
+  }
+
+  .hmActions .hmBtn {
+    padding: 0.95rem 1.8rem;
   }
 
   .hmWrap {
