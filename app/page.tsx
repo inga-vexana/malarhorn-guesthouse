@@ -134,16 +134,10 @@ export default function HomePage() {
               {is ? "skapa einstaka upplifun" : "create a truly unique experience"}
             </span>
           </h1>
-          <div className="hmActions">
-            <Link className="hmLink" href={is ? "/gisting" : "/en/accommodation"}>
-              {is ? "Skoða gistingu" : "View rooms"}
-            </Link>
-          </div>
         </div>
       </section>
 
       <div className="hmDock">
-        <AuroraForecast is={is} />
         <BookingSearch is={is} />
       </div>
 
@@ -158,6 +152,8 @@ export default function HomePage() {
           {is ? "Meira um okkur" : "More about us"}
         </Link>
       </section>
+
+      <AuroraForecast is={is} />
 
       <section className="hmBand">
         <div className="hmWrap">

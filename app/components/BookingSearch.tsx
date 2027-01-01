@@ -301,13 +301,8 @@ export default function BookingSearch({ is }: { is: boolean }) {
       }}
     >
       <div className="hmSearchHead">
-        <span className="hmSearchIcon">
-          <Icon>{CALENDAR_ICON}</Icon>
-        </span>
-        <div>
-          <h2>{t.title}</h2>
-          <p>{t.intro}</p>
-        </div>
+        <h2>{t.title}</h2>
+        <p>{t.intro}</p>
       </div>
 
       <div className="hmFields">
